@@ -1,4 +1,4 @@
-# Simple Navbar Sliding From Top To Bottom. Outline on hover
+###  Simple Navbar Sliding From Top To Bottom. Outline on hover
 <details>
 
   <summary>Instructions</summary>
@@ -70,7 +70,7 @@ Example: `registerSNTTBNavbarFunctions('snttb', true, 767)`
 
 </details>
 
-# Simple Full Screen Navbar Sliding From Two Sides. Underline on hover
+### Simple Full Screen Navbar Sliding From Two Sides. Underline on hover
 
 <details>
 
@@ -145,7 +145,7 @@ Example: `registerSNTTBNavbarFunctions('ofts', 767, 'sliding-from-two-sides')`
 
 </details>
 
-# Full Screen Pushing Navigation
+### Full Screen Pushing Navigation
 
 <details>
 

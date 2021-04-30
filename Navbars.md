@@ -11,8 +11,8 @@ Current navbars awailable:
 
 [snttb.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttb.scss)
 
-@import './path/to/file/../node_modules/wp-ig-components-test-2/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttb'
+`@import './path/to/file/../node_modules/wp-ig-components-test-2/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttb'`
 
 [snttbc.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttbc.scss)
 
-@import './path/to/file/../node_modules/wp-ig-components-test-2/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttbc'
+`@import './path/to/file/../node_modules/wp-ig-components-test-2/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttbc'`

@@ -77,3 +77,32 @@ By default, function only animates the button, however you can pass the class na
 for opening the navigation, if that is what this button is used for.
 
 Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
+
+</details>
+
+###  Button Arrow Dropdown with 360 deg animation
+<details>
+
+  <summary>Instructions</summary>
+
+**HTML Code:**
+
+```
+
+  <a class="ig-dropdown-arrow-icon">
+      <span class="ig-dropdown-arrow-icon__left-bar"></span>
+      <span class="ig-dropdown-arrow-icon__right-bar"></span>
+  </a>
+
+```
+
+Import SCSS file:
+
+[dropdown-arrow-icon.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon.scss)
+
+`@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
+
+
+
+
+</details>

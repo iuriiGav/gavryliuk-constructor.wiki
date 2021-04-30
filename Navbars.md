@@ -7,3 +7,4 @@ Current navbars awailable:
 
 
 **Impport appropriate SCSS file:**
+[https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttb.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/navbars/nav-v1-snttb/snttb.scss)

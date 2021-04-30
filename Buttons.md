@@ -41,7 +41,7 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 **Import SCSS file:**
 
-[btn-hamburger__arrow-and-ring.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger__arrow-and-ring.js)
+[btn-hamburger__arrow-and-ring.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__arrow-and-ring.scss)
 
 `@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__arrow-and-ring';`
 

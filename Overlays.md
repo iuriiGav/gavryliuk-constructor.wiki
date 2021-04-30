@@ -8,7 +8,9 @@
 **HTML Code:**
 
 ```
- <div class="overlay__sliding-from-two-sides" id="fts-main-nav-overlay" data-js-trigger="overlay"> ...content here </div>
+ <div class="overlay__sliding-from-two-sides" id="fts-main-nav-overlay" data-js-trigger="overlay"> 
+      ...content here 
+ </div>
 ```
 
 **Import SCSS file:**

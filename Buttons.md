@@ -96,11 +96,38 @@ Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 
 ```
 
-Import SCSS file:
+**Import SCSS file:**
 
 [dropdown-arrow-icon.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon.scss)
 
 `@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
+
+
+Disable any css hover effects adding class `ig-dropdown-arrow-icon-noHover` to `<a>` tag: `class="ig-dropdown-arrow-icon ig-dropdown-arrow-icon-noHover"`
+
+**Import JS file:** 
+
+[dropdown-arrow-icon.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/dropdown-arrow-icon.js)
+
+Available functions: 
+
+`import { animateArrowOnHover } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/dropdown-arrow-icon';`
+
+`animateArrowOnHover(hoverTarget)`
+
+`import { animateArrowOnFocus } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/dropdown-arrow-icon';`
+
+`animateArrowOnFocus(focusTarget)`
+
+`import { swapFocusHoverOnResize } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/dropdown-arrow-icon';`
+
+`swapFocusHoverOnResize(target, breakpoint)`
+
+`import { animateArrowInDropdoenItem } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/dropdown-arrow-icon';`
+
+`animateArrowInDropdoenItem(navName, breakpoint)`
+
+ 
 
 
 

@@ -52,18 +52,18 @@ Set the `$navbar_name` to the desired navbar, corresponding with the scss file n
 `import { registerSNTTBNavbarFunctions } from './path/to/file/../node_modules/wp-ig-components/js/navbars/nav-v1-snttb/snttb-all'`
 
 
-registerSNTTBNavbarFunctions arguments: 
+`registerSNTTBNavbarFunctions` arguments: 
 
 
-navName - your chosen navbar name
+`navName`             - your chosen navbar name
 
 
-dropdownOnClickOnly - true or false, 
-                      if chosen true, dropdown opens only
-                      on click, not hover
+`dropdownOnClickOnly` - true or false, 
+                        if chosen true, dropdown opens only
+                        on click, not hover
 
 
-breakpoint - specify the main breakpoint of the navbar (corresponding to  $navbar-breakpoint-main variable in base.scss)
+`breakpoint`          - specify the main breakpoint of the navbar (corresponding to  $navbar-breakpoint-main variable in base.scss)
 
 
 </details>

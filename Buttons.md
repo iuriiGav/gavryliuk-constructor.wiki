@@ -28,7 +28,51 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 [btn-hamburger-general.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger-general.js)
 
-`'path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__general'`
+`import { animateHamburgerButton } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__general';`
+`animateHamburgerButton();`
+
 
 </details>
 
+###   Hamburger Button Turns into an Arrow with a Ring Around
+<details>
+
+  <summary>Instructions</summary>
+
+**Import SCSS file:**
+
+[btn-hamburger__arrow-and-ring.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger__arrow-and-ring.js)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__arrow-and-ring';`
+
+**Add HTML code:**
+
+```
+    <a id='test-btn' class="btn-hamburger__arrow-and-ring text-replace" data-js-trigger="btn-hamburger-arrow-and-ring">
+       Menu
+           <span class="btn-hamburger__arrow-and-ring__icon" aria-hidden="true"></span>
+           <svg viewBox="0 0 54 54" aria-hidden="true" class="btn-hamburger__arrow-and-ring__svg-container">
+                <circle class="btn-hamburger__arrow-and-ring__circle" fill="transparent" stroke-width="1" cx="27" cy="27" r="25" stroke- 
+              dasharray="157 157" stroke-dashoffset="157">
+                </circle>
+           </svg>
+    </a>
+```
+
+Arrow can point both left and right. Default behavior is pointing left.
+
+To reverse arrow, add class `btn-hamburger__arrow-and-ring--reverse` to `<a>` tag
+
+`class="btn-hamburger__arrow-and-ring btn-hamburger__arrow-and-ring--reverse"`
+
+**Import Starter Function to animate the button:**
+
+
+[btn-hamburger__arrow-and-ring.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger__arrow-and-ring.js)
+
+`import {animateHamburgerBtnArrowAndRing} from './path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__arrow-and-ring';`
+
+By default, function only animates the button, however you can pass the class name that is responsible 
+for opening the navigation, if that is what this button is used for.
+
+Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`

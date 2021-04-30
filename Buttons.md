@@ -24,6 +24,11 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 `class="btn-hamburger__general btn-hamburger__general--on-breakpoint"` 
 
+**Import JS Starter Functions to animate the button:**
+
+[btn-hamburger-general.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger-general.js)
+
+'/node_modules/wp-ig-components/js/global/buttons/btn-hamburger__general'
 
 </details>
 

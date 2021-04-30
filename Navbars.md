@@ -4,3 +4,6 @@ Current navbars awailable:
 
     $navbar_name = 'snttbc';
     $navbar_name = 'snttb';
+
+
+**Impport appropriate SCSS file:**

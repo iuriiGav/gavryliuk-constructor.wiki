@@ -12,13 +12,9 @@
 **Add this HTML code**
 ```
   <div class="btn-hamburger__general" tabindex="0" data-js-trigger="btn-hamburger-general">
-
      <span></span>
-
      <span></span>
-
      <span></span>
-
   </div>
 ```
 

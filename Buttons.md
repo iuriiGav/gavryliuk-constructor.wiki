@@ -34,6 +34,38 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 </details>
 
+###  Button Hamburger - Middle Patty Sliding Off Screen on Click
+<details>
+
+  <summary>Instructions</summary>
+
+<br>
+
+**Import SCSS file:**
+
+[btn-hamburger__middle-patty-sliding-off.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__middle-patty-sliding-off.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__middle-patty-sliding-off';`
+
+
+**HTML Code:**
+
+```
+<button class="btn-hamburger__middle-patty-sliding-off" data-js-trigger="btn-hamburger-middle-sliding-off">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+```
+
+**Import JS File**
+
+[btn-hamburger__middle-patty-sliding-off.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger__middle-patty-sliding-off.js)
+
+`import { registerButtonHamburgerMiddlePattySlidingOff } from './path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__middle-patty-sliding-off'; `
+</details>
+
+
 ###   Hamburger Button Turns into an Arrow with a Ring Around
 <details>
 

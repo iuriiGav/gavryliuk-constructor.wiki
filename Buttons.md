@@ -38,6 +38,7 @@ Add class: `btn-hamburger__general--on-breakpoint`
 <details>
 
   <summary>Instructions</summary>
+<br>
 
 **Import SCSS file:**
 

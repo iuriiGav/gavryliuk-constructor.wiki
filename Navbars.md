@@ -3,4 +3,4 @@
 Current navbars awailable:
 
     $navbar_name = 'snttbc';
-    `$navbar_name = 'snttb';`
+    $navbar_name = 'snttb';

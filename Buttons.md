@@ -7,7 +7,7 @@
 
 [btn-hamburger__general.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__general.scss)
 
-`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__general'`
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-hamburger/btn-hamburger__general';`
 
 **Add this HTML code**
 ```

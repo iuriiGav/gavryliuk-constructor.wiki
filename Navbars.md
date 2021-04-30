@@ -65,5 +65,7 @@ Set the `$navbar_name` to the desired navbar, corresponding with the scss file n
 
 `breakpoint`          - specify the main breakpoint of the navbar (corresponding to  $navbar-breakpoint-main variable in base.scss)
 
+Example: `registerSNTTBNavbarFunctions('snttb', true, 767)`
+
 
 </details>

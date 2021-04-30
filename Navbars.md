@@ -1,10 +1,10 @@
 # Simple Navbar Sliding From Top To Bottom. Outline on hover
 <details>
 
-  <summary>Details</summary>
+  <summary>Use Instructions</summary>
 
-
-Current navbars awailable:
+<br>
+Current navbars available:
 
     $navbar_name = 'snttbc';
     $navbar_name = 'snttb';

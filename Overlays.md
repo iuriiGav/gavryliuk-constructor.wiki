@@ -25,7 +25,28 @@
 .overlay__sliding-from-two-sides--open
 ```
 
-
-
 </details>
+
+### Overlay: Sliding from Top to Bottom
+
+<details>
+
+  <summary>Instructions</summary>
+<br>
+
+**HTML Code:**
+
+```
+ <div class="overlay__sliding-from-top-to-bottom" id="fts-main-nav-overlay" data-js-trigger="overlay"> 
+      ...content here 
+ </div>
+```
+
+**Import SCSS file:**
+
+```
+.overlay__sliding-from-top-to-bottom
+
+.overlay__sliding-from-top-to-bottom--open
+```
 

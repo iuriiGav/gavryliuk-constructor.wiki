@@ -237,3 +237,47 @@ Available functions:
 `@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
 
 </details>
+
+###  Button Close - Gudzyk
+<details>
+
+  <summary>Instructions</summary>
+<br>
+
+**HTML Code:**
+
+```
+<button class="btn-close__gudzyk" title="Close" aria-live="polite" tabindex="0">
+    <svg viewBox="0 0 1792 1792" style="display:block;height:22px;width:22px">
+        <path d="M1490 1322q0 40-28 68l-136 136q-28 28-68 28t-68-28l-294-294-294 294q-28 28-68 28t-68-28l-136-136q-28-28-28-68t28-68l294- 
+              294-294-294q-28-28-28-68t28-68l136-136q28-28 68-28t68 28l294 294 294-294q28-28 68-28t68 28l136 136q28 28 28 68t-28 68l-294 294 
+              294 294q28 28 28 68z">
+        </path>
+    </svg>
+</button>
+```
+
+**Import SCSS file:**
+
+[btn-close__gudzyk.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-close/btn-close__gudzyk.scss)
+
+`@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-close/btn-close__gudzyk';`
+
+**Change colors using scss:**
+
+```
+.btn-close__gudzyk {
+  background-color: #424242;
+  fill: #fff;
+   &:hover {
+      background-color: #fff;
+      fill: #424242;
+   }
+```
+
+Simply change places between `color` and `backgroud-color` on hover.
+
+
+
+
+</details>

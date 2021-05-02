@@ -4,7 +4,7 @@
 
 <details>
 
-  <summary>Instructions</summary>
+  <summary>Base class and simple buttons</summary>
 
 Common buttons rely on the base class `btnc`.
 [btnc.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/btnc.scss)
@@ -35,6 +35,111 @@ The rest of the classes should be written afterwards. Example:
 4. `btnc--circle` - Circle (_circle button takes only an icon, not a text since it has a set width and height_)
 
 
+
+</details>
+
+<details>
+
+  <summary>Buttons with arrows forward and back on hover</summary>
+
+<br>
+
+**HTML Code:**
+
+```
+<button class="btnc btnc--h__arrow-right">Continue
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g data-name="Layer 2">
+            <g data-name="arrow-circle-right">
+                <rect width="14" height="14" transform="rotate(-90 12 12)" opacity="0" />
+                <path d="M17 12v-.09a.88.88 0 0 0-.06-.28.72.72 0 0 0-.11-.19 1 1 0 0 0-.09-.13l-2.86-3a1 1 0 0 0-1.45 1.38L13.66 11H8a1 1 0 0 0 0 2h5.59l-1.3 1.29a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3-3a1 1 0 0 0 .21-.32A1 1 0 0 0 17 12z" />
+                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z" />
+            </g>
+        </g>
+    </svg>
+</button>
+```
+
+**Import SCSS file:**
+
+[hover__arrows.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/options/hover/hover__arrows.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/hover/hover__arrows';` 
+
+
+
+**Options:**
+
+To enable this button, provide additional class to `button` tag:
+
+* `btnc--h__arrow-right--lr` - arrow icon moves in from left to right (from btn center to the side);
+* `btnc--h__arrow-right--rl` - arrow icon moves in from right to left (from outside the btn left to the side);
+
+
+
+**Change arrow color:**
+```
+.btnc--h__arrow-right {
+  & svg {
+    fill: your-color;
+  }
+}
+```
+
+**Optional SVG's**
+
+* Filled triangle
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g data-name="Layer 2">
+        <g data-name="arrow-right">
+            <rect width="24" height="24" transform="rotate(180 12 12)" opacity="0" />
+            <path d="M10.46 18a2.23 2.23 0 0 1-.91-.2 1.76 1.76 0 0 1-1.05-1.59V7.79A1.76 1.76 0 0 1 9.55 6.2a2.1 2.1 0 0 1 2.21.26l5.1 4.21a1.7 1.7 0 0 1 0 2.66l-5.1 4.21a2.06 2.06 0 0 1-1.3.46z" />
+        </g>
+    </g>
+</svg>
+```
+
+* Triangle outline
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g data-name="Layer 2">
+        <g data-name="arrow-ios-forward">
+            <rect width="24" height="24" transform="rotate(-90 12 12)" opacity="0" />
+            <path d="M10 19a1 1 0 0 1-.64-.23 1 1 0 0 1-.13-1.41L13.71 12 9.39 6.63a1 1 0 0 1 .15-1.41 1 1 0 0 1 1.46.15l4.83 6a1 1 0 0 1 0 1.27l-5 6A1 1 0 0 1 10 19z" />
+        </g>
+    </g>
+</svg>
+```
+
+* Arrow only
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g data-name="Layer 2">
+        <g data-name="arrow-forward">
+            <rect width="24" height="24" transform="rotate(-90 12 12)" opacity="0" />
+            <path d="M5 13h11.86l-3.63 4.36a1 1 0 0 0 1.54 1.28l5-6a1.19 1.19 0 0 0 .09-.15c0-.05.05-.08.07-.13A1 1 0 0 0 20 12a1 1 0 0 0-.07-.36c0-.05-.05-.08-.07-.13a1.19 1.19 0 0 0-.09-.15l-5-6A1 1 0 0 0 14 5a1 1 0 0 0-.64.23 1 1 0 0 0-.13 1.41L16.86 11H5a1 1 0 0 0 0 2z" />
+        </g>
+    </g>
+</svg>
+```
+
+* Circled arrow (default)
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g data-name="Layer 2">
+        <g data-name="arrow-circle-right">
+            <rect width="14" height="14" transform="rotate(-90 12 12)" opacity="0" />
+            <path d="M17 12v-.09a.88.88 0 0 0-.06-.28.72.72 0 0 0-.11-.19 1 1 0 0 0-.09-.13l-2.86-3a1 1 0 0 0-1.45 1.38L13.66 11H8a1 1 0 0 0 0 2h5.59l-1.3 1.29a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3-3a1 1 0 0 0 .21-.32A1 1 0 0 0 17 12z" />
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z" />
+        </g>
+    </g>
+</svg>
+```
 
 </details>
 

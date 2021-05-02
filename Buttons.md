@@ -40,6 +40,47 @@ The rest of the classes should be written afterwards. Example:
 
 <details>
 
+  <summary>Button with Icon</summary>
+<br>
+
+**Import SCSS file**
+
+[btnc__with-icons.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/options/btnc__with-icons/btnc__with-icons.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/btnc__with-icons/btnc__with-icons';`
+
+**Options**
+
+* Icon after the button text - use class `btnc__with-icon` and place svg icon after the text:
+
+```
+<button class="btnc btnc__with-icon">
+    Send mail
+
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#000000">
+        <path d="M0 0h24v24H0V0z" fill="none" />
+        <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z" />
+    </svg>
+</button>
+```
+
+* Icon before button text - use class `btnc__with-icon--before` and place svg icon before the text:
+
+```
+<button class="btnc btnc__with-icon--before">
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#000000">
+        <path d="M0 0h24v24H0V0z" fill="none" />
+        <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z" />
+    </svg>
+    Send mail
+</button>
+```
+
+</details>
+
+
+<details>
+
   <summary>Buttons with arrows forward and back on hover</summary>
 
 <br>

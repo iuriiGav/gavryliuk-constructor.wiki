@@ -44,6 +44,8 @@ The rest of the classes should be written afterwards. Example:
 
 <br>
 
+## Button 'Continue' (Arrow pointing right)
+
 **HTML Code:**
 
 ```
@@ -140,6 +142,61 @@ To enable this button, provide additional class to `button` tag:
     </g>
 </svg>
 ```
+
+**Shorten HTML code by adding SVG file via function:**
+
+Create a helper function `addBtnArrow` and add your chosen SVG code there:
+
+```
+<?php function addBtnArrow()
+{
+    echo  ' <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <g data-name="Layer 2">
+                    <g data-name="arrow-forward">
+                        <rect width="24" height="24" transform="rotate(-90 12 12)" opacity="0" />
+                        <path d="M5 13h11.86l-3.63 4.36a1 1 0 0 0 1.54 1.28l5-6a1.19 1.19 0 0 0 .09-.15c0-.05.05-.08.07-.13A1 1 0 0 0 20 
+                        12a1 1 0 0 0-.07-.36c0-.05-.05-.08-.07-.13a1.19 1.19 0 0 0-.09-.15l-5-6A1 1 0 0 0 14 5a1 1 0 0 0-.64.23 1 1 0 0 
+                        0-.13 1.41L16.86 11H5a1 1 0 0 0 0 2z" />
+                    </g>
+                </g>
+            </svg> ';
+}
+?>
+```
+
+Add the button to your HTML:
+
+```
+<button class="btnc btnc--pill  btnc--h__arrow-right btnc--h__arrow-right--lr">Continue
+    <?php addBtnArrow() ?>
+</button>
+```
+
+
+
+
+## Button 'Back' (Arrow pointing to the left)
+
+**HTML Code:**
+
+```
+<button class="btnc btnc--pill  btnc--h__arrow-left btnc--h__arrow-left--rl">
+    Back
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g data-name="Layer 2">
+            <g data-name="arrow-ios-forward">
+                <rect width="24" height="24" transform="rotate(-90 12 12)" opacity="0" />
+                <path d="M10 19a1 1 0 0 1-.64-.23 1 1 0 0 1-.13-1.41L13.71 12 9.39 6.63a1 1 0 0 1 .15-1.41 1 1 0 0 1 1.46.15l4.83 6a1 1 0 0 
+                1 0 1.27l-5 6A1 1 0 0 1 10 19z" />
+            </g>
+        </g>
+    </svg>
+</button>
+```
+
+All the same options and SVG's as the button 'continue' just replate `right` with `left`
+
+
 
 </details>
 

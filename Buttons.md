@@ -81,7 +81,7 @@ Add class: `btn-hamburger__general--on-breakpoint`
 **Add HTML code:**
 
 ```
-    <a id='test-btn' class="btn-hamburger__arrow-and-ring text-replace" data-js-trigger="btn-hamburger-arrow-and-ring">
+    <a class="btn-hamburger__arrow-and-ring text-replace" data-js-trigger="btn-hamburger-arrow-and-ring">
        Menu
            <span class="btn-hamburger__arrow-and-ring__icon" aria-hidden="true"></span>
            <svg viewBox="0 0 54 54" aria-hidden="true" class="btn-hamburger__arrow-and-ring__svg-container">

@@ -66,7 +66,7 @@ Add class: `btn-hamburger__general--on-breakpoint`
 </details>
 
 
-###   Hamburger Button Turns into an Arrow with a Ring Around
+###   Button Hamburger - Turns into an Arrow with a Ring Around
 <details>
 
   <summary>Instructions</summary>
@@ -112,7 +112,7 @@ Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 
 </details>
 
-###  Button Arrow Dropdown with 360 deg animation
+###  Button Dropdown Arrow with 360 deg animation
 <details>
 
   <summary>Instructions</summary>
@@ -159,9 +159,34 @@ Available functions:
 
 `animateArrowInDropdoenItem(navName, breakpoint)`
 
- 
+</details>
 
 
+###  Button Close - In and Out Animation
+<details>
 
+  <summary>Instructions</summary>
+<br>
+
+**HTML Code:**
+
+```
+<a href="#" class="btn-close__in-and-out">
+    <div class="btn-close__in-and-out__in">
+        <div class="btn-close__in-and-out__block"></div>
+        <div class="btn-close__in-and-out__block"></div>
+    </div>
+    <div class="btn-close__in-and-out__out">
+        <div class="btn-close__in-and-out__block"></div>
+        <div class="btn-close__in-and-out__block"></div>
+    </div>
+</a>
+```
+
+**Import SCSS file:**
+
+[btn-close__in-and-out.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-close/btn-close__in-and-out.scss)
+
+`@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
 
 </details>

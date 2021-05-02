@@ -7,6 +7,33 @@
   <summary>Instructions</summary>
 
 Common buttons rely on the base class `btnc`.
+[btnc.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/btnc.scss)
+
+Import `btnc` class: 
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/btnc';` 
+
+Class `btnc` must always start the string of classes on which this type of buttons depend. 
+
+`<button class="btnc">Button</button>`
+
+The rest of the classes should be written afterwards. Example:
+
+`<button class="btnc btnc--lg btnc--square">Large square button</button>`
+
+### Sizes 
+1. `btnc--sm` - Small
+2. `btnc` - Default (medium)
+3. `btnc--lg` - Large
+4. `btnc--xl` - Extra large
+
+### Shapes
+
+1. `btnc` - Rounded
+2. `btnc--squre` - Square
+3. `btnc--pill` - Pill
+4. `btnc--circle` - Circle
+
 
 
 </details>

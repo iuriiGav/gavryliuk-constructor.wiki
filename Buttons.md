@@ -32,7 +32,7 @@ The rest of the classes should be written afterwards. Example:
 1. `btnc` - Rounded
 2. `btnc--squre` - Square
 3. `btnc--pill` - Pill
-4. `btnc--circle` - Circle
+4. `btnc--circle` - Circle (_circle button takes only an icon, not a text since it has a set width and height_)
 
 
 

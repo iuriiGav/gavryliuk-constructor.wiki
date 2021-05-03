@@ -29,4 +29,17 @@ Set breakpoints and change font size on them to add easy responsivness.
 
 `@import './path/to/file/../node_modules/wp-ig-components/scss/basics/base';`
 
-</detail>
+</details>
+
+<details>
+
+  <summary>Base</summary> <br>
+
+**Import SCSS file with custom utility classes:**
+
+[utility-classes.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/basics/utility-classes.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/basics/utility-classes';`
+
+
+</details>

@@ -119,7 +119,19 @@ To customize button text, background and background of the icon, use this:
 
 **Show icon on the beginning of the button:**
 
-Add class `btnc__with-icon-on-bg--start` after `btnc__with-icon-on-bg`
+Add class `btnc__with-icon-on-bg--start` after `btnc__with-icon-on-bg`;
+
+_Adjust icon position if the text length throws it off targeting correct btn class, e.g:_
+
+```
+.btnc__with-icon-on-bg--start.btnc--xl svg {
+    left: 5.7%;
+}
+```
+
+**Remove background under the icon and leave a border before:**
+
+Add `btnc__with-icon-on-bg--line-only` class after `btnc__with-icon-on-bg`
 
 
 

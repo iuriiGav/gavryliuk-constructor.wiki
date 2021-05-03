@@ -39,7 +39,7 @@ The rest of the classes should be written afterwards. Example:
 ```
 .btnc--1 {
     color: your-color;
-    background-color: your-color;
+    background-color: your-color-2;
     border: none;
 }
 ```
@@ -73,6 +73,20 @@ The rest of the classes should be written afterwards. Example:
 
 Inverse colors on hover: `btnc__outline--h-invert`
 
+**Modify Button outline text and background colors:**
+
+```
+.btnc__outline {
+    border: solid 2px var(--color-2);
+    color: var(--color-2);
+    &--h-invert {
+        &:hover {
+            background-color: var(--color-2);
+            color: var(--color-4);
+        }
+    }
+}
+```
 
 </details>
 

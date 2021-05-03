@@ -78,6 +78,55 @@ The rest of the classes should be written afterwards. Example:
 
 </details>
 
+<details>
+
+  <summary>Button with Icon on Background</summary>
+<br>
+
+**Import SCSS file**
+
+[btnc_with-icon-on-bg.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/options/btnc__with-icons/btnc_with-icon-on-bg.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/btnc__with-icons/btnc_with-icon-on-bg';`
+
+**HTML Code:**
+
+```
+<button class="btnc btnc__with-icon-on-bg">
+    Send mail
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#000000">
+        <path d="M0 0h24v24H0V0z" fill="none" />
+        <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z" />
+    </svg>
+</button>
+```
+
+**Options:**
+
+You can add all of the `btnc` sizes and shapes using `btnc--sm`, `btnc--pill` etc...
+
+To customize button text, background and background of the icon, use this: 
+
+```
+  .btnc__with-icon-on-bg {
+    color: your-color-1;
+    background-color: your-color-2;
+    &:after {
+      background-color: darken(your-color-2, 20%);
+    }
+  }
+```
+
+**Show icon on the beginning of the button:**
+
+Add class `btnc__with-icon-on-bg--start` after `btnc__with-icon-on-bg`
+
+
+
+</details>
+
+
+
 
 <details>
 

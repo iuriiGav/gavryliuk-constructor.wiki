@@ -228,6 +228,18 @@ Notice, text must be wrapped in a `<span>` tag.
 </button>
 ```
 
+**Customize text and background color:**
+
+```
+.btnc__icon-push {
+  background-color: your-color;
+  color: your-color-2;
+  & svg {
+    fill: your-color-2;
+  }
+}
+```
+
 **Options:**
 
 Default behavior - icon pushes text from top to bottom. Change to push from left to right adding class `btnc__icon-push--vertical`;

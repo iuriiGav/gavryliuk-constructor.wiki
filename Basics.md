@@ -33,7 +33,7 @@ Set breakpoints and change font size on them to add easy responsivness.
 
 <details>
 
-  <summary>Base</summary> <br>
+  <summary>Utilities</summary> <br>
 
 **Import SCSS file with custom utility classes:**
 

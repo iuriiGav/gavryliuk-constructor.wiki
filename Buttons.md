@@ -58,7 +58,7 @@ The rest of the classes should be written afterwards. Example:
 
 [btnc__outline.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/options/btnc__outline/btnc__outline.scss)
 
-`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/btnc__outline/btnc__outline';`;
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/btnc__outline/btnc__outline';`
 
 **HTML Code:**
 
@@ -77,12 +77,12 @@ Inverse colors on hover: `btnc__outline--h-invert`
 
 ```
 .btnc__outline {
-    border: solid 2px var(--color-2);
-    color: var(--color-2);
+    border: solid 2px var(--your-color);
+    color: var(--your-color);
     &--h-invert {
         &:hover {
-            background-color: var(--color-2);
-            color: var(--color-4);
+            background-color: var(--your-color);
+            color: var(--your-color-2);
         }
     }
 }

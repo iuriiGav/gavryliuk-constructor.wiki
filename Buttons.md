@@ -40,6 +40,34 @@ The rest of the classes should be written afterwards. Example:
 
 <details>
 
+  <summary>Button Outline</summary>
+
+
+
+**Import SCSS file:**
+
+[btnc__outline.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/options/btnc__outline/btnc__outline.scss)
+
+`@import './path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btnc/options/btnc__outline/btnc__outline';`;
+
+**HTML Code:**
+
+```
+<button class="btnc btnc__outline">
+    Send mail
+</button>
+```
+
+
+**Options:**
+
+Inverse colors on hover: `btnc__outline--h-invert`
+
+
+</details>
+
+<details>
+
   <summary>Button with Icon</summary>
 <br>
 

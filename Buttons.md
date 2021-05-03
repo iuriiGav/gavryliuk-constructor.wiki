@@ -262,7 +262,7 @@ Default behavior - icon pushes text from top to bottom. Change to push from left
 **HTML Code:**
 
 ```
-<button class="btnc btnc--h__arrow-right">Continue
+<button class="btnc btnc--h__arrow-right btnc--h__arrow-right--lr">Continue
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
         <g data-name="Layer 2">
             <g data-name="arrow-circle-right">
@@ -295,8 +295,11 @@ To enable this button, provide additional class to `button` tag:
 **Change arrow color:**
 ```
 .btnc--h__arrow-right {
+  background-color: your-color;
+  color: your-color-2;
+  border: none;
   & svg {
-    fill: your-color;
+    fill: your-color-2;
   }
 }
 ```

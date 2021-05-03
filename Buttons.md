@@ -34,6 +34,16 @@ The rest of the classes should be written afterwards. Example:
 3. `btnc--pill` - Pill
 4. `btnc--circle` - Circle (_circle button takes only an icon, not a text since it has a set width and height_)
 
+**Modify basic button text and background colors:**
+
+```
+.btnc--1 {
+    color: your-color;
+    background-color: your-color;
+    border: none;
+}
+```
+
 
 
 </details>

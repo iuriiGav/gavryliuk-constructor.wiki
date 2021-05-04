@@ -552,6 +552,16 @@ for opening the navigation, if that is what this button is used for.
 
 Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 
+**Customize button's colors:**
+
+```
+.btn-hamburger__arrow-and-ring {
+--btn-hamburger-arrow-and-ring-background: your-color-1;
+--btn-hamburger-arrow-and-ring-hamburger: your-color-2;
+--btn-hamburger-arrow-and-ring-hover-circle: your-color-3;
+}
+```
+
 </details>
 
 ###  Button Dropdown Arrow with 360 deg animation

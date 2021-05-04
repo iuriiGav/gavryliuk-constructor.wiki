@@ -456,6 +456,29 @@ Add class: `btn-hamburger__general--on-breakpoint`
 `import { animateHamburgerButton } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger-general';`
 `animateHamburgerButton();`
 
+**Customize button's color:**
+
+```
+.btn-hamburger__general {
+  span {
+    background: your-color;
+  }
+
+  &--active {
+    span {
+      background: your-color;
+      &:nth-of-type(2) {
+        background: your-color;
+      }
+
+      &:nth-of-type(3) {
+        background: your-color;
+      }
+    }
+  }
+}
+```
+
 
 </details>
 

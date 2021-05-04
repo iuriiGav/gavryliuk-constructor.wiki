@@ -461,18 +461,18 @@ Add class: `btn-hamburger__general--on-breakpoint`
 ```
 .btn-hamburger__general {
   span {
-    background: your-color;
+    background-color: your-color;
   }
 
   &--active {
     span {
-      background: your-color;
+      background-color: your-color;
       &:nth-of-type(2) {
-        background: your-color;
+        background-color: your-color;
       }
 
       &:nth-of-type(3) {
-        background: your-color;
+        background-color: your-color;
       }
     }
   }

@@ -525,15 +525,13 @@ Add class: `btn-hamburger__general--on-breakpoint`
 **Add HTML code:**
 
 ```
-    <a class="btn-hamburger__arrow-and-ring text-replace" data-js-trigger="btn-hamburger-arrow-and-ring">
-       Menu
-           <span class="btn-hamburger__arrow-and-ring__icon" aria-hidden="true"></span>
-           <svg viewBox="0 0 54 54" aria-hidden="true" class="btn-hamburger__arrow-and-ring__svg-container">
-                <circle class="btn-hamburger__arrow-and-ring__circle" fill="transparent" stroke-width="1" cx="27" cy="27" r="25" stroke- 
-              dasharray="157 157" stroke-dashoffset="157">
-                </circle>
-           </svg>
-    </a>
+<a class="btn-hamburger__arrow-and-ring btn-hamburger__arrow-and-ring--reverse text-replace" data-js-trigger="btn-hamburger-arrow-and-ring">
+    Menu
+    <span class="btn-hamburger__arrow-and-ring__icon" aria-hidden="true"></span>
+    <svg viewBox="0 0 54 54" aria-hidden="true" class="btn-hamburger__arrow-and-ring__svg-container">
+        <circle class="btn-hamburger__arrow-and-ring__circle" fill="transparent" stroke-width="1" cx="27" cy="27" r="25" stroke-dasharray="157 157" stroke-dashoffset="157"></circle>
+    </svg>
+</a>
 ```
 
 Arrow can point both left and right. Default behavior is pointing left.

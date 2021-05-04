@@ -511,6 +511,16 @@ Add class: `btn-hamburger__general--on-breakpoint`
 [btn-hamburger__middle-patty-sliding-off.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger__middle-patty-sliding-off.js)
 
 `import { registerButtonHamburgerMiddlePattySlidingOff } from './path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__middle-patty-sliding-off'; `
+
+**Customize button's color:**
+
+```
+.btn-hamburger__middle-patty-sliding-off{
+  --btn-hamburger-middle-sliding-off: your-color;
+  --btn-hamburger-middle-sliding-off-active: your-color-2;
+}
+```
+
 </details>
 
 

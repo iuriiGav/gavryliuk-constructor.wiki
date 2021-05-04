@@ -453,7 +453,7 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 [btn-hamburger-general.js](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/js/global/buttons/btn-hamburger-general.js)
 
-`import { animateHamburgerButton } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger__general';`
+`import { animateHamburgerButton } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/btn-hamburger-general';`
 `animateHamburgerButton();`
 
 

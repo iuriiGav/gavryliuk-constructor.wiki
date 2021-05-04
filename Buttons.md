@@ -460,22 +460,8 @@ Add class: `btn-hamburger__general--on-breakpoint`
 
 ```
 .btn-hamburger__general {
-  span {
-    background-color: your-color;
-  }
-
-  &--active {
-    span {
-      background-color: your-color;
-      &:nth-of-type(2) {
-        background-color: your-color;
-      }
-
-      &:nth-of-type(3) {
-        background-color: your-color;
-      }
-    }
-  }
+  --btn-hamburger-general: your-color;
+  --btn-hamburger-general-active: your-color-2;
 }
 ```
 

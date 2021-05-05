@@ -6,6 +6,77 @@
 
   <summary>2D</summary> <br>
 
+`.hov__grow`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__grow';` <br> <br>
+
+`.hov__shrink`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shrink';`<br> <br>
+
+`.hov__push`
+ 
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__push';`<br> <br>
+
+`.hov__pop`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__pop';`<br> <br>
+
+`.hov__up`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__up';`<br> <br>
+
+`.hov__down`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__down';`<br> <br>
+
+`.hov__left`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__left';`<br> <br>
+
+`.hov__right`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__right';`<br> <br>
+
+`.hov__beat`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat';`<br> <br>
+
+`.hov__beat-grow`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat-grow';`<br> <br>
+
+`.hov__beat-shrink`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat-shrink';`<br> <br>
+
+`.hov__shake-x`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x';`<br> <br>
+
+`.hov__shake-y`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-y';`<br> <br>
+
+`.hov__shake-x-top`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x-top';`<br> <br>
+
+`.hov__shake-x-bottom`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x-bottom';`<br> <br>
+
+`.hov__buzz`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__buzz';`<br> <br>
+
+`.hov__buzz-once`
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__buzz-once';`<br> <br>
+
+
+
+
 
 
 <details>

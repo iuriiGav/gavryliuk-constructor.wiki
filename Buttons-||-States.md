@@ -177,6 +177,138 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 
 </details>
 
+<details>
+  <summary>Border</summary> <br>
+
+`.hov__border-fade`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-fade";`
+
+**Adjust border color:**
+
+```
+.hov__border-fade {
+  --hov-border-fade-border-color: your-color;
+}
+```
+
+
+***
+
+
+`.hov__border-invert`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-invert";`
+
+**Adjust colors**
+
+```
+.hov__border-invert {
+  --hov-border-invert-bg-color: your-color-1;
+  --hov-border-invert-text-color: your-color-2;
+}
+```
+
+
+***
+
+`.hov__border-frame`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-frame";`
+
+**Adjust colors**
+
+```
+.hov__border-frame {
+  --hov-border-frame-border-color: your-color;
+}
+```
+
+
+***
+
+`.hov__border-puff-out`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-puff-out";`
+
+
+**Adjust colors**
+
+```
+.hov__border-puff-out {
+  --hov-border-puff-out-color: your-color;
+}
+
+```
+
+
+***
+
+`.hov__border-puff-in`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-puff-in";`
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-puff-in {
+  --hov-border-puff-in-color: your-color;
+}
+
+```
+
+
+***
+
+`.hov__border-out-out`
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-out-out";`
+
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-out-out {
+  --hov-border-out-out-color: your-color;
+}
+
+```
+
+***
+
+`.hov__border-out-in`
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-out-in";`
+
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-out-in {
+  --hov-border-out-in-color: your-color;
+}
+
+```
+
+
+***
+
+`.hov__border-rounder`
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-rounder";`
+
+
+</details>
+
 
 <details>
   <summary>Rectangular wrap</summary> <br>

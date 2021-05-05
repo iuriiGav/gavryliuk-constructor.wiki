@@ -14,6 +14,8 @@
 
 `@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h-rect';`
 
+**Add class** `btnc__h--rect`
+
 **Adjust color:**
 
 ```
@@ -78,5 +80,27 @@
 
 
 
+
+</details>
+
+<details>
+
+  <summary>Rails</summary> <br>
+
+**Import SCSS file:**
+
+[btnc__h--rails.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h--rails.scss)
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h--rails';`
+
+**Add class** `btnc__h--rails`
+
+**Adjust rails colors:**
+
+```
+.btnc__h--rails {
+    --btnc-h-rails-rail-color: your-color;
+}
+```
 
 </details>

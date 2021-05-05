@@ -648,7 +648,7 @@ Available functions:
 
 [btn-close__in-and-out.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btn-close/btn-close__in-and-out.scss)
 
-`@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
+`@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-close/btn-close__in-and-out';`
 
 </details>
 

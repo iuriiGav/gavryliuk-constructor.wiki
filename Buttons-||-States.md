@@ -78,7 +78,11 @@
 
 `@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-all';`
 
+***
 
+</details>
+
+<details>
 
   <summary>Rectangular wrap</summary> <br>
 

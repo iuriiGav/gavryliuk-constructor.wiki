@@ -4,15 +4,23 @@
 
 <details>
 
+  <summary>2D</summary> <br>
+
+
+
+<details>
+
+</details>
+
   <summary>Rectangular wrap</summary> <br>
 
 **!!! Works ONLY with `btnc--square`**
 
 **Import SCSS file:**
 
-[btnc__h-rect.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h-rect.scss)
+[btnc__h-rect.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/states/hover/btnc__h-rect.scss)
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h-rect';`
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/btnc__h-rect';`
 
 **Add class** `btnc__h--rect`
 
@@ -89,9 +97,9 @@
 
 **Import SCSS file:**
 
-[btnc__h--rails.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h--rails.scss)
+[btnc__h--rails.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/states/hover/btnc__h--rails.scss)
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btnc/states/hover/btnc__h--rails';`
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/btnc__h--rails';`
 
 **Add class** `btnc__h--rails`
 

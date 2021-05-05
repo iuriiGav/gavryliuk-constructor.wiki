@@ -4,7 +4,7 @@
 
 <details>
 
-  <summary>Rectangular wrap</summary>
+  <summary>Rectangular wrap</summary> <br>
 
 **!!! Works ONLY with `btnc--square`**
 

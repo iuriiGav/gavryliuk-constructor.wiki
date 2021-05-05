@@ -80,12 +80,6 @@
 
 
 
-
-
-<details>
-
-</details>
-
   <summary>Rectangular wrap</summary> <br>
 
 **!!! Works ONLY with `btnc--square`**

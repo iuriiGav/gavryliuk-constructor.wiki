@@ -83,7 +83,67 @@
 </details>
 
 <details>
+  <summary>Background</summary> <br>
 
+## Swap text and background colors:
+
+1. Import hover mixin:
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__c-swap';`
+
+
+2. Create a class to swap the color: 
+
+```
+.hov__c-swap {
+    @include hov__c-swap(color-1 ,color-2);
+}
+```
+
+Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**. Make as many classes as you need with this mixin to cover all your buttons.
+
+## Background sliding in (_from top, bottom, left or right_)
+
+1. Import hover mixin:
+
+* `hov__cs--x` for sliding from left and right
+
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__cs--x';`
+
+
+* `hov__cs--y` for sliding from top to bottom
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__cs--y";`
+
+2. Create a class to activate the hover:
+
+```
+.hov__cs--right {
+    
+    @include hov__cs--x($color, $bg-color, 0, 50%);
+}
+.hov__cs--left {
+    
+    @include hov__cs--x($color, $bg-color, 100%, 50%);
+}
+.hov__cs--top {
+    
+    @include hov__cs--y($color, $bg-color, 50%, 0%);
+}
+.hov__cs--bottom {
+    
+    @include hov__cs--y($color, $bg-color, 50%, 100%);
+}
+```
+
+Here change only `$color` (for text color) and `$bg-color` (for background color). Leave the percentages how they are for appropriate effect.
+
+
+</details>
+
+
+<details>
   <summary>Rectangular wrap</summary> <br>
 
 **!!! Works ONLY with `btnc--square`**

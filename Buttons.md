@@ -573,10 +573,10 @@ Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 
 ```
 
-  <a class="ig-dropdown-arrow-icon" data-js-trigger="btn-dropdown-indicator">
-      <span class="ig-dropdown-arrow-icon__left-bar"></span>
-      <span class="ig-dropdown-arrow-icon__right-bar"></span>
-  </a>
+<a class="btn-dropdown__triangle-outline" data-js-trigger="btn-dropdown-indicator">
+    <span class="btn-dropdown__triangle-outline__left-bar"></span>
+    <span class="btn-dropdown__triangle-outline__right-bar"></span>
+</a>
 
 ```
 
@@ -587,7 +587,7 @@ Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 `@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/dropdown-arrow-icon/dropdown-arrow-icon';`
 
 
-Disable any css hover effects adding class `ig-dropdown-arrow-icon-noHover` to `<a>` tag: `class="ig-dropdown-arrow-icon ig-dropdown-arrow-icon-noHover"`
+Disable any css hover effects adding class `btn-dropdown__triangle-outline-noHover` to `<a>` tag: `class="ig-dropdown-arrow-icon btn-dropdown__triangle-outline-noHover"`
 
 **Import JS file:** 
 
@@ -610,6 +610,15 @@ Available functions:
 `import { animateArrowInDropdoenItem } from 'path/to/file/../node_modules/wp-ig-components/js/global/buttons/dropdown-arrow-icon';`
 
 `animateArrowInDropdoenItem(navName, breakpoint)`
+
+**Change button color:** 
+
+```
+.btn-dropdown__triangle-outline {
+  --btn-dropdown-triangle-outline-color: your-color;
+}
+```
+
 
 </details>
 

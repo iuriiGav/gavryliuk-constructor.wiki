@@ -650,6 +650,14 @@ Available functions:
 
 `@import 'path/to/file/../node_modules/wp-ig-components/scss/components/buttons/btn-close/btn-close__in-and-out';`
 
+**Adjust the color:**
+
+```
+.btn-close__in-and-out {
+  --btn-close-in-and-out-color: your-color;
+}
+```
+
 </details>
 
 ###  Button Close - Gudzyk

@@ -135,6 +135,14 @@ Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**
     
     @include hov__cs--y($color, $bg-color, 50%, 100%);
 }
+.hov__cs--center-x {
+    
+    @include hov__cs--x(white, var(--color-4), 50%, false);
+}
+.hov__cs--center-y {
+    
+    @include hov__cs--y(white, var(--color-4), 50%, false);
+}
 ```
 
 Here change only `$color` (for text color) and `$bg-color` (for background color). Leave the percentages how they are for appropriate effect.

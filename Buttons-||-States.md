@@ -74,6 +74,9 @@
 
 `@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__buzz-once';`<br> <br>
 
+### All effects in one file:
+
+`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-all';`
 
 
 

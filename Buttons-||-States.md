@@ -137,11 +137,11 @@ Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**
 }
 .hov__cs--center-x {
     
-    @include hov__cs--x(white, var(--color-4), 50%, false);
+    @include hov__cs--x($color, $bg-color, 50%, false);
 }
 .hov__cs--center-y {
     
-    @include hov__cs--y(white, var(--color-4), 50%, false);
+    @include hov__cs--y($color, $bg-color, 50%, false);
 }
 ```
 

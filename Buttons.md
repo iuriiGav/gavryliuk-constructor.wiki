@@ -573,7 +573,7 @@ Example: `animateHamburgerBtnArrowAndRing('ig-fspnc-nav-is-open');`
 
 ```
 
-  <a class="ig-dropdown-arrow-icon">
+  <a class="ig-dropdown-arrow-icon" data-js-trigger="btn-dropdown-indicator">
       <span class="ig-dropdown-arrow-icon__left-bar"></span>
       <span class="ig-dropdown-arrow-icon__right-bar"></span>
   </a>

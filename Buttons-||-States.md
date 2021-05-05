@@ -102,7 +102,7 @@
 
 Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**. Make as many classes as you need with this mixin to cover all your buttons.
 
-## Background sliding in (_from top, bottom, left or right_)
+## Background sliding in (_from top, bottom, left, right, center out, center in_)
 
 1. Import hover mixin:
 
@@ -146,6 +146,33 @@ Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**
 ```
 
 Here change only `$color` (for text color) and `$bg-color` (for background color). Leave the percentages how they are for appropriate effect.
+
+**To make background change from sides to the center:**
+
+1. Import SCSS:
+
+* For horizontal:
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__sc--center-x--in";`
+
+* For vertical:
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__sc--center-y--in";`
+
+2. Activate this mixin in a class:
+
+```
+.hov__cs--center-y--in {
+    
+    @include hov__cs--y--in(text-color, bg-before-hover, bg-after-hover, 50%, false);
+}
+
+
+.hov__cs--center-x--in {
+    
+    @include hov__cs--x--in(text-color, bg-before-hover, bg-after-hover, 50%, false);
+}
+```
 
 
 </details>

@@ -418,6 +418,23 @@ _you can use rgba colors to make change background opacity to one you need_
 }
 ```
 
+***
+
+`.hov__shadow-pop`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__shadow-pop";`
+
+**Adjust colors**
+
+_you can use rgba colors for shadow for better effect controlling opacity_
+
+```
+.hov__shadow-pop {
+--hov-shadow-pop-bg-color: your-color;
+--hov-shadow-pop-shadow-color: your-color-2;
+}
+```
+
 
 </details>
 

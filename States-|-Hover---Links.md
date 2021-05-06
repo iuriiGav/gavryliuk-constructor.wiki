@@ -325,6 +325,122 @@ Example:
 
 ***
 
+`.hov-l__bx`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bx";`
+
+
+
+**Adjust border color, height and distance **
+
+
+```
+.hov-l__bx {
+  --hov-l-bx-shape-color: #7e5f84;
+  --hov-l-bx-border-height: 2px;
+  --hov-l-bx-border-distance: 20px;
+}
+```
+
+
+
+***
+
+
+
+
+</details>
+
+
+
+<details>
+  <summary>Extra Content</summary> <br>
+
+`.hov-l__bg-circle`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bg-circle";`
+
+
+
+
+**Adjust look**
+
+
+```
+.hov-l__bg-circle {
+  --hov-l-bg-circle-circle-color: your-color;
+  --hov-l-bg-circle-initial-border-size: 2px;
+  --hov-l-bg-circle-small-circle-radius: 6.25rem;
+  --hov-l-bg-circle-big-circle-radius: 5.625rem;
+  --hov-l-bg-circle-big-circle-border-width: 6px;
+}
+```
+
+
+
+***
+
+
+`.hov-l__bg-shape-custom`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bg-shape-custom";`
+
+
+
+
+**Adjust look**
+
+
+```
+.hov-l__bg-shape-custom{
+  --hov-l-bg-shape-custom-shape-color: rgba(0, 0, 0, 0.1);
+  --hov-l-bg-shape-custom-initial-border-size: 2px;
+  --hov-l-bg-shape-custom-small-shape-width: 5.25rem;
+  --hov-l-bg-shape-custom-small-shape-height: 5.25rem;
+  --hov-l-bg-shape-custom-big-shape-width: 4.625rem;
+  --hov-l-bg-shape-custom-big-shape-height: 4.625rem;
+  --hov-l-bg-shape-custom-big-shape-border-width: 6px;
+
+  // shape manipulations
+
+  --hov-l-bg-shape-custom-shape-border-radius: 10px;
+  --hov-l-bg-shape-custom-initial-rotation: 0;
+  --hov-l-bg-shape-custom-hovered-rotation: 135deg;
+}
+```
+
+_Play with different values until you are happy with your shape_
+
+***
+
+`.hov-l__shape-bottom`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__shape-bottom";`
+
+
+
+**Adjust look**
+
+
+```
+.hov-l__shape-bottom {
+  --hov-l-shape-bottom-content: "•";
+  --hov-l-shape-bottom-content-distance: 10px;
+  --hov-l-shape-bottom-content-font-size: 1.2em;
+  --hov-l-shape-bottom-content-color: #fff;
+  --hov-l-shape-bottom-content-distance-from-link-to-content: 0;
+}
+```
+
+
+
+***
+
+</details>
+
+<details>
+  <summary>Text Transform</summary> <br>
+
 `.hov-l__bb-text-fill`
 
 `@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-fill";`
@@ -332,7 +448,7 @@ Example:
 **HTML Code:**
 
 ```
-<a class="hov-l__bb-text-fill" data-css-hov-l="hov-l__bb-text-fill">Link text</a>
+<a class="hov-l__bb-text-fill" data-css-hov-l="Link text">Link text</a>
 ```
 
 
@@ -351,7 +467,56 @@ Example:
 ***
 
 
-</details>
 
+`.hov-l__text-shrink`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-shrink";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__text-shrink" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust color**
+
+
+```
+.hov-l__text-shrink {
+  --hov-l-text-shrink-color: your-color;
+}
+```
+
+***
+
+`.hov-l__text-transform-and-bb`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-transform-and-bb";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__text-transform-and-bb" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust colors and border**
+
+
+```
+.hov-l__text-transform-and-bb {
+  --hov-l-text-transform-and-bb-overlay-color: #fff;
+  --hov-l-text-transform-and-bb-overlay-text-shadow: rgba(255, 255, 255, 0.1);
+  --hov-l-text-transform-and-bb-border-bottom-height: 2px;
+}
+```
+
+***
+
+
+
+
+</details>
 
 

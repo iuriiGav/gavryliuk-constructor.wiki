@@ -270,7 +270,7 @@ Example:
 `@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-full-zb";`
 
 
-**Adjust border color, opacity and thinkness**
+**Adjust border color, opacity and thickness**
 
 
 ```
@@ -295,6 +295,35 @@ Example:
 
 ***
 
+`.hov-l__b-hidden-text`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-hidden-text";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__b-hidden-text">
+    <span>Button Text</span>
+    <span class="hov-l__b-hidden-text__invisible">Extra info here</span>
+</a>
+```
+
+
+**Adjust text and border color, bottom border spacing depending on font size and and top border thickness**
+
+
+```
+.hov-l__b-hidden-text {
+--hov-l-b-hidden-text-invisible-el-color: your-color-1;
+--hov-l-b-hidden-text-border-color: your-color-2;
+--hov-l-b-hidden-text-bottom-border-spacing: 25px;
+--hov-l-b-hidden-text-top-border-height-after-hover: 6px;
+}
+```
+
+
+
+***
 
 </details>
 

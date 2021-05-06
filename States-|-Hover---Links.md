@@ -235,6 +235,66 @@ Example:
 
 ***
 
+`.hov-l__b-full-zt`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-full-zt";`
+
+
+**Adjust border color, opacity and thinkness**
+
+
+```
+.hov-l__b-full-zt {
+  --hov-l-b-full-zt-color-before-hover: your-color;
+  --hov-l-b-full-zt-color-after-hover: your-color-2;
+  --hov-l-b-full-zt-opacity-border-before-hover: 1;
+  --hov-l-b-full-zt-opacity-border-after-hover: 1;
+  --hov-l-b-full-zt-border-thickness: 3px;
+}
+```
+
+**Adjust padding to make the border appealing**
+
+Example:
+
+```
+.your-link {
+           padding: .4em 1em;
+}
+```
+
+***
+
+`.hov-l__b-full-zb`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-full-zb";`
+
+
+**Adjust border color, opacity and thinkness**
+
+
+```
+.hov-l__b-full-zb {
+  --hov-l-b-full-zb-color-before-hover: your-color-1;
+  --hov-l-b-full-zb-color-after-hover: your-color-2;
+  --hov-l-b-full-zb-opacity-border-before-hover: 1;
+  --hov-l-b-full-zb-opacity-border-after-hover: 1;
+  --hov-l-b-full-zb-border-thickness: 3px;
+}
+```
+
+**Adjust padding to make the border appealing**
+
+Example:
+
+```
+.your-link {
+           padding: .4em 1em;
+}
+```
+
+***
+
 
 </details>
 

@@ -436,33 +436,50 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 ```
 
 
-</details>
+***
 
 
-<details>
-  <summary>Rectangular wrap</summary> <br>
+`.hov__rails`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__rails";`
+
+
+
+**Adjust rails colors:**
+
+```
+.hov__rails {
+    --hov-rails-rail-color: your-color;
+}
+```
+
+
+***
+
 
 **!!! Works ONLY with `btnc--square`**
 
+`.hov__rect`
+
 **Import SCSS file:**
 
-[btnc__h-rect.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/states/hover/btnc__h-rect.scss)
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/btnc__h-rect';`
 
-**Add class** `btnc__h--rect`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__rect";`
+
+
 
 **Adjust color:**
 
 ```
-.btnc__h--rect {
---btnc-h-rect-color: #fff;
+.hov__rect {
+  --btnc-h-rect-color: your-color;
 }
 ```
 **Adjust svg height if needed:**
 
 ```
-.btnc__h--rect {
+.hov__rect {
   &.btnc {
     svg {
       height: 2.2rem;
@@ -495,7 +512,7 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 **Adjust the stroke on hover** (_adjust second number in stroke-dasharray_):
 
 ```
-.btnc__h--rect:hover {
+.hov__rect:hover {
   &.btnc svg rect {
     stroke-dasharray: 15, 140;
   }
@@ -519,24 +536,7 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 
 </details>
 
-<details>
 
-  <summary>Rails</summary> <br>
 
-**Import SCSS file:**
 
-[btnc__h--rails.scss](https://github.com/iuriiGav/gavryliuk-constructor/blob/master/wp-ig-components/scss/states/hover/btnc__h--rails.scss)
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/btnc__h--rails';`
-
-**Add class** `btnc__h--rails`
-
-**Adjust rails colors:**
-
-```
-.btnc__h--rails {
-    --btnc-h-rails-rail-color: your-color;
-}
-```
-
-</details>

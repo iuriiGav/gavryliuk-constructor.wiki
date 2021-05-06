@@ -303,7 +303,7 @@ Example:
 
 ```
 <a class="hov-l__b-hidden-text">
-    <span>Button Text</span>
+    <span>Link Text</span>
     <span class="hov-l__b-hidden-text__invisible">Extra info here</span>
 </a>
 ```
@@ -324,6 +324,32 @@ Example:
 
 
 ***
+
+`.hov-l__bb-text-fill`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-fill";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__bb-text-fill" data-css-hov-l="hov-l__bb-text-fill">Link text</a>
+```
+
+
+**Adjust color and border thickness**
+
+
+```
+.hov-l__bb-text-fill {
+--hov-l-bb-text-fill-color: your-color;
+--hov-l-bb-text-fill-border-size: 2px;
+}
+```
+
+
+
+***
+
 
 </details>
 

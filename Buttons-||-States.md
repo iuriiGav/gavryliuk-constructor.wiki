@@ -379,6 +379,50 @@ _Make the same color as button background_
 
 
 <details>
+
+  <summary>Uncategorized</summary> <br>
+
+`.hov__bg-to-rails`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__bg-to-rails";`
+
+**Adjust colors**
+
+_you can use rgba colors to make change background opacity to one you need_
+
+```
+.hov__bg-to-rails {
+  --hov-bg-to-rails-text-color: your-color;
+  --hov-bg-to-rails-background-color: your-color-2;
+  --hov-bg-to-rails-rails-color: your-color-3;
+}
+```
+
+
+***
+
+`.hov__bg-to-border`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__bg-to-border";`
+
+
+**Adjust colors**
+
+_you can use rgba colors to make change background opacity to one you need_
+
+```
+.hov__bg-to-border {
+  --hov-bg-to-border-text-color: your-color;
+  --hov-bg-to-border-background-color: your-color-2;
+  --hov-bg-to-border-border-color: your-color-3;
+}
+```
+
+
+</details>
+
+
+<details>
   <summary>Rectangular wrap</summary> <br>
 
 **!!! Works ONLY with `btnc--square`**

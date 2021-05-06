@@ -307,6 +307,74 @@ _Make the same color as button background_
 `@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-rounder";`
 
 
+
+***
+
+`.hov__border-underline`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-underline";`
+
+**This class takes a base** ` hov__border-underline` **and modifier** `hov__border-underline--fl`, `hov__border-underline--fc`, `hov__border-underline--fr`
+
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-underline {
+  --hov-border-underline-color: your-color;
+}
+
+```
+
+
+***
+
+
+`.hov__border-overline`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-overline";`
+
+**This class takes a base** ` hov__border-overline` **and modifier** `hov__border-overline--fl`, `hov__border-overline--fc`, `hov__border-overline--fr`
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-overline {
+  --hov-border-overline-color: your-color;
+}
+
+```
+
+
+***
+
+`.hov__border-reveal`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-reveal";`
+
+**This class takes a base** `hov__border-reveal` **and modifier** `hov__border-reveal--t`, `hov__border-reveal--b`
+
+
+**Adjust colors**
+
+_Make the same color as button background_
+
+```
+.hov__border-reveal {
+  --hov-border-reveal-color: your-color-here;
+}
+
+```
+
+
+***
+
+
+
 </details>
 
 

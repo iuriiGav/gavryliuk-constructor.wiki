@@ -181,6 +181,61 @@ Example:
 
 ***
 
+`.hov-l__bbt-up`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bbt-up";`
+
+
+**Adjust color and opacity**
+
+
+```
+.hov-l__bbt-up {
+  --hov-l-bbt-up-color: your-color;
+  --hov-l-bbt-up-opacity: 1;
+}
+```
+
+**Adjust padding to make the border appealing**
+
+Example:
+
+```
+.your-link {
+           padding: .4em 0;
+}
+```
+
+***
+
+`.hov-l__btb-down`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__btb-down";`
+
+
+**Adjust color and opacity**
+
+
+```
+.hov-l__btb-down {
+  --hov-l-btb-down-color: your-color;
+  --hov-l-btb-down-opacity: 1;
+}
+```
+
+**Adjust padding to make the border appealing**
+
+Example:
+
+```
+.your-link {
+           padding: .4em 0;
+}
+```
+
+***
+
+
 </details>
 
 

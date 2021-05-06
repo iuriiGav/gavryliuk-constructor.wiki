@@ -347,6 +347,42 @@ Example:
 ***
 
 
+`.hov-l__btb-and-t`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__btb-and-t";`
+
+
+
+**Adjust border and text color** _(if you want to keep the same color of text, just give it the same color as the text before hover)_, adjust where the border appears from and its distance from text **
+
+
+
+
+```
+.hov-l__btb-and-t {
+  --hov-l-btb-and-t-border-color: #fff;
+  --hov-l-btb-and-t-text-color: #1c1f2e;
+  --hov-l-btb-and-t-border-top-distance-before-hover: -10px;
+  --hov-l-btb-and-t-border-bottom-distance-before-hover: 10px;
+  --hov-l-btb-and-t-border-top-distance-after-hover: -4px;
+  --hov-l-btb-and-t-border-bottom-distance-after-hover: 4px;
+}
+```
+
+_By default, border appears from farther away. For border to appear from within a text use this:_
+
+```
+  --hov-l-btb-and-t-border-top-distance-before-hover: 10px;
+  --hov-l-btb-and-t-border-bottom-distance-before-hover: -10px;
+```
+
+
+***
+
+
+
+
+
 
 
 </details>

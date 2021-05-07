@@ -609,6 +609,55 @@ This effect takes a base class `hov-l__b-two-corners` and a modifier:
 
 * `hov-l__b-two-corners--tlbr` - top left and bottom right
 
+**Example:**
+
+```
+<a class="hov-l__b-two-corners hov-l__b-two-corners--bltr">Link text</a>
+```
+
+
+**Adjust:**
+
+
+
+```
+.hov-l__b-two-corners {
+  --hov-l-b-two-corners-border-type: dashed;
+  --hov-l-b-two-corners-border-height: 3px;
+  --hov-l-b-two-corners-border-color: #e8efff;
+  --hov-l-b-two-corners-transition-speed: .2s;
+}
+```
+
+ _`--hov-l-b-two-corners-border-type:` - you can chose between_
+*  dashed, 
+* solid, 
+* dotted, 
+* double, 
+* groove, 
+* ridge, 
+* inset, 
+* outset
+
+
+***
+
+`.hov-l__b-from-two-sides`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-from-two-sides";`
+
+This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
+
+* `hov-l__b-from-two-sides--b` - border slides in the bottom
+
+* `hov-l__b-from-two-sides--t` - border slides on the top
+
+**Example:**
+
+```
+<a class="hov-l__b-from-two-sides hov-l__b-from-two-sides--b" tabindex="0">Link text</a>
+```
+
 
 **Adjust:**
 
@@ -866,6 +915,26 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 ```
 .hov-l__text-fill {
   --hov-l-text-fill-color: #e8efff;
+}
+```
+
+
+***
+
+`.hov-l__bb-text-color-change-subtle`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-color-change-subtle";`
+
+
+**Adjust:**
+
+
+```
+.hov-l__bb-text-color-change-subtle {
+  --border-color: #b6aec8;
+  --border-size: 1px;
+  --hov-text-color: #b6aec8;
+  --transition-speed: 0.2s;
 }
 ```
 

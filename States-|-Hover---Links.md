@@ -531,10 +531,18 @@ _Play with different values until you are happy with your shape_
 
 `@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-fill";`
 
-**HTML Code:**
+This effect takes base class `.hov-l__bb-text-fill` and a modifier:
+
+* `hov-l__bb-text-fill--lr` - text fills from left to right
+* `hov-l__bb-text-fill--rl` - text fills from right to left
+* `hov-l__bb-text-fill--tb` - text fills from top to bottom
+* `hov-l__bb-text-fill--bt` - text fills from bottom to top
+
+
+**Example:**
 
 ```
-<a class="hov-l__bb-text-fill" data-css-hov-l="Link text">Link text</a>
+<a class="hov-l__bb-text-fill hov-l__bb-text-fill--lr" data-css-hov-l="Link text">Link text</a>
 ```
 
 

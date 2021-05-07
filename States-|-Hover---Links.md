@@ -741,6 +741,42 @@ This effect takes a base class `hov-l__b-color-change` and a modifier:
 
 ***
 
+`.hov-l__b-double`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-double";`
+
+This effect takes a base class `hov-l__b-double` and a modifier:
+
+* `hov-l__b-double--lr` - borders slide from left
+* `hov-l__b-double--rl` - borders slide from right
+* `hov-l__b-double--cross` - borders slide from opposite sides
+* `hov-l__b-double--cross--reverse` - borders slide from opposite sides reversed direction
+
+
+
+**Example:**
+
+```
+<a class="hov-l__b-double hov-l__b-double--lr">Link text</a>
+```
+
+
+**Adjust:**
+
+
+
+```
+.hov-l__b-double {
+--hov-l-b-double-border-color: #e8efff;
+--hov-l-b-double-border-height: .15rem;
+--hov-l-b-double-transition-speed: .5s;
+--hov-l-b-double-border-margin: -.25em;
+}
+```
+
+
+***
+
 
 </details>
 
@@ -996,6 +1032,36 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 ***
 
+`.hov-l__scale`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__scale";`
+
+**This class takes a base class** `hov-l__scale` **and a modifier:** 
+
+* `hov-l__scale--up` - scale text up
+* `hov-l__scale--down` - scale text down
+
+
+**Example:**
+
+```
+<a class="hov-l__scale hov-l__scale--up">Link text</a>
+```
+
+
+**Adjust:**
+
+
+```
+.hov-l__scale {
+  --hov-l-scale-amount-up: 1.05;
+  --hov-l-scale-amount-down: 0.95;
+  --hov-l-scale-animation-speed: 0.1s;
+}
+```
+
+
+***
 </details>
 
 

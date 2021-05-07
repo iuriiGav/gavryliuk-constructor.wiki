@@ -385,6 +385,33 @@ _By default, border appears from farther away. For border to appear from within 
 
 ***
 
+`.hov-l__b-corners`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-corners";`
+
+**Example:**
+
+_Note, link text **must** be wrapped in `<span></span>` tag._
+
+```
+<a class="hov-l__b-corners"><span>Link text<span></a>
+```
+
+
+**Adjust color, padding and size:**
+
+
+```
+.hov-l__b-corners {
+  --hov-l-b-corners-padding: 0.425em 1.05em;
+  --hov-l-b-corners-corner-size: 5px;
+  --hov-l-b-corners-corner-thickness: 2px;
+  --hov-l-b-corners-corner-color: #e8efff;
+}
+```
+
+
+***
 
 
 

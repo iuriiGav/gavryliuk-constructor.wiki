@@ -407,9 +407,11 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
   --hov-l-b-corners-corner-size: 5px;
   --hov-l-b-corners-corner-thickness: 2px;
   --hov-l-b-corners-corner-color: #e8efff;
+  --hov-l-b-corners-corner-distance: 5px;
 }
 ```
 
+_Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) will make corners come from outside to inside_
 
 ***
 

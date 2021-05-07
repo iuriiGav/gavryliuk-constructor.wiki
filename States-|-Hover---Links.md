@@ -351,24 +351,24 @@ _By default, border appears from farther away. For border to appear from within 
 ***
 
 
-`.hov-l__slide`
+`.hov-l__b-slide`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__slide";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-slide";`
 
-**This class takes a base class** `hov-l__slide` **and a modifier:** 
+**This class takes a base class** `hov-l__b-slide` **and a modifier:** 
 
-* `hov-l__slide--bb-from-left` - border bottom sliding from left
-* `hov-l__slide--bb-from-right` - border bottom sliding from right
-* `hov-l__slide--bb-from-center` - border bottom sliding from center
+* `hov-l__b-slide--bb-from-left` - border bottom sliding from left
+* `hov-l__b-slide--bb-from-right` - border bottom sliding from right
+* `hov-l__b-slide--bb-from-center` - border bottom sliding from center
 
-* `hov-l__slide--bt-from-left` - border top sliding from left
-* `hov-l__slide--bt-from-right` - border top sliding from right
-* `hov-l__slide--bt-from-center` - border top sliding from center
+* `hov-l__b-slide--bt-from-left` - border top sliding from left
+* `hov-l__b-slide--bt-from-right` - border top sliding from right
+* `hov-l__b-slide--bt-from-center` - border top sliding from center
 
 **Example:**
 
 ```
-<a class="hov-l__slide hov-l__slide--bt-from-center">Link text</a>
+<a class="hov-l__b-slide hov-l__b-slide--bt-from-center">Link text</a>
 ```
 
 
@@ -376,9 +376,39 @@ _By default, border appears from farther away. For border to appear from within 
 
 
 ```
-.hov-l__slide {
-  --hov-l-slide-color: #e8efff;
-  --hov-l-slide-border-height: 4px;
+.hov-l__b-slide {
+  --hov-l-b-slide-color: #e8efff;
+  --hov-l-b-slide-border-height: 4px;
+}
+```
+
+
+***
+
+`.hov-l__text-fill`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-fill";`
+
+**This class takes a base class** `hov-l__text-fill` **and a modifier:** 
+
+* `hov-l__text-fill--tb` - fill text from top to bottom
+* `hov-l__text-fill--bt` - fill text from bottom to top
+* `hov-l__text-fill--lr` - fill text from left to right
+* `hov-l__text-fill--rl` - fill text from right to left
+
+**Example:**
+
+```
+<a class="hov-l__text-fill hov-l__text-fill--rl" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust text color:**
+
+
+```
+.hov-l__text-fill {
+  --hov-l-text-fill-color: #e8efff;
 }
 ```
 

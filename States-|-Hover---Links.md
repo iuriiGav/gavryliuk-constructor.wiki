@@ -665,9 +665,9 @@ This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
 
 ```
 .hov-l__b-from-two-sides {
-  --border-color: #e8efff;
-  --border-height: 1px;
-  --transition-speed: 0.2s;
+  --hov-l-b-from-two-sides-border-color: #e8efff;
+  --hov-l-b-from-two-sides-border-height: 1px;
+  --hov-l-b-from-two-sides-transition-speed: 0.2s;
 }
 ```
 

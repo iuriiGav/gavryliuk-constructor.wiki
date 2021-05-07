@@ -295,35 +295,6 @@ Example:
 
 ***
 
-`.hov-l__b-hidden-text`
-
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-hidden-text";`
-
-**HTML Code:**
-
-```
-<a class="hov-l__b-hidden-text">
-    <span>Link Text</span>
-    <span class="hov-l__b-hidden-text__invisible">Extra info here</span>
-</a>
-```
-
-
-**Adjust text and border color, bottom border spacing depending on font size and and top border thickness**
-
-
-```
-.hov-l__b-hidden-text {
---hov-l-b-hidden-text-invisible-el-color: your-color-1;
---hov-l-b-hidden-text-border-color: your-color-2;
---hov-l-b-hidden-text-bottom-border-spacing: 25px;
---hov-l-b-hidden-text-top-border-height-after-hover: 6px;
-}
-```
-
-
-
-***
 
 `.hov-l__bx`
 
@@ -380,9 +351,39 @@ _By default, border appears from farther away. For border to appear from within 
 ***
 
 
+`.hov-l__slide`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__slide";`
+
+**This class takes a base class** `hov-l__slide` **and a modifier:** 
+
+* `hov-l__slide--bb-from-left` - border bottom sliding from left
+* `hov-l__slide--bb-from-right` - border bottom sliding from right
+* `hov-l__slide--bb-from-center` - border bottom sliding from center
+
+* `hov-l__slide--bt-from-left` - border top sliding from left
+* `hov-l__slide--bt-from-right` - border top sliding from right
+* `hov-l__slide--bt-from-center` - border top sliding from center
+
+**Example:**
+
+```
+<a class="hov-l__slide hov-l__slide--bt-from-center">Link text</a>
+```
 
 
+**Adjust border color and width:**
 
+
+```
+.hov-l__slide {
+  --hov-l-slide-color: #e8efff;
+  --hov-l-slide-border-height: 4px;
+}
+```
+
+
+***
 
 
 </details>
@@ -551,7 +552,35 @@ _Play with different values until you are happy with your shape_
 ***
 
 
+`.hov-l__b-hidden-text`
 
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-hidden-text";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__b-hidden-text">
+    <span>Link Text</span>
+    <span class="hov-l__b-hidden-text__invisible">Extra info here</span>
+</a>
+```
+
+
+**Adjust text and border color, bottom border spacing depending on font size and and top border thickness**
+
+
+```
+.hov-l__b-hidden-text {
+--hov-l-b-hidden-text-invisible-el-color: your-color-1;
+--hov-l-b-hidden-text-border-color: your-color-2;
+--hov-l-b-hidden-text-bottom-border-spacing: 25px;
+--hov-l-b-hidden-text-top-border-height-after-hover: 6px;
+}
+```
+
+
+
+***
 
 </details>
 

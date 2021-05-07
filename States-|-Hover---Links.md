@@ -676,6 +676,70 @@ This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
 
 ***
 
+`.hov-l__b-grow-subtle`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-grow-subtle";`
+
+This effect takes a base class `hov-l__b-grow-subtle` and a modifier:
+
+* `hov-l__b-grow-subtle--b` - border on the bottom
+
+* `hov-l__b-grow-subtle--t` - border on the top
+
+**Example:**
+
+```
+<a class="hov-l__b-grow-subtle hov-l__b-grow-subtle--b" tabindex="0">Link text</a>
+```
+
+
+**Adjust:**
+
+
+
+```
+.hov-l__b-grow-subtle {
+  --hov-l-b-grow-subtle-border-color: #e8efff;
+  --hov-l-b-grow-subtle-border-size: 1px;
+  --hov-l-b-grow-subtle-scale-on-hover-amount: 4;
+}
+```
+
+
+***
+
+`.hov-l__b-color-change`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-color-change";`
+
+This effect takes a base class `hov-l__b-color-change` and a modifier:
+
+* `hov-l__b-color-change--b` - border on the bottom
+
+* `hov-l__b-color-change--t` - border on the top
+
+**Example:**
+
+```
+<a class="hov-l__b-color-change hov-l__b-color-change--b" tabindex="0">Link text</a>
+```
+
+
+**Adjust:**
+
+
+
+```
+.hov-l__b-color-change {
+  --hov-l-b-color-change-border-color: #e8efff;
+  --hov-l-b-color-change-border-size: 1px;
+  --hov-l-b-color-change-border-size-hover: thin;
+  --hov-l-b-color-change-border-color-hover: #5caaef;
+}
+```
+
+
+***
 
 
 </details>

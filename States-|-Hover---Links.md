@@ -560,6 +560,83 @@ _Change `--hov-l-b-change-color-border-transform-origin` to change the direction
 ***
 
 
+`.hov-l__bb-grow`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-grow";`
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__bb-grow {
+  --hov-l-bb-grow-border-color: linear-gradient(110deg, #6aa7ff, #f1f1e6, #fff7d6, #a7aabc);
+  --hov-l-bb-grow-border-bottom-margin: 0.07em;
+  --hov-l-bb-grow-border-height-before-hover: 0.2em;
+  --hov-l-bb-grow-border-height-after-hover: 0.4em;
+}
+```
+
+
+***
+
+`.hov-l__b-in-and-out`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-in-and-out";`
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-in-and-out {
+  --hov-l-b-in-and-out-border-color: #e8efff;
+  --hov-l-b-in-and-out-border-height: 2px;
+  --hov-l-b-in-and-out-border-change-speed: 0.3s;
+}
+```
+
+
+***
+
+`.hov-l__b-two-corners`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-two-corners";`
+
+This effect takes a base class `hov-l__b-two-corners` and a modifier:
+
+* `hov-l__b-two-corners--bltr` - border bottom left and top right
+
+* `hov-l__b-two-corners--tlbr` - top left and bottom right
+
+
+**Adjust:**
+
+
+
+```
+.hov-l__b-two-corners {
+  --hov-l-b-two-corners-border-type: dashed;
+  --hov-l-b-two-corners-border-height: 3px;
+  --hov-l-b-two-corners-border-color: #e8efff;
+  --hov-l-b-two-corners-transition-speed: .2s;
+}
+```
+
+ _`--hov-l-b-two-corners-border-type:` - you can chose between_
+*  dashed, 
+* solid, 
+* dotted, 
+* double, 
+* groove, 
+* ridge, 
+* inset, 
+* outset
+
+
+***
+
+
 
 </details>
 

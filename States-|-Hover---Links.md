@@ -385,35 +385,7 @@ _By default, border appears from farther away. For border to appear from within 
 
 ***
 
-`.hov-l__text-fill`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-fill";`
-
-**This class takes a base class** `hov-l__text-fill` **and a modifier:** 
-
-* `hov-l__text-fill--tb` - fill text from top to bottom
-* `hov-l__text-fill--bt` - fill text from bottom to top
-* `hov-l__text-fill--lr` - fill text from left to right
-* `hov-l__text-fill--rl` - fill text from right to left
-
-**Example:**
-
-```
-<a class="hov-l__text-fill hov-l__text-fill--rl" data-css-hov-l="Link text">Link text</a>
-```
-
-
-**Adjust text color:**
-
-
-```
-.hov-l__text-fill {
-  --hov-l-text-fill-color: #e8efff;
-}
-```
-
-
-***
 
 
 </details>
@@ -608,6 +580,36 @@ _Play with different values until you are happy with your shape_
 }
 ```
 
+
+
+***
+
+`.hov-l__text-fill`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-fill";`
+
+**This class takes a base class** `hov-l__text-fill` **and a modifier:** 
+
+* `hov-l__text-fill--tb` - fill text from top to bottom
+* `hov-l__text-fill--bt` - fill text from bottom to top
+* `hov-l__text-fill--lr` - fill text from left to right
+* `hov-l__text-fill--rl` - fill text from right to left
+
+**Example:**
+
+```
+<a class="hov-l__text-fill hov-l__text-fill--rl" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust text color:**
+
+
+```
+.hov-l__text-fill {
+  --hov-l-text-fill-color: #e8efff;
+}
+```
 
 
 ***

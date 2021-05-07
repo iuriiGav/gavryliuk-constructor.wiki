@@ -664,23 +664,14 @@ This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
 
 
 ```
-.hov-l__b-two-corners {
-  --hov-l-b-two-corners-border-type: dashed;
-  --hov-l-b-two-corners-border-height: 3px;
-  --hov-l-b-two-corners-border-color: #e8efff;
-  --hov-l-b-two-corners-transition-speed: .2s;
+.hov-l__b-from-two-sides {
+  --border-color: #e8efff;
+  --border-height: 1px;
+  --transition-speed: 0.2s;
 }
 ```
 
- _`--hov-l-b-two-corners-border-type:` - you can chose between_
-*  dashed, 
-* solid, 
-* dotted, 
-* double, 
-* groove, 
-* ridge, 
-* inset, 
-* outset
+
 
 
 ***

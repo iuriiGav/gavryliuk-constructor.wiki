@@ -549,8 +549,13 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
   --hov-l-b-change-color-border-bottom-size: 3px;
   --hov-l-b-change-color-border-bottom-color-before-hover: #e8efff;
   --hov-l-b-change-color-border-bottom-color-after-hover: #61a3ff;
+  --hov-l-b-change-color-border-transform-origin: left;
 }
 ```
+
+_Change `--hov-l-b-change-color-border-transform-origin` to change the direction of animation. Options:_
+
+`--hov-l-b-change-color-border-transform-origin: left || right || top;`
 
 ***
 

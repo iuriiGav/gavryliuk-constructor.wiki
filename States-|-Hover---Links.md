@@ -437,7 +437,7 @@ _Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) 
 
 `.hov-l__b-wrap-from-center`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-center;`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-center";`
 
 **Example:**
 
@@ -462,7 +462,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-from-corners`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-corners;`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-corners";`
 
 **Example:**
 
@@ -487,7 +487,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-wrap-around`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-around;`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-around";`
 
 **Example:**
 
@@ -513,7 +513,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-wrap-star`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-star;`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-star";`
 
 **Example:**
 
@@ -531,6 +531,24 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 .hov-l__b-wrap-wrap-star {
   --hov-l-b-wrap-wrap-star-border-color: white;
   --hov-l-b-wrap-wrap-star-border-height: 2px;
+}
+```
+
+***
+
+`.hov-l__b-change-color`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-change-color";`
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-change-color {
+  --hov-l-b-change-color-border-bottom-size: 3px;
+  --hov-l-b-change-color-border-bottom-color-before-hover: #e8efff;
+  --hov-l-b-change-color-border-bottom-color-after-hover: #61a3ff;
 }
 ```
 
@@ -774,4 +792,33 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 </details>
 
+
+<details>
+  <summary>Uncategorized</summary> <br>
+
+`.hov-l__highlighter-bounce`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__highlighter-bounce";`
+
+**Adjust:**
+
+
+```
+.hov-l__highlighter-bounce {
+  --hov-l-highlighter-bounce-border-color: rgba(236, 64, 122, 0.25);
+  --hov-l-highlighter-bounce-width: calc(100% - 46px);
+  --hov-l-highlighter-bounce-height: calc(100% - 26px);
+  --hov-l-highlighter-bounce-width-after-hover: 100%;
+  --hov-l-highlighter-bounce-height-after-hover: 80%;
+  --hov-l-highlighter-bounce-bottom-offset-after-hover: 4px;
+  --hov-l-highlighter-bounce-left-offset-after-hover: 4px;
+  --hov-l-highlighter-bounce-bottom-offset-before-hover: 4px;
+  --hov-l-highlighter-bounce-left-offset-before-hover: 32px;
+}
+```
+
+
+***
+
+</details>
 

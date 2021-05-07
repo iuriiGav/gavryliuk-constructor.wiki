@@ -416,6 +416,24 @@ _Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) 
 ***
 
 
+`.hov-l__b-tb-exchange`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-tb-exchange";`
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-tb-exchange {
+  --hov-l-b-tb-exchange-color-1: #797878;
+  --hov-l-b-tb-exchange-color-2: #e8efff;
+  --hov-l-b-tb-exchange-border-height: 2px;
+}
+```
+
+
+***
 
 </details>
 

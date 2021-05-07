@@ -435,6 +435,109 @@ _Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) 
 
 ***
 
+`.hov-l__b-wrap-from-center`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-center;`
+
+**Example:**
+
+_Note, link text **must** be wrapped in `<span></span>` tag._
+
+```
+<a class="hov-l__b-wrap-from-center"><span>Link text<span></a>
+```
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-wrap-from-center {
+--hov-l-b-wrap-from-center-border-color: white;
+--hov-l-b-wrap-from-center-border-height: 2px;
+}
+```
+
+***
+
+`.hov-l__b-wrap-from-corners`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-corners;`
+
+**Example:**
+
+_Note, link text **must** be wrapped in `<span></span>` tag._
+
+```
+<a class="hov-l__b-wrap-from-corners"><span>Link text<span></a>
+```
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-wrap-from-corners {
+    --hov-l-b-wrap-from-corners-border-color: white;
+    --hov-l-b-wrap-from-corners-border-height: 2px;
+}
+```
+
+***
+
+`.hov-l__b-wrap-wrap-around`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-around;`
+
+**Example:**
+
+_Note, link text **must** be wrapped in `<span></span>` tag._
+
+```
+<a class="hov-l__b-wrap-wrap-around"><span>Link text<span></a>
+```
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-wrap-wrap-around {
+  --hov-l-b-wrap-wrap-around-border-color: white;
+  --hov-l-b-wrap-wrap-around-border-height: 2px;
+}
+```
+
+***
+
+
+`.hov-l__b-wrap-wrap-star`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-star;`
+
+**Example:**
+
+_Note, link text **must** be wrapped in `<span></span>` tag._
+
+```
+<a class="hov-l__b-wrap-wrap-star"><span>Link text<span></a>
+```
+
+
+**Adjust border color and size:**
+
+
+```
+.hov-l__b-wrap-wrap-star {
+  --hov-l-b-wrap-wrap-star-border-color: white;
+  --hov-l-b-wrap-wrap-star-border-height: 2px;
+}
+```
+
+***
+
+
+
 </details>
 
 

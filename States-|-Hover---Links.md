@@ -1032,20 +1032,20 @@ This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
 
 ***
 
-`.hov-l-t__scale`
+`.hov-l__t-scale`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/text/hov-l-t__scale";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/text/hov-l__t-scale";`
 
-**This class takes a base class** `hov-l-t__scale` **and a modifier:** 
+**This class takes a base class** `hov-l__t-scale` **and a modifier:** 
 
-* `hov-l-t__scale--up` - scale text up
-* `hov-l-t__scale--down` - scale text down
+* `hov-l__t-scale--up` - scale text up
+* `hov-l__t-scale--down` - scale text down
 
 
 **Example:**
 
 ```
-<a class="hov-l-t__scale hov-l-t__scale--up">Link text</a>
+<a class="hov-l__t-scale hov-l__t-scale--up">Link text</a>
 ```
 
 
@@ -1053,7 +1053,7 @@ This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
 
 
 ```
-.hov-l-t__scale {
+.hov-l__t-scale {
   --hov-l-scale-amount-up: 1.05;
   --hov-l-scale-amount-down: 0.95;
   --hov-l-scale-animation-speed: 0.1s;

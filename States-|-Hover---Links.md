@@ -1,27 +1,4 @@
 
-<details>
-  <summary>Characters</summary> <br>
-
-`.hov-l__shape-char-lr`
-
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-char-lr";`
-
-
-**Adjust colors**
-
-_Give the characters you want to appear before and after link text on hover. Adjust left margin to make even spacing between character and text on both sides. Left margin must be in rem and negative_
-
-```
-.hov-l__shape-char-lr {
-  --hov-l-char-content-left: '<';
-  --hov-l-char-left-adjustment-margin-rem: -0.875rem;
-  --hov-l-char-content-right: '>';
-}
-
-```
-
-
-</details>
 
 <details>
   <summary>Border</summary> <br>
@@ -780,10 +757,143 @@ This effect takes a base class `hov-l__b-double` and a modifier:
 
 </details>
 
+<details>
+  <summary>Border and Text</summary> <br>
+
+`.hov-l__b-and-t-color-and-bb-change`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__b-and-t-color-and-bb-change" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust colors and border**
+
+
+```
+.hov-l__b-and-t-color-and-bb-change {
+  --hov-l-b-and-t-color-and-bb-change-overlay-color: #fff;
+  --hov-l-b-and-t-color-and-bb-change-overlay-text-shadow: rgba(255, 255, 255, 0.1);
+  --hov-l-b-and-t-color-and-bb-change-border-bottom-height: 2px;
+}
+```
+
+***
+
+`.hov-l__b-and-t-color-and-bb-change-subtle`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change-subtle";`
+
+
+**Adjust:**
+
+
+```
+.hov-l__b-and-t-color-and-bb-change-subtle {
+  --hov-l-b-and-t-color-and-bb-change-subtle-border-color: #b6aec8;
+  --hov-l-b-and-t-color-and-bb-change-subtle-border-size: 1px;
+  --hov-l-b-and-t-color-and-bb-change-subtle-hov-text-color: #5C5976;
+  --hov-l-b-and-t-color-and-bb-change-subtle-transition-speed: 0.2s;
+}
+```
+
+
+***
+
+`.hov-l__b-and-t-fill`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-fill";`
+
+This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
+
+* `hov-l__b-and-t-fill--lr` - text fills from left to right
+* `hov-l__b-and-t-fill--rl` - text fills from right to left
+* `hov-l__b-and-t-fill--tb` - text fills from top to bottom
+* `hov-l__b-and-t-fill--bt` - text fills from bottom to top
+
+
+**Example:**
+
+```
+<a class="hov-l__b-and-t-fill hov-l__b-and-t-fill--lr" data-css-hov-l="Link text">Link text</a>
+```
+
+
+**Adjust color and border thickness**
+
+
+```
+.hov-l__b-and-t-fill {
+  --hov-l-b-and-t-fill-color: #e8efff;
+  --hov-l-b-and-t-fill-border-size: 2px;
+}
+```
+
+
+
+***
+
+`.hov-l__b-and-t-hidden-text`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-hidden-text";`
+
+**HTML Code:**
+
+```
+<a class="hov-l__b-and-t-hidden-text">
+    <span>Link Text</span>
+    <span class="hov-l__b-and-t-hidden-text__invisible">Extra info here</span>
+</a>
+```
+
+
+**Adjust text and border color, bottom border spacing depending on font size and and top border thickness**
+
+
+```
+.hov-l__b-and-t-hidden-text {
+  --hov-l-b-and-t-hidden-text-invisible-el-color: rgba(0, 0, 0, 0.4);
+  --hov-l-b-and-t-hidden-text-border-color: #e8efff;
+  --hov-l-b-and-t-hidden-text-bottom-border-spacing: 25px;
+  --hov-l-b-and-t-hidden-text-top-border-height-after-hover: 6px;
+}
+```
+
+
+
+***
+
+</details>
 
 
 <details>
-  <summary>Extra Content</summary> <br>
+  <summary>Shapes</summary> <br>
+
+`.hov-l__shape-char-lr`
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-char-lr";`
+
+
+**Adjust colors**
+
+_Give the characters you want to appear before and after link text on hover. Adjust left margin to make even spacing between character and text on both sides. Left margin must be in rem and negative_
+
+```
+.hov-l__shape-char-lr {
+  --hov-l-char-content-left: '<';
+  --hov-l-char-left-adjustment-margin-rem: -0.875rem;
+  --hov-l-char-content-right: '>';
+}
+
+```
+
+
+***
+
 
 `.hov-l__shape-bg-circle`
 
@@ -870,38 +980,7 @@ _Play with different values until you are happy with your shape_
 <details>
   <summary>Text Transform</summary> <br>
 
-`.hov-l__b-and-t-fill`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-fill";`
-
-This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
-
-* `hov-l__b-and-t-fill--lr` - text fills from left to right
-* `hov-l__b-and-t-fill--rl` - text fills from right to left
-* `hov-l__b-and-t-fill--tb` - text fills from top to bottom
-* `hov-l__b-and-t-fill--bt` - text fills from bottom to top
-
-
-**Example:**
-
-```
-<a class="hov-l__b-and-t-fill hov-l__b-and-t-fill--lr" data-css-hov-l="Link text">Link text</a>
-```
-
-
-**Adjust color and border thickness**
-
-
-```
-.hov-l__b-and-t-fill {
-  --hov-l-b-and-t-fill-color: #e8efff;
-  --hov-l-b-and-t-fill-border-size: 2px;
-}
-```
-
-
-
-***
 
 
 
@@ -927,60 +1006,10 @@ This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
 
 ***
 
-`.hov-l__b-and-t-color-and-bb-change`
-
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change";`
-
-**HTML Code:**
-
-```
-<a class="hov-l__b-and-t-color-and-bb-change" data-css-hov-l="Link text">Link text</a>
-```
-
-
-**Adjust colors and border**
-
-
-```
-.hov-l__b-and-t-color-and-bb-change {
-  --hov-l-b-and-t-color-and-bb-change-overlay-color: #fff;
-  --hov-l-b-and-t-color-and-bb-change-overlay-text-shadow: rgba(255, 255, 255, 0.1);
-  --hov-l-b-and-t-color-and-bb-change-border-bottom-height: 2px;
-}
-```
-
-***
-
-
-`.hov-l__b-and-t-hidden-text`
-
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-hidden-text";`
-
-**HTML Code:**
-
-```
-<a class="hov-l__b-and-t-hidden-text">
-    <span>Link Text</span>
-    <span class="hov-l__b-and-t-hidden-text__invisible">Extra info here</span>
-</a>
-```
-
-
-**Adjust text and border color, bottom border spacing depending on font size and and top border thickness**
-
-
-```
-.hov-l__b-and-t-hidden-text {
-  --hov-l-b-and-t-hidden-text-invisible-el-color: rgba(0, 0, 0, 0.4);
-  --hov-l-b-and-t-hidden-text-border-color: #e8efff;
-  --hov-l-b-and-t-hidden-text-bottom-border-spacing: 25px;
-  --hov-l-b-and-t-hidden-text-top-border-height-after-hover: 6px;
-}
-```
 
 
 
-***
+
 
 `.hov-l__t-fill`
 
@@ -1012,25 +1041,7 @@ This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
 
 ***
 
-`.hov-l__b-and-t-color-and-bb-change-subtle`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change-subtle";`
-
-
-**Adjust:**
-
-
-```
-.hov-l__b-and-t-color-and-bb-change-subtle {
-  --hov-l-b-and-t-color-and-bb-change-subtle-border-color: #b6aec8;
-  --hov-l-b-and-t-color-and-bb-change-subtle-border-size: 1px;
-  --hov-l-b-and-t-color-and-bb-change-subtle-hov-text-color: #5C5976;
-  --hov-l-b-and-t-color-and-bb-change-subtle-transition-speed: 0.2s;
-}
-```
-
-
-***
 
 `.hov-l__t-scale`
 

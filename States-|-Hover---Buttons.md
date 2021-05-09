@@ -2,81 +2,81 @@
 
 ***
 
+_All `@import` links assume the that you import your file into this folder structure "ROOT-FOLDER/scss/ig-components-impoprts/ig-components-imports.scss"_
+
 <details>
 
   <summary>2D</summary> <br>
 
 `.hov__grow`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__grow';` <br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__grow";` <br> <br>
 
 `.hov__shrink`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shrink';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__shrink";`<br> <br>
 
 `.hov__push`
  
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__push';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__push";`<br> <br>
 
 `.hov__pop`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__pop';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__pop";`<br> <br>
 
 `.hov__up`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__up';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__up";`<br> <br>
 
 `.hov__down`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__down';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__down";`<br> <br>
 
 `.hov__left`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__left';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__left";`<br> <br>
 
 `.hov__right`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__right';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__right";`<br> <br>
 
 `.hov__beat`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__beat";`<br> <br>
 
 `.hov__beat-grow`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat-grow';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__beat-grow";`<br> <br>
 
 `.hov__beat-shrink`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__beat-shrink';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__beat-shrink";`<br> <br>
 
 `.hov__shake-x`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__shake-x";`<br> <br>
 
 `.hov__shake-y`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-y';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__shake-y";`<br> <br>
 
 `.hov__shake-x-top`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x-top';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__shake-x-top";`<br> <br>
 
 `.hov__shake-x-bottom`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__shake-x-bottom';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__shake-x-bottom";`<br> <br>
 
 `.hov__buzz`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__buzz';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__buzz";`<br> <br>
 
 `.hov__buzz-once`
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-partials/hov__buzz-once';`<br> <br>
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/2d/hov-b__buzz-once";`<br> <br>
 
-### All effects in one file:
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-2d-all';`
 
 ***
 
@@ -89,63 +89,72 @@
 
 1. Import hover mixin:
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__c-swap';`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/background/hov-b__c-swap";`
 
 
 2. Create a class to swap the color: 
 
 ```
-.hov__c-swap {
-    @include hov__c-swap(color-1 ,color-2);
+.hov-b__c-swap {
+    @include hov-b__c-swap(color-1 ,color-2);
 }
 ```
 
 Here, `color-1` is a **__text color__**, and `color-2` is **_background color_**. Make as many classes as you need with this mixin to cover all your buttons.
 
+
+***
+
+
 ## Background sliding in (_from top, bottom, left, right, center out, center in_)
 
 1. Import hover mixin:
 
-* `hov__cs--x` for sliding from left and right
+* `hov-b__cs--x` for sliding from left and right
 
 
-`@import '../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__cs--x';`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/background/hov-b__cs--x";`
 
 
-* `hov__cs--y` for sliding from top to bottom
+* `hov-b__cs--y` for sliding from top to bottom
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__cs--y";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/background/hov-b__cs--y";`
+
 
 2. Create a class to activate the hover:
 
 ```
-.hov__cs--right {
+.hov-b__cs--right {
     
-    @include hov__cs--x($color, $bg-color, 0, 50%);
+    @include hov-b__cs--x($color, $bg-color, 0, 50%);
 }
-.hov__cs--left {
+.hov-b__cs--left {
     
-    @include hov__cs--x($color, $bg-color, 100%, 50%);
+    @include hov-b__cs--x($color, $bg-color, 100%, 50%);
 }
-.hov__cs--top {
+.hov-b__cs--top {
     
-    @include hov__cs--y($color, $bg-color, 50%, 0%);
+    @include hov-b__cs--y($color, $bg-color, 50%, 0%);
 }
-.hov__cs--bottom {
+.hov-b__cs--bottom {
     
-    @include hov__cs--y($color, $bg-color, 50%, 100%);
+    @include hov-b__cs--y($color, $bg-color, 50%, 100%);
 }
-.hov__cs--center-x {
+.hov-b__cs--center-x {
     
-    @include hov__cs--x($color, $bg-color, 50%, false);
+    @include hov-b__cs--x($color, $bg-color, 50%, false);
 }
-.hov__cs--center-y {
+.hov-b__cs--center-y {
     
-    @include hov__cs--y($color, $bg-color, 50%, false);
+    @include hov-b__cs--y($color, $bg-color, 50%, false);
 }
 ```
 
 Here change only `$color` (for text color) and `$bg-color` (for background color). Leave the percentages how they are for appropriate effect.
+
+
+***
+
 
 **To make background change from sides to the center:**
 
@@ -153,11 +162,11 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 
 * For horizontal:
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__sc--center-x--in";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/background/hov-b__sc--center-x--in";`
 
 * For vertical:
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-bg-partials/hov__sc--center-y--in";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/background/hov-b__sc--center-y--in";`
 
 2. Activate this mixin in a class:
 

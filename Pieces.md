@@ -26,6 +26,8 @@ _Note, helper text **must** be wrapped in a `<span></span>` tag._
 
 `divider-h--b`. 
 
+-----TIP---- Adjust position of the text under the line using text utility classes `ig-t-center`, `ig-t-right`, `ig-t-left`
+
 
 2. Adjust the width of the line adding the width utility class: 
 

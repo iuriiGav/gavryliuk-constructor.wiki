@@ -76,6 +76,7 @@ This elements takes a base class `shadowc` and modifiers:
 
 1. Size
 
+* shadowc--subtle - shadow subtle (smaller than small)
 * shadowc--sm - shadow small
 * shadowc--md - shadow medium
 * shadowc--lg - shadow large
@@ -127,6 +128,15 @@ _Default shadow is dark_
 
 
 ```
+.shadowc--subtle {
+  --shadowc-subtle-1-xyr: 0 3px 1px -2px;
+  --shadowc-subtle-1-opacity: 0.2;
+  --shadowc-subtle-2-xyr: 0 2px 2px 0;
+  --shadowc-subtle-2-opacity: 0.14;
+  --shadowc-subtle-3-xyr: 0 1px 5px 0;
+  --shadowc-subtle-3-opacity: 0.12;
+}
+
 .shadowc--sm {
   --shadowc-sm-1-xyr: 0 1px 3px;
   --shadowc-sm-1-opacity: 0.12;
@@ -166,6 +176,16 @@ _Default shadow is dark_
 **Shadow's offset-x | offset-y | blur-radius and opacity on hover**
 
 ```
+
+.shadowc__h--subtle {
+  --shadowc-h-subtle-1-xyr: 0 3px 1px -2px;
+  --shadowc-h-subtle-1-opacity: 0.2;
+  --shadowc-h-subtle-2-xyr: 0 2px 2px 0;
+  --shadowc-h-subtle-2-opacity: 0.14;
+  --shadowc-h-subtle-3-xyr: 0 1px 5px 0;
+  --shadowc-h-subtle-3-opacity: 0.12;
+}
+
 .shadowc__h--sm {
   --shadowc-h-sm-1-xyr: 0 1px 3px;
   --shadowc-h-sm-1-opacity: 0.12;

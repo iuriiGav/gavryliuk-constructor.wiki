@@ -978,7 +978,7 @@ _Play with different values until you are happy with your shape_
 </details>
 
 <details>
-  <summary>Text Transform</summary> <br>
+  <summary>Text</summary> <br>
 
 
 

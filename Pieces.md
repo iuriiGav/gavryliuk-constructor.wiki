@@ -22,19 +22,25 @@
 
 _Note, helper text **must** be wrapped in a `<span></span>` tag._
 
-By default, text will appear underneath of the line. To make text be on top of the line use modifier `divider-h--b`. 
+1. By default, text will appear underneath of the line. To make text be on top of the line use modifier:
+
+`divider-h--b`. 
 
 
-Adjust the width of the line adding the width utility class: `ig-w-NUMBER` Example: `<div class="divider-h ig-w-40"></div>`
+2. Adjust the width of the line adding the width utility class: 
 
-_Note, the utility classes must be **imported** for this to work_
+`ig-w-NUMBER` 
 
-By default the line is horizontally centered. If you want to push it to the left or right, use margin utility class: 
+_Example: `<div class="divider-h ig-w-40"></div>`_
+
+!!! _Note, the utility classes must be **imported** for this to work_
+
+3. By default the line is horizontally centered. If you want to push it to the left or right, use margin utility class: 
 
 * `ig-ml-0` - push to the left
 * `ig-mr-0` - push to the right
 
-_Note, the utility classes must be **imported** for this to work_
+!!! _Note, the utility classes must be **imported** for this to work_
 
 **Adjust:**
 

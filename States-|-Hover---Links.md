@@ -2,9 +2,9 @@
 <details>
   <summary>Characters</summary> <br>
 
-`.hov-l__char`
+`.hov-l__shape-char-lr`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__char";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-char-lr";`
 
 
 **Adjust colors**
@@ -12,7 +12,7 @@
 _Give the characters you want to appear before and after link text on hover. Adjust left margin to make even spacing between character and text on both sides. Left margin must be in rem and negative_
 
 ```
-.hov-l__char {
+.hov-l__shape-char-lr {
   --hov-l-char-content-left: '<';
   --hov-l-char-left-adjustment-margin-rem: -0.875rem;
   --hov-l-char-content-right: '>';
@@ -28,7 +28,7 @@ _Give the characters you want to appear before and after link text on hover. Adj
 
 `.hov-l__bb-up`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-up";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bb-up";`
 
 
 **Adjust color and height**
@@ -45,7 +45,7 @@ _Give the characters you want to appear before and after link text on hover. Adj
 
 `.hov-l__bb-down`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-down";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bb-down";`
 
 
 **Adjust color and height**
@@ -62,7 +62,7 @@ _Give the characters you want to appear before and after link text on hover. Adj
 
 `.hov-l__bld-down`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bld-down";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bld-down";`
 
 
 **Adjust color**
@@ -93,7 +93,7 @@ Example:
 
 `.hov-l__brd-down`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__brd-down";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__brd-down";`
 
 
 **Adjust color**
@@ -123,7 +123,7 @@ Example:
 
 `.hov-l__bbr-up`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bbr-up";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bbr-up";`
 
 
 **Adjust color**
@@ -153,7 +153,7 @@ Example:
 
 `.hov-l__bbl-up`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bbl-up";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bbl-up";`
 
 
 **Adjust color**
@@ -183,7 +183,7 @@ Example:
 
 `.hov-l__bbt-up`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bbt-up";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bbt-up";`
 
 
 **Adjust color and opacity**
@@ -210,7 +210,7 @@ Example:
 
 `.hov-l__btb-down`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__btb-down";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__btb-down";`
 
 
 **Adjust color and opacity**
@@ -237,7 +237,7 @@ Example:
 
 `.hov-l__b-full-zt`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-full-zt";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-full-zt";`
 
 
 **Adjust border color, opacity and thinkness**
@@ -267,7 +267,7 @@ Example:
 
 `.hov-l__b-full-zb`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-full-zb";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-full-zb";`
 
 
 **Adjust border color, opacity and thickness**
@@ -298,7 +298,7 @@ Example:
 
 `.hov-l__bx`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bx";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bx";`
 
 
 
@@ -320,7 +320,7 @@ Example:
 
 `.hov-l__btb-and-t`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__btb-and-t";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__btb-and-t";`
 
 
 
@@ -353,7 +353,7 @@ _By default, border appears from farther away. For border to appear from within 
 
 `.hov-l__b-slide`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-slide";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-slide";`
 
 **This class takes a base class** `hov-l__b-slide` **and a modifier:** 
 
@@ -387,7 +387,7 @@ _By default, border appears from farther away. For border to appear from within 
 
 `.hov-l__b-corners`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-corners";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-corners";`
 
 **Example:**
 
@@ -418,7 +418,7 @@ _Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) 
 
 `.hov-l__b-tb-exchange`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-tb-exchange";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-tb-exchange";`
 
 
 **Adjust border color and size:**
@@ -437,7 +437,7 @@ _Note, setting ` --hov-l-b-corners-corner-distance` into negative number (-5px) 
 
 `.hov-l__b-wrap-from-center`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-center";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-wrap-from-center";`
 
 **Example:**
 
@@ -462,7 +462,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-from-corners`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-from-corners";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-wrap-from-corners";`
 
 **Example:**
 
@@ -487,7 +487,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-wrap-around`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-around";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-wrap-wrap-around";`
 
 **Example:**
 
@@ -513,7 +513,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-wrap-wrap-star`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-wrap-wrap-star";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-wrap-wrap-star";`
 
 **Example:**
 
@@ -538,7 +538,7 @@ _Note, link text **must** be wrapped in `<span></span>` tag._
 
 `.hov-l__b-change-color`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-change-color";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-change-color";`
 
 
 **Adjust border color and size:**
@@ -562,7 +562,7 @@ _Change `--hov-l-b-change-color-border-transform-origin` to change the direction
 
 `.hov-l__bb-grow`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-grow";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__bb-grow";`
 
 
 **Adjust border color and size:**
@@ -582,7 +582,7 @@ _Change `--hov-l-b-change-color-border-transform-origin` to change the direction
 
 `.hov-l__b-in-and-out`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-in-and-out";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-in-and-out";`
 
 
 **Adjust border color and size:**
@@ -601,7 +601,7 @@ _Change `--hov-l-b-change-color-border-transform-origin` to change the direction
 
 `.hov-l__b-two-corners`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-two-corners";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-two-corners";`
 
 This effect takes a base class `hov-l__b-two-corners` and a modifier:
 
@@ -644,7 +644,7 @@ This effect takes a base class `hov-l__b-two-corners` and a modifier:
 
 `.hov-l__b-from-two-sides`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-from-two-sides";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-from-two-sides";`
 
 This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
 
@@ -678,7 +678,7 @@ This effect takes a base class `hov-l__b-from-two-sides` and a modifier:
 
 `.hov-l__b-grow-subtle`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-grow-subtle";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-grow-subtle";`
 
 This effect takes a base class `hov-l__b-grow-subtle` and a modifier:
 
@@ -710,7 +710,7 @@ This effect takes a base class `hov-l__b-grow-subtle` and a modifier:
 
 `.hov-l__b-color-change`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-color-change";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-color-change";`
 
 This effect takes a base class `hov-l__b-color-change` and a modifier:
 
@@ -743,7 +743,7 @@ This effect takes a base class `hov-l__b-color-change` and a modifier:
 
 `.hov-l__b-double`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-double";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border/hov-l__b-double";`
 
 This effect takes a base class `hov-l__b-double` and a modifier:
 
@@ -785,9 +785,9 @@ This effect takes a base class `hov-l__b-double` and a modifier:
 <details>
   <summary>Extra Content</summary> <br>
 
-`.hov-l__bg-circle`
+`.hov-l__shape-bg-circle`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bg-circle";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-bg-circle";`
 
 
 
@@ -796,7 +796,7 @@ This effect takes a base class `hov-l__b-double` and a modifier:
 
 
 ```
-.hov-l__bg-circle {
+.hov-l__shape-bg-circle {
   --hov-l-bg-circle-circle-color: your-color;
   --hov-l-bg-circle-initial-border-size: 2px;
   --hov-l-bg-circle-small-circle-radius: 6.25rem;
@@ -810,9 +810,9 @@ This effect takes a base class `hov-l__b-double` and a modifier:
 ***
 
 
-`.hov-l__bg-shape-custom`
+`.hov-l__shape-bg-custom`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bg-shape-custom";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-bg-custom";`
 
 
 
@@ -821,7 +821,7 @@ This effect takes a base class `hov-l__b-double` and a modifier:
 
 
 ```
-.hov-l__bg-shape-custom{
+.hov-l__shape-bg-custom {
   --hov-l-bg-shape-custom-shape-color: rgba(0, 0, 0, 0.1);
   --hov-l-bg-shape-custom-initial-border-size: 2px;
   --hov-l-bg-shape-custom-small-shape-width: 5.25rem;
@@ -844,7 +844,7 @@ _Play with different values until you are happy with your shape_
 
 `.hov-l__shape-bottom`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__shape-bottom";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/shapes/hov-l__shape-bottom";`
 
 
 
@@ -870,22 +870,22 @@ _Play with different values until you are happy with your shape_
 <details>
   <summary>Text Transform</summary> <br>
 
-`.hov-l__bb-text-fill`
+`.hov-l__b-and-t-fill`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-fill";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-fill";`
 
-This effect takes base class `.hov-l__bb-text-fill` and a modifier:
+This effect takes base class `.hov-l__b-and-t-fill` and a modifier:
 
-* `hov-l__bb-text-fill--lr` - text fills from left to right
-* `hov-l__bb-text-fill--rl` - text fills from right to left
-* `hov-l__bb-text-fill--tb` - text fills from top to bottom
-* `hov-l__bb-text-fill--bt` - text fills from bottom to top
+* `hov-l__b-and-t-fill--lr` - text fills from left to right
+* `hov-l__b-and-t-fill--rl` - text fills from right to left
+* `hov-l__b-and-t-fill--tb` - text fills from top to bottom
+* `hov-l__b-and-t-fill--bt` - text fills from bottom to top
 
 
 **Example:**
 
 ```
-<a class="hov-l__bb-text-fill hov-l__bb-text-fill--lr" data-css-hov-l="Link text">Link text</a>
+<a class="hov-l__b-and-t-fill hov-l__b-and-t-fill--lr" data-css-hov-l="Link text">Link text</a>
 ```
 
 
@@ -893,9 +893,9 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__bb-text-fill {
---hov-l-bb-text-fill-color: your-color;
---hov-l-bb-text-fill-border-size: 2px;
+.hov-l__b-and-t-fill {
+  --hov-l-b-and-t-fill-color: #e8efff;
+  --hov-l-b-and-t-fill-border-size: 2px;
 }
 ```
 
@@ -905,14 +905,14 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 
-`.hov-l__text-shrink`
+`.hov-l__t-shrink`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-shrink";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/text/hov-l__t-shrink";`
 
 **HTML Code:**
 
 ```
-<a class="hov-l__text-shrink" data-css-hov-l="Link text">Link text</a>
+<a class="hov-l__t-shrink" data-css-hov-l="Link text">Link text</a>
 ```
 
 
@@ -920,21 +920,21 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__text-shrink {
-  --hov-l-text-shrink-color: your-color;
+.hov-l__t-shrink {
+  --hov-l-t-shrink-color: #fff;
 }
 ```
 
 ***
 
-`.hov-l__text-transform-and-bb`
+`.hov-l__b-and-t-color-and-bb-change`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-transform-and-bb";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change";`
 
 **HTML Code:**
 
 ```
-<a class="hov-l__text-transform-and-bb" data-css-hov-l="Link text">Link text</a>
+<a class="hov-l__b-and-t-color-and-bb-change" data-css-hov-l="Link text">Link text</a>
 ```
 
 
@@ -942,26 +942,26 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__text-transform-and-bb {
-  --hov-l-text-transform-and-bb-overlay-color: #fff;
-  --hov-l-text-transform-and-bb-overlay-text-shadow: rgba(255, 255, 255, 0.1);
-  --hov-l-text-transform-and-bb-border-bottom-height: 2px;
+.hov-l__b-and-t-color-and-bb-change {
+  --hov-l-b-and-t-color-and-bb-change-overlay-color: #fff;
+  --hov-l-b-and-t-color-and-bb-change-overlay-text-shadow: rgba(255, 255, 255, 0.1);
+  --hov-l-b-and-t-color-and-bb-change-border-bottom-height: 2px;
 }
 ```
 
 ***
 
 
-`.hov-l__b-hidden-text`
+`.hov-l__b-and-t-hidden-text`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__b-hidden-text";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-hidden-text";`
 
 **HTML Code:**
 
 ```
-<a class="hov-l__b-hidden-text">
+<a class="hov-l__b-and-t-hidden-text">
     <span>Link Text</span>
-    <span class="hov-l__b-hidden-text__invisible">Extra info here</span>
+    <span class="hov-l__b-and-t-hidden-text__invisible">Extra info here</span>
 </a>
 ```
 
@@ -970,11 +970,11 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__b-hidden-text {
---hov-l-b-hidden-text-invisible-el-color: your-color-1;
---hov-l-b-hidden-text-border-color: your-color-2;
---hov-l-b-hidden-text-bottom-border-spacing: 25px;
---hov-l-b-hidden-text-top-border-height-after-hover: 6px;
+.hov-l__b-and-t-hidden-text {
+  --hov-l-b-and-t-hidden-text-invisible-el-color: rgba(0, 0, 0, 0.4);
+  --hov-l-b-and-t-hidden-text-border-color: #e8efff;
+  --hov-l-b-and-t-hidden-text-bottom-border-spacing: 25px;
+  --hov-l-b-and-t-hidden-text-top-border-height-after-hover: 6px;
 }
 ```
 
@@ -982,21 +982,21 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 ***
 
-`.hov-l__text-fill`
+`.hov-l__t-fill`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__text-fill";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/text/hov-l__t-fill";`
 
-**This class takes a base class** `hov-l__text-fill` **and a modifier:** 
+**This class takes a base class** `hov-l__t-fill` **and a modifier:** 
 
-* `hov-l__text-fill--tb` - fill text from top to bottom
-* `hov-l__text-fill--bt` - fill text from bottom to top
-* `hov-l__text-fill--lr` - fill text from left to right
-* `hov-l__text-fill--rl` - fill text from right to left
+* `hov-l__t-fill--tb` - fill text from top to bottom
+* `hov-l__t-fill--bt` - fill text from bottom to top
+* `hov-l__t-fill--lr` - fill text from left to right
+* `hov-l__t-fill--rl` - fill text from right to left
 
 **Example:**
 
 ```
-<a class="hov-l__text-fill hov-l__text-fill--rl" data-css-hov-l="Link text">Link text</a>
+<a class="hov-l__t-fill hov-l__t-fill--rl" data-css-hov-l="Link text">Link text</a>
 ```
 
 
@@ -1004,48 +1004,48 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__text-fill {
-  --hov-l-text-fill-color: #e8efff;
+.hov-l__t-fill {
+  --hov-l-t-fill-color: #e8efff;
 }
 ```
 
 
 ***
 
-`.hov-l__bb-text-color-change-subtle`
+`.hov-l__b-and-t-color-and-bb-change-subtle`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__bb-text-color-change-subtle";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/border-and-text/hov-l__b-and-t-color-and-bb-change-subtle";`
 
 
 **Adjust:**
 
 
 ```
-.hov-l__bb-text-color-change-subtle {
-  --border-color: #b6aec8;
-  --border-size: 1px;
-  --hov-text-color: #b6aec8;
-  --transition-speed: 0.2s;
+.hov-l__b-and-t-color-and-bb-change-subtle {
+  --hov-l-b-and-t-color-and-bb-change-subtle-border-color: #b6aec8;
+  --hov-l-b-and-t-color-and-bb-change-subtle-border-size: 1px;
+  --hov-l-b-and-t-color-and-bb-change-subtle-hov-text-color: #5C5976;
+  --hov-l-b-and-t-color-and-bb-change-subtle-transition-speed: 0.2s;
 }
 ```
 
 
 ***
 
-`.hov-l__scale`
+`.hov-l-t__scale`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__scale";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/text/hov-l-t__scale";`
 
-**This class takes a base class** `hov-l__scale` **and a modifier:** 
+**This class takes a base class** `hov-l-t__scale` **and a modifier:** 
 
-* `hov-l__scale--up` - scale text up
-* `hov-l__scale--down` - scale text down
+* `hov-l-t__scale--up` - scale text up
+* `hov-l-t__scale--down` - scale text down
 
 
 **Example:**
 
 ```
-<a class="hov-l__scale hov-l__scale--up">Link text</a>
+<a class="hov-l-t__scale hov-l-t__scale--up">Link text</a>
 ```
 
 
@@ -1053,7 +1053,7 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 
 ```
-.hov-l__scale {
+.hov-l-t__scale {
   --hov-l-scale-amount-up: 1.05;
   --hov-l-scale-amount-down: 0.95;
   --hov-l-scale-animation-speed: 0.1s;
@@ -1070,7 +1070,7 @@ This effect takes base class `.hov-l__bb-text-fill` and a modifier:
 
 `.hov-l__highlighter-bounce`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-links/hov-l__highlighter-bounce";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/links/states/hover/uncategorized/hov-l__highlighter-bounce";`
 
 **Adjust:**
 

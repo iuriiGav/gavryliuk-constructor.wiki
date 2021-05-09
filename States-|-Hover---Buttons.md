@@ -189,14 +189,14 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 <details>
   <summary>Border</summary> <br>
 
-`.hov__border-fade`
+`.hov-b__border-fade`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-fade";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-fade";`
 
 **Adjust border color:**
 
 ```
-.hov__border-fade {
+.hov-b__border-fade {
   --hov-border-fade-border-color: your-color;
 }
 ```
@@ -205,14 +205,14 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 ***
 
 
-`.hov__border-invert`
+`.hov-b__border-invert`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-invert";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-invert";`
 
 **Adjust colors**
 
 ```
-.hov__border-invert {
+.hov-b__border-invert {
   --hov-border-invert-bg-color: your-color-1;
   --hov-border-invert-text-color: your-color-2;
 }
@@ -221,14 +221,14 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 
 ***
 
-`.hov__border-frame`
+`.hov-b__border-frame`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-frame";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-frame";`
 
 **Adjust colors**
 
 ```
-.hov__border-frame {
+.hov-b__border-frame {
   --hov-border-frame-border-color: your-color;
 }
 ```
@@ -236,15 +236,15 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 
 ***
 
-`.hov__border-puff-out`
+`.hov-b__border-puff-out`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-puff-out";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-puff-out";`
 
 
 **Adjust colors**
 
 ```
-.hov__border-puff-out {
+.hov-b__border-puff-out {
   --hov-border-puff-out-color: your-color;
 }
 
@@ -253,16 +253,16 @@ Here change only `$color` (for text color) and `$bg-color` (for background color
 
 ***
 
-`.hov__border-puff-in`
+`.hov-b__border-puff-in`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-puff-in";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-puff-in";`
 
 **Adjust colors**
 
 _Make the same color as button background_
 
 ```
-.hov__border-puff-in {
+.hov-b__border-puff-in {
   --hov-border-puff-in-color: your-color;
 }
 
@@ -271,10 +271,10 @@ _Make the same color as button background_
 
 ***
 
-`.hov__border-out-out`
+`.hov-b__border-out-out`
 
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-out-out";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-out-out";`
 
 
 **Adjust colors**
@@ -282,7 +282,7 @@ _Make the same color as button background_
 _Make the same color as button background_
 
 ```
-.hov__border-out-out {
+.hov-b__border-out-out {
   --hov-border-out-out-color: your-color;
 }
 
@@ -290,10 +290,10 @@ _Make the same color as button background_
 
 ***
 
-`.hov__border-out-in`
+`.hov-b__border-out-in`
 
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-out-in";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-out-in";`
 
 
 **Adjust colors**
@@ -301,7 +301,7 @@ _Make the same color as button background_
 _Make the same color as button background_
 
 ```
-.hov__border-out-in {
+.hov-b__border-out-in {
   --hov-border-out-in-color: your-color;
 }
 
@@ -310,20 +310,20 @@ _Make the same color as button background_
 
 ***
 
-`.hov__border-rounder`
+`.hov-b__border-rounder`
 
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-rounder";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-rounder";`
 
 
 
 ***
 
-`.hov__border-underline`
+`.hov-b__border-underline`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-underline";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-underline";`
 
-**This class takes a base** ` hov__border-underline` **and modifier** `hov__border-underline--fl`, `hov__border-underline--fc`, `hov__border-underline--fr`
+**This class takes a base** ` hov-b__border-underline` **and modifier** `hov-b__border-underline--fl`, `hov-b__border-underline--fc`, `hov-b__border-underline--fr`
 
 
 **Adjust colors**
@@ -331,7 +331,7 @@ _Make the same color as button background_
 _Make the same color as button background_
 
 ```
-.hov__border-underline {
+.hov-b__border-underline {
   --hov-border-underline-color: your-color;
 }
 
@@ -341,18 +341,18 @@ _Make the same color as button background_
 ***
 
 
-`.hov__border-overline`
+`.hov-b__border-overline`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-overline";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-overline";`
 
-**This class takes a base** ` hov__border-overline` **and modifier** `hov__border-overline--fl`, `hov__border-overline--fc`, `hov__border-overline--fr`
+**This class takes a base** ` hov-b__border-overline` **and modifier** `hov-b__border-overline--fl`, `hov-b__border-overline--fc`, `hov-b__border-overline--fr`
 
 **Adjust colors**
 
 _Make the same color as button background_
 
 ```
-.hov__border-overline {
+.hov-b__border-overline {
   --hov-border-overline-color: your-color;
 }
 
@@ -361,11 +361,11 @@ _Make the same color as button background_
 
 ***
 
-`.hov__border-reveal`
+`.hov-b__border-reveal`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-border-partials/hov__border-reveal";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/border/hov-b__border-reveal";`
 
-**This class takes a base** `hov__border-reveal` **and modifier** `hov__border-reveal--t`, `hov__border-reveal--b`
+**This class takes a base** `hov-b__border-reveal` **and modifier** `hov-b__border-reveal--t`, `hov-b__border-reveal--b`
 
 
 **Adjust colors**
@@ -373,7 +373,7 @@ _Make the same color as button background_
 _Make the same color as button background_
 
 ```
-.hov__border-reveal {
+.hov-b__border-reveal {
   --hov-border-reveal-color: your-color-here;
 }
 
@@ -391,16 +391,16 @@ _Make the same color as button background_
 
   <summary>Uncategorized</summary> <br>
 
-`.hov__bg-to-rails`
+`.hov-b__bg-to-rails`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__bg-to-rails";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/uncategorized/hov-b__bg-to-rails";`
 
 **Adjust colors**
 
 _you can use rgba colors to make change background opacity to one you need_
 
 ```
-.hov__bg-to-rails {
+.hov-b__bg-to-rails {
   --hov-bg-to-rails-text-color: your-color;
   --hov-bg-to-rails-background-color: your-color-2;
   --hov-bg-to-rails-rails-color: your-color-3;
@@ -410,9 +410,9 @@ _you can use rgba colors to make change background opacity to one you need_
 
 ***
 
-`.hov__bg-to-border`
+`.hov-b__bg-to-border`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__bg-to-border";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/uncategorized/hov-b__bg-to-border";`
 
 
 **Adjust colors**
@@ -420,7 +420,7 @@ _you can use rgba colors to make change background opacity to one you need_
 _you can use rgba colors to make change background opacity to one you need_
 
 ```
-.hov__bg-to-border {
+.hov-b__bg-to-border {
   --hov-bg-to-border-text-color: your-color;
   --hov-bg-to-border-background-color: your-color-2;
   --hov-bg-to-border-border-color: your-color-3;
@@ -429,16 +429,16 @@ _you can use rgba colors to make change background opacity to one you need_
 
 ***
 
-`.hov__shadow-pop`
+`.hov-b__shadow-pop`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__shadow-pop";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/uncategorized/hov-b__shadow-pop";`
 
 **Adjust colors**
 
 _you can use rgba colors for shadow for better effect controlling opacity_
 
 ```
-.hov__shadow-pop {
+.hov-b__shadow-pop {
 --hov-shadow-pop-bg-color: your-color;
 --hov-shadow-pop-shadow-color: your-color-2;
 }
@@ -448,16 +448,16 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 ***
 
 
-`.hov__rails`
+`.hov-b__rails`
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__rails";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/uncategorized/hov-b__rails";`
 
 
 
 **Adjust rails colors:**
 
 ```
-.hov__rails {
+.hov-b__rails {
     --hov-rails-rail-color: your-color;
 }
 ```
@@ -468,27 +468,27 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 
 **!!! Works ONLY with `btnc--square`**
 
-`.hov__rect`
+`.hov-b__rect`
 
 **Import SCSS file:**
 
 
 
-`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/states/hover/hover-uncat/hov__rect";`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/states/hover/uncategorized/hov-b__rect";`
 
 
 
 **Adjust color:**
 
 ```
-.hov__rect {
+.hov-b__rect {
   --btnc-h-rect-color: your-color;
 }
 ```
 **Adjust svg height if needed:**
 
 ```
-.hov__rect {
+.hov-b__rect {
   &.btnc {
     svg {
       height: 2.2rem;
@@ -521,7 +521,7 @@ _you can use rgba colors for shadow for better effect controlling opacity_
 **Adjust the stroke on hover** (_adjust second number in stroke-dasharray_):
 
 ```
-.hov__rect:hover {
+.hov-b__rect:hover {
   &.btnc svg rect {
     stroke-dasharray: 15, 140;
   }

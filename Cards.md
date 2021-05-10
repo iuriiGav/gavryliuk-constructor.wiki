@@ -75,34 +75,37 @@ So far our card looks like this:
 
 
 -------------- Content also can be places in header:
+
+`cardc-content cardc-content--header`
+
 ```
-<header class="cardc__header">
+<header class="cardc-content cardc-content--header">
     <h4>Card title</h4>
     <p class="ig-t-muted">Supporting text</p>
 </header>
 ```
 
-You can also use icon in the header using `cardc__header__flex` class:
+You can also use icon in the header and reverse direction using the same classes:
 
 ```
-<header class="cardc__header">
-    <div class="cardc__header__flex">
+<header class="cardc-content cardc-content--header">
+    <div class="cardc-content__flex cardc-content__flex--reverse">
         <div>
             <h4>Card title</h4>
-            <p>Supporting text</p>
+            <p class="ig-t-muted">Supporting text</p>
         </div>
-        <div class="cardc-header__icon">
+        <i class="bg--circle cardc-header__icon">
             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#000000">
                 <path d="M0 0h24v24H0z" fill="none" />
                 <path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h- 
-                      1V1h-2zm3 18H5V8h14v11z" />
+                 1V1h-2zm3 18H5V8h14v11z" />
             </svg>
-        </div>
+        </i>
     </div>
 </header>
 ```
 
-To swap icon and text places (left and right), add `cardc__header__flex--reverse` next to the `cardc__header__flex` class.
+
 
 
 4. Add image:

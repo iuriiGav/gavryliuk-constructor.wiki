@@ -148,6 +148,7 @@ _Mace sure to add `cardc__img` to div containing bg-image._
   --cardc-image-min-height: 300px;
   --cardc-image-max-height: 300px;
   --cardc-content-extra-text-mt: 1.2rem;
+  --cardc-content-extra-text-opacity: .78;
   --cardc-content-btn-container-mt: 1.2rem;
   --flex-area-with-icon-reverse-icon-mr: 1.4em;
 }

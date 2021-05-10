@@ -20,4 +20,4 @@
 }
 ```
 
-_!!! Note, this class depends on `@mixin` `center()` _
+_!!! Note, this class depends on `@mixin` `center()`_

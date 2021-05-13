@@ -274,3 +274,40 @@ Card links must be wrapped in `cardc-content__buttons-container` class
 </details>
 
 </details>
+
+<details>
+  <summary>Text background for greater readability</summary><br>
+
+`cardc__text-background`
+
+`<div class="cardc__text-background"></div>`
+
+**Adjust:**
+
+```
+.cardc__text-background {
+  --cardc-text-background-color: rgba(0,0,0, 0.2);
+  --cardc-text-background-height: 40%;
+}
+```
+
+Don't wrap anything in this div, just put it as a stand alone element. 
+
+<details>
+  <summary>Example:</summary><br>
+
+```
+<div class="cardc shadowc shadowc__h shadowc--subtle">
+    <div class="cardc__img cardc-img__content-container" style="background-image: url(<?php echo get_template_directory_uri() . '/assets/images/randoms/vertical/v-rand-5.jpg' ?>);">
+    <div class="cardc__text-background"></div>
+        <div class="cardc-img__text cardc-img__text--light">
+            <h3>Card title</h3>
+            <p>Supporting text</p>
+        </div>
+    </div>
+</div>
+```
+
+</details>
+
+</details>

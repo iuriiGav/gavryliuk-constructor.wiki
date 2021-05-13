@@ -2,7 +2,7 @@
 
 `.hov-i__bg-circle`
 
-`import`
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/icons/states/hover/hov-i__bg--circle";`
 
 **Has modifiers:**
 

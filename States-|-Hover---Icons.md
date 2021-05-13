@@ -7,6 +7,7 @@
 **Has modifiers:**
 
 `hov-i__bg-circle--sm` - smaller circle
+
 `hov-i__bg-circle--light` - lighter background color
 
 **Adjust:**

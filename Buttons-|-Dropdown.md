@@ -22,7 +22,7 @@
 
 **Import JS:**
 
-`import { btnDropdownTransformXToUp } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown-transform-x-to-up";`
+`import { btnDropdownTransformXToUp } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-transform-x-to-up";`
 
 **HTML Code:**
 
@@ -81,7 +81,7 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 
 **Import JS:**
 
-`import { btnDropdownTransformToX } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown-transform-to-x";`
+`import { btnDropdownTransformToX } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-transform-to-x";`
 
 **HTML Code:**
 
@@ -107,6 +107,59 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 ```
 .btn-dropdown-transform-to-x__hover-circle {
 --btn-dropdown-transform-to-x-hover-circle-color: rgba(168, 168, 168, 0.2);
+}
+```
+
+</details>
+
+<details>
+
+  <summary>btn-dropdown-swap-to-x</summary>
+
+
+
+**Import SCSS:**
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btn-dropdown/btn-dropdown-swap-to-x.scss";`
+
+**Adjust:**
+
+```
+.btn-dropdown-swap-to-x__arrow {
+    --btn-dropdown-swap-to-x-arrow-color: #fff;
+}
+```
+
+
+**Import JS:**
+
+`import { btnDropdownSwapToX } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-swap-to-x";`
+
+**HTML Code:**
+
+```
+<div class="btn-dropdown-swap-to-x__container" data-js-trigger="btn-dropdown-swap-to-x">
+    <span class="btn-dropdown-swap-to-x__arrow"></span>
+</div>
+```
+
+You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-swap-to-x__container` in a `div` with a class `btn-dropdown-swap-to-x__hover-circle`:
+
+
+```
+<div class="btn-dropdown-swap-to-x__hover-circle">
+    <div class="btn-dropdown-swap-to-x__container" data-js-trigger="btn-dropdown-swap-to-x">
+        <span class="btn-dropdown-swap-to-x__arrow"></span>
+    </div>
+</div>
+```
+
+**Adjust color of background on hover:**
+
+```
+.btn-dropdown-swap-to-x__hover-circle {
+  --btn-dropdown-swap-to-x-hover-circle-color: rgba(168, 168, 168, 0.2);
 }
 ```
 

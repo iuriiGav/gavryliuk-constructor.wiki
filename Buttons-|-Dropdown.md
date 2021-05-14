@@ -173,3 +173,63 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 ```
 
 </details>
+
+
+
+
+
+<details>
+
+  <summary>btn-dropdown-active-reverse</summary>
+
+
+
+**Import SCSS:**
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btn-dropdown/btn-dropdown-active-reverse";`
+
+**Adjust:**
+
+```
+.btn-dropdown-active-reverse__arrow {
+  --btn-dropdown-active-reverse-arrow-color: #fff;
+  --btn-dropdown-active-reverse-arrow-width: 3px;
+}
+```
+
+_Note, arrow width range is between 2px and 4px._
+
+
+**Import JS:**
+
+`import { btnDropdownActiveReverse } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-active-reverse";`
+
+**HTML Code:**
+
+```
+<div class="btn-dropdown-active-reverse__container" data-js-trigger="btn-dropdown-active-reverse">
+    <span class="btn-dropdown-active-reverse__arrow"></span>
+</div>
+```
+
+You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-active-reverse__container` in a `div` with a class `btn-dropdown-active-reverse__hover-circle`:
+
+
+```
+<div class="btn-dropdown-active-reverse__hover-circle">
+    <div class="btn-dropdown-active-reverse__container" data-js-trigger="btn-dropdown-active-reverse">
+        <span class="btn-dropdown-active-reverse__arrow"></span>
+    </div>
+</div>
+```
+
+**Adjust color of background on hover:**
+
+```
+.btn-dropdown-active-reverse__hover-circle {
+  --btn-dropdown-active-reverse-hover-circle-color: rgba(168, 168, 168, 0.2);
+}
+```
+
+</details>

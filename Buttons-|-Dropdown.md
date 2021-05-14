@@ -235,10 +235,73 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-ac
 </details>
 
 
+
+
+<details>
+
+  <summary>btn-dropdown-in-circle-rotating</summary>
+
+
+
+**Import SCSS:**
+
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btn-dropdown/btn-dropdown-in-circle-rotating";`
+
+**Adjust:**
+
+```
+.btn-dropdown-in-circle-rotating__container {
+  --btn-dropdown-in-circle-rotating-container-shadow-rgb: 0, 0, 0;
+  --btn-dropdown-in-circle-rotating-container-bg-color: #508ba4;
+  --btn-dropdown-in-circle-rotating-container-arrow-color: #fff;
+}
+```
+
+
+**Import JS:**
+
+`import { btnDropdownInCircleRotating } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-in-circle-rotating";`
+
+**HTML Code:**
+
+```
+<div class="btn-dropdown-in-circle-rotating__container" data-js-trigger="btn-dropdown-in-circle-rotating">
+    <span class="btn-dropdown-in-circle-rotating__arrow"></span>
+</div>
+```
+
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
 ### Additions
 
 <details>
 
-  <summary>btn-dropdown-circle-shadow-wrapper</summary>
+  <summary>btn-dropdown-addition-circle-shadow-wrapper</summary>
+
+**Import SCSS:**
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/buttons/btn-dropdown/additions/btn-dropdown-addition-circle-shadow-wrapper";`
+
+**Adjust:**
+
+```
+.btn-dropdown-addition-circle-shadow-wrapper {
+  --btn-dropdown-addition-circle-shadow-wrapper-rgb-color: 0, 0, 0;
+  --btn-dropdown-addition-circle-shadow-wrapper-bg-color: transparent;
+  --btn-dropdown-addition-circle-shadow-wrapper-inner-div-margins: 0 0 0 0.3em;
+}
+```
 
 </details>

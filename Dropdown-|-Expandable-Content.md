@@ -1,5 +1,5 @@
 <details>
 
-  <summary>Base class and simple buttons</summary>
+  <summary>expand-content-v1</summary>
 
 </details>

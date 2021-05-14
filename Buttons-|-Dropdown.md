@@ -233,3 +233,12 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-ac
 ```
 
 </details>
+
+
+### Additions
+
+<details>
+
+  <summary>btn-dropdown-circle-shadow-wrapper</summary>
+
+</details>

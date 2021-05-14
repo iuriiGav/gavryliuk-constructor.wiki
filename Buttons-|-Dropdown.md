@@ -16,8 +16,11 @@
 ```
 .btn-dropdown-transform-x-to-up__arrow {
 --btn-dropdown-transform-x-to-up-arrow-color: #fff;
+--btn-dropdown-transform-x-to-up-arrow-height: 3px;
 }
 ```
+
+_Note, arrow height range is between 2px and 4px._
 
 
 **Import JS:**
@@ -75,8 +78,11 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 ```
 .btn-dropdown-transform-to-x__arrow {
   --btn-dropdown-transform-to-x-arrow-color: #fff;
+  --btn-dropdown-transform-to-x-arrow-height: 3px;
 }
 ```
+
+_Note, arrow height range is between 2px and 4px._
 
 
 **Import JS:**
@@ -128,8 +134,11 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 ```
 .btn-dropdown-swap-to-x__arrow {
     --btn-dropdown-swap-to-x-arrow-color: #fff;
+    --btn-dropdown-swap-to-x-arrow-height: 2px; 
 }
 ```
+
+_Note, arrow height range is between 2px and 4px._
 
 
 **Import JS:**

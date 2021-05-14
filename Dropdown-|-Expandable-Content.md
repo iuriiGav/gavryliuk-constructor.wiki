@@ -41,4 +41,32 @@
 </div>
 ```
 
+**Optionally, you can add dropdown icon indicator:**
+
+1. Add class `expand-content-v1__has-indicator` to `expand-content-v1__title-trigger`;
+
+2. Copy one of the btn-dropdown from available options inside `expand-content-v1__title-trigger`;
+
+3. Remove `data-js-trigger` from btn-dropdown;
+
+4. Add appropriate classes, looking at the dropdown buttons code to make it change on expand open.
+
+Example:
+
+```
+<div class="expand-content-v1__container">
+    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator" data-js-trigger="expand-content-v1-trigger">
+        Expandable content 1
+        <div class="expand-content-v1__expandable-indicator">
+                <div class="btn-dropdown-swap-to-x__container ig-p-0">
+                    <span class="btn-dropdown-swap-to-x__arrow"></span>
+                </div>
+        </div>
+    </div>
+    <div class="expand-content-v1__inner-content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+</div>
+```
+
 </details>

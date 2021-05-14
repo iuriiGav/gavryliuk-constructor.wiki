@@ -68,13 +68,28 @@
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-transform-to-x__container wrapper2" data-js-trigger="btn-dropdown-transform-to-x">
+<div class="btn-dropdown-transform-to-x__container" data-js-trigger="btn-dropdown-transform-to-x">
    <span class="btn-dropdown-transform-to-x__arrow"></span>
 </div>
 ```
 
+You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-transform-to-x__container` in a `div` with a class `btn-dropdown-transform-to-x__hover-circle`:
 
 
+```
+<div class="btn-dropdown-transform-to-x__hover-circle">
+    <div class="btn-dropdown-transform-to-x__container" data-js-trigger="btn-dropdown-transform-to-x">
+        <span class="btn-dropdown-transform-to-x__arrow"></span>
+    </div>
+</div>
+```
 
+**Adjust color of background on hover:**
+
+```
+.btn-dropdown-transform-to-x__hover-circle {
+--btn-dropdown-transform-to-x-hover-circle-color: rgba(168, 168, 168, 0.2);
+}
+```
 
 </details>

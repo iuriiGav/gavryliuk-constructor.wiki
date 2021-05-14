@@ -33,6 +33,24 @@
 ```
 
 
+You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-transform-x-to-up__container` in a `div` with a class `btn-dropdown-transform-x-to-up__hover-circle`:
+
+```
+<div class="btn-dropdown-transform-x-to-up__hover-circle">
+    <div class="btn-dropdown-transform-x-to-up__container" data-js-trigger="btn-dropdown-transform-x-to-up">
+        <span class="btn-dropdown-transform-x-to-up__arrow"></span>
+    </div>
+</div>
+```
+
+**Adjust color of background on hover:**
+
+```
+.btn-dropdown-transform-x-to-up__hover-circle {
+  --btn-dropdown-transform-x-to-up-hover-circle-color: rgba(168, 168, 168, 0.2);
+}
+```
+
 
 
 

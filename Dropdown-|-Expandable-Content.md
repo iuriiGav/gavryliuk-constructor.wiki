@@ -1,6 +1,8 @@
 <details>
 
-  <summary>expand-content-v1</summary>
+  <summary>expand-content-v1</summary> <br>
+
+_Note, this is for group of content that is similar size. When the content is expanded, it pushes the rest of the page's content down._
 
 **Import SCSS:**
 

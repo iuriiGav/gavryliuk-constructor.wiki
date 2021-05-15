@@ -332,31 +332,60 @@ Don't wrap anything in this div, just put it as a stand alone element.
 <details>
   <summary>Expandable Content</summary><br>
 
-`cardc__text-background`
+`cardc-expandable-content`
 
-`<div class="cardc__text-background"></div>`
 
-**Adjust:**
+1. Inside `cardc-content` div add div with a class `cardc-expandable-content`. This div will be a container for the content you wish to be expandable. 
+
+2. Add class `js--cardc-has-expand` to div with a class `cardc-content`. 
+
+3. Add class `js--cardc-has-expand-toggler` to the element which is responsible for triggering expandable content opening, e.g. btn-dropdown.
+
+**Import JS:**
+
+`import { cardcToggleExpand } from "../../../node_modules/wp-ig-components/wp-ig-components/js/cardc/expand-content/cardc-toggle-expand";`
+
+You can call this function without passing any arguments. But you have options:
+
+**Arguments:**
+
+1. Boolean - default false. If set to true, all the expandable content elements that share the same toggler class, e.g. default `js--cardc-has-expand-toggler`, will be closed when the next one is open. 
+
+2. String- default `'js--cardc-has-expand-toggler'` - toggler class name. You can add custom class to HTML in order to make a group of dropdown elements, that can be controlled with the first argument. For example add `js--my-custom-toggler` class to your btn-dropdown and then call a function `cardcToggleExpand(true, 'js--my-custom-toggler')`;
+
+
+**Adjust CSS of expandable content:**
 
 ```
-.cardc__text-background {
-  --cardc-text-background-color: rgba(0,0,0, 0.2);
-  --cardc-text-background-height: 40%;
+.cardc-expandable-content {
+  --cardc-expandable-content-transition: all 0.4s;
+  --cardc-expandable-content-open-max-height: 500px;
 }
 ```
 
-Don't wrap anything in this div, just put it as a stand alone element. 
 
 <details>
   <summary>Example:</summary><br>
 
 ```
-<div class="cardc shadowc shadowc__h shadowc--subtle">
-    <div class="cardc__img cardc-img__content-container" style="background-image: url(<?php echo get_template_directory_uri() . '/assets/images/randoms/vertical/v-rand-5.jpg' ?>);">
-    <div class="cardc__text-background"></div>
-        <div class="cardc-img__text cardc-img__text--light">
-            <h3>Card title</h3>
-            <p>Supporting text</p>
+<div class="cardc shadowc shadowc--subtle">
+    <div class="cardc-content js--cardc-has-expand">
+        <div class="cardc-content__buttons-container cardc-content__buttons-container--space-between">
+            <div class="cardc-buttons__links">
+                <a class="hov-l__b-wrap-from-corners ig-p-1"><span>Link 1</span></a>
+                <a class="hov-l__b-wrap-from-corners ig-p-1"><span>Link 2</span></a>
+            </div>
+            <div class="cardc-buttons__icons-container">
+                <div class="btn-dropdown-in-circle-rotating__container js--cardc-has-expand-toggler" data-js-trigger="btn-dropdown-in- 
+                            circle-rotating">
+                    <span class="btn-dropdown-in-circle-rotating__arrow"></span>
+                </div>
+            </div>
+        </div>
+        <div class="cardc-expandable-content">
+            <p class="cardc-content__extra-text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam, aliquam.
+            </p>
         </div>
     </div>
 </div>

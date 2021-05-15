@@ -106,6 +106,23 @@ _Note, arrow height range is between 2px and 4px._
 
 `import { btnDropdownTransformToX } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-transform-to-x";`
 
+You can call the function as is, without providing any arguments. But you have options: 
+
+Arguments:
+
+1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
+
+2. String - data-js-trigger value. Default set to `'btn-dropdown-transform-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+
+3. String - activation class. Default set to `btn-dropdown-transform-to-x__arrow--active`
+
+Example: 
+
+```
+btnDropdownTransformToX(true);
+```
+
+
 **HTML Code:**
 
 ```
@@ -161,6 +178,23 @@ _Note, arrow height range is between 2px and 4px._
 **Import JS:**
 
 `import { btnDropdownSwapToX } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-swap-to-x";`
+
+You can call the function as is, without providing any arguments. But you have options: 
+
+Arguments:
+
+1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
+
+2. String - data-js-trigger value. Default set to `'btn-dropdown-swap-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+
+3. String - activation class. Default set to `btn-dropdown-swap-to-x--active`
+
+Example: 
+
+```
+btnDropdownSwapToX(true);
+```
+
 
 **HTML Code:**
 
@@ -222,6 +256,22 @@ _Note, arrow width range is between 2px and 4px._
 
 `import { btnDropdownActiveReverse } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-active-reverse";`
 
+You can call the function as is, without providing any arguments. But you have options: 
+
+Arguments:
+
+1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
+
+2. String - data-js-trigger value. Default set to `'btn-dropdown-active-reverse'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+
+3. String - activation class. Default set to `btn-dropdown-active-reverse--active`
+
+Example: 
+
+```
+btnDropdownActiveReverse(true);
+```
+
 **HTML Code:**
 
 ```
@@ -279,6 +329,22 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-ac
 **Import JS:**
 
 `import { btnDropdownInCircleRotating } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-in-circle-rotating";`
+
+You can call the function as is, without providing any arguments. But you have options: 
+
+Arguments:
+
+1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
+
+2. String - data-js-trigger value. Default set to `'btn-dropdown-in-circle-rotating'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+
+3. String - activation class. Default set to `btn-dropdown-in-circle-rotating--active`
+
+Example: 
+
+```
+btnDropdownInCircleRotating(true);
+```
 
 **HTML Code:**
 

@@ -27,6 +27,23 @@ _Note, arrow height range is between 2px and 4px._
 
 `import { btnDropdownTransformXToUp } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/btn-dropdown-transform-x-to-up";`
 
+You can call the function as is, without providing any arguments. But you have options: 
+
+Arguments:
+
+1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
+
+2. String - data-js-trigger value. Default set to `'btn-dropdown-transform-x-to-up'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+
+3. String - activation class. Default set to `btn-dropdown-transform-x-to-up__arrow--active`
+
+Example: 
+
+```
+btnDropdownTransformXToUp(true, 'my-custom-trigger');
+```
+
+
 **HTML Code:**
 
 ```

@@ -73,6 +73,22 @@ Example:
 </div>
 ```
 
+**Close other expanded item in a group when opening the next one.**
+
+By default, when one expandable content is expanded and you click on the next one, the all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v1__container` in a `div` with `data-js-collapse="expand-content-v1-collapse-neighbours"`
+
+By default, JS function is looking for items with `data-js-trigger="expand-content-v1-trigger"`. If you want to **create another group of expandable elements on the same page**, just replace `data-js-trigger` to your custom value, e.g. `data-js-trigger="my-expandable-content"`. Call a function passing `my-expandable-content` as a parameter: 
+
+```
+expandContentV1('my-expandable-content');
+```
+
+To prevent `data-js-collapse="expand-content-v1-collapse-neighbours"` from influencing another groups and to create an independent group of expandable elements, just add another name (or false) as a function second parameter: 
+
+```
+expandContentV1('my-expandable-content', 'second-group-collapse-neighbors');
+```
+
 </details>
 
 

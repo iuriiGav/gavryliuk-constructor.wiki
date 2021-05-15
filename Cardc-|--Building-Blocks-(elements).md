@@ -353,7 +353,7 @@ You can call this function without passing any arguments. But you have options:
 
 2. String - default false. If first argument set to true, here add a class which is responsible for dropdown toggler change when pressed, e.g. `btn-dropdown-in-circle-rotating--active`.
 
-3.. String- default `'js--cardc-has-expand-toggler'` - toggler class name. You can add custom class to HTML in order to make a group of dropdown elements, that can be controlled with the first argument. For example add `js--my-custom-toggler` class to your btn-dropdown and then call a function `cardcToggleExpand(true, 'js--my-custom-toggler')`;
+3. String- default `'js--cardc-has-expand-toggler'` - toggler class name. You can add custom class to HTML in order to make a group of dropdown elements, that can be controlled with the first argument. For example add `js--my-custom-toggler` class to your btn-dropdown and then call a function `cardcToggleExpand(true, 'js--my-custom-toggler')`;
 
 
 **Adjust CSS of expandable content:**

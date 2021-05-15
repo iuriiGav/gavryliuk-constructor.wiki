@@ -74,3 +74,137 @@ Example:
 ```
 
 </details>
+
+
+
+
+<details>
+
+  <summary>expand-content-v2</summary> <br>
+
+_Note, this is for group of content that is similar size. When the content is expanded, it pushes the rest of the page's content down._
+
+**Import SCSS:**
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/dropdowns/expandable-content/expand-content-v2";`
+
+**Adjust:**
+
+```
+.expand-content-v2__container {
+  --expand-content-v2-container-margins: 40px auto;
+  --expand-content-v2-container-width: 400px;
+  --expand-content-v2-title-trigger-padding: 0 12px 16px;
+  --expand-content-v2-title-trigger-margins: 0;
+  --expand-content-v2-title-trigger-text-color: rgb(255, 255, 255);
+  --expand-content-v2-title-trigger-opacity: 0.3;
+  --expand-content-v2-border-bottom-color-rgb: 255, 255, 255;
+  --expand-content-v2-title-trigger-border-bottom-opacity: 0.2;
+  --expand-content-v2-title-trigger-border-bottom-on-hover-opacity: 0.4;
+  --expand-content-v2-inner-content-padding: 0;
+  --expand-content-v2-inner-content-margins: 0;
+  --expand-content-v2-inner-content-border-bottom-opacity: 0.5;
+  --expand-content-v2-inner-content-expanded-opacity: 0.6;
+  --expand-content-v2-inner-content-expanded-max-height: 500px;
+  --expand-content-v2-transition: 0.15s ease;
+}
+```
+
+
+**Import JS:**
+
+`import { expandContentV2 } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/expandable-content/expand-content-v2";`
+
+**HTML Code:**
+
+```
+<div class="expand-content-v2__container">
+  <div class="expand-content-v2__title-trigger" data-js-trigger="expand-content-v2-trigger">
+    Expandable Content 1
+  </div>
+  <p class="expand-content-v2__inner-content">
+    Lorem, ipsum dolor sit amet
+  </p>
+</div>
+```
+
+**Optionally, you can add dropdown icon indicator:**
+
+
+1. Copy one of the btn-dropdown from available options inside `expand-content-v1__title-trigger`;
+
+2. Remove `data-js-trigger` from btn-dropdown;
+
+3. Add appropriate classes, looking at the dropdown buttons code to make it change on expand open.
+
+Example:
+
+```
+<div class="expand-content-v2__container" >
+  <div class="expand-content-v2__title-trigger" data-js-trigger="expand-content-v2-trigger">
+    Expandable Content 1
+    <div class="btn-dropdown-transform-to-x__container">
+      <span class="btn-dropdown-transform-to-x__arrow"></span>
+    </div>
+  </div>
+  <p class="expand-content-v2__inner-content">
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+  </p>
+</div>
+```
+
+**Close other expanded item in a group when opening the next one.**
+
+By default, when one expandable content is expanded and you click on the next one, the all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v2__container` in a `div` with `data-js-collapse="expand-content-v2-collapse-neighbours"`
+
+By default, JS function is looking for items with `data-js-trigger="expand-content-v2-trigger"`. If you want to **create another group of expandable elements on the same page**, that are not triggered with the same `data-js-collapse="expand-content-v2-collapse-neighbours"`, just replace `data-js-trigger` to your custom value, e.g. `data-js-trigger="my-expandable-content"`. Call a function passing `my-expandable-content` as a parameter: 
+
+```
+expandContentV2('my-expandable-content');
+```
+
+To prevent `data-js-collapse="expand-content-v2-collapse-neighbours"` from influencing another groups, just add another name (or false) as a function second parameter: 
+
+```
+expandContentV2('my-expandable-content', false);
+```
+
+**Option - Add border to extendable content and push arrow button down:**
+
+Wrap all the `expand-content-v2__container` in a `div` with a class `expand-content-v2__expanded-border`
+
+Adjust border and padding:
+
+```
+.expand-content-v2__expanded-border {
+  --expand-content-v2-expanded-border-border: 1px solid rgba(255, 255, 255, 0.5);
+  --expand-content-v2-expanded-border-inner-content-padding: 1.3em 0.6em 0.6em 0.6em;
+}
+```
+
+Push your chosen `btn-dropdown` down. Example:
+
+```
+.expand-content-v2__expanded-border {
+  .expand-content-v2--active {
+    & .btn-dropdown-transform-to-x__container {
+      transform: translateY(48px);
+      cursor: pointer;
+    }
+    & .btn-dropdown-transform-to-x__arrow {
+      &:before {
+        transform: translate(5px, 0);
+      }
+      &:after {
+        transform: rotate(90deg) translate(5px, 0);
+      }
+    }
+  }
+}
+```
+
+
+
+
+
+</details>

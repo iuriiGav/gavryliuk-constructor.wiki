@@ -36,8 +36,8 @@ _Note, this is for group of content that is similar size. When the content is ex
 
 ```
 <div class="expand-content-v1__container">
-    <div class="expand-content-v1__title-trigger" data-js-trigger="expand-content-v1-trigger">
-        Expandable content 3
+    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger">
+        Expandable content 1
     </div>
     <div class="expand-content-v1__inner-content">
         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident, aut?</p>
@@ -59,12 +59,12 @@ Example:
 
 ```
 <div class="expand-content-v1__container">
-    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator" data-js-trigger="expand-content-v1-trigger">
+    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger">
         Expandable content 1
         <div class="expand-content-v1__expandable-indicator">
-                <div class="btn-dropdown-swap-to-x__container ig-p-0">
-                    <span class="btn-dropdown-swap-to-x__arrow"></span>
-                </div>
+            <div class="btn-dropdown-swap-to-x__container ig-p-0">
+                <span class="btn-dropdown-swap-to-x__arrow"></span>
+            </div>
         </div>
     </div>
     <div class="expand-content-v1__inner-content">
@@ -73,20 +73,20 @@ Example:
 </div>
 ```
 
-**Close other expanded item in a group when opening the next one.**
+**Close other expanded items on focus out**
 
-By default, when one expandable content is expanded and you click on the next one, the all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v1__container` in a `div` with `data-js-collapse="expand-content-v1-collapse-neighbours"`
+By default, when one expandable content is expanded and you click on the next one, all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v1__container` in a `div` with class `js--expand-content-v1-close-expanded-on-focus-out`.
 
-By default, JS function is looking for items with `data-js-trigger="expand-content-v1-trigger"`. If you want to **create another group of expandable elements on the same page**, just replace `data-js-trigger` to your custom value, e.g. `data-js-trigger="my-expandable-content"`. Call a function passing `my-expandable-content` as a parameter: 
-
-```
-expandContentV1('my-expandable-content');
-```
-
-To prevent `data-js-collapse="expand-content-v1-collapse-neighbours"` from influencing another groups and to create an independent group of expandable elements, just add another name (or false) as a function second parameter: 
+By default, JS function is looking for items with class `js--expand-content-v1-trigger`. If you want to **create another group of expandable elements on the same page**, just replace `js--expand-content-v1-trigger` with custom value, e.g. `js--my-expandable-content`. Call a function passing `my-expandable-content` as a parameter: 
 
 ```
-expandContentV1('my-expandable-content', 'second-group-collapse-neighbors');
+expandContentV1('js--my-expandable-content');
+```
+
+To prevent `js--expand-content-v1-close-expanded-on-focus-out` from influencing another groups and to create an independent group of expandable elements, just add another name (or false) as a function second parameter and then add this class to a div that is wrapping your group of expandable items: 
+
+```
+expandContentV1('js--my-expandable-content', 'js--second-group-collapse-neighbors');
 ```
 
 </details>
@@ -134,8 +134,8 @@ _Note, this is for group of content that is similar size. When the content is ex
 **HTML Code:**
 
 ```
-<div class="expand-content-v2__container">
-  <div class="expand-content-v2__title-trigger" data-js-trigger="expand-content-v2-trigger">
+<div class="expand-content-v2__container" >
+  <div class="expand-content-v2__title-trigger js--expand-content-v2-trigger">
     Expandable Content 1
   </div>
   <p class="expand-content-v2__inner-content">
@@ -157,7 +157,7 @@ Example:
 
 ```
 <div class="expand-content-v2__container" >
-  <div class="expand-content-v2__title-trigger" data-js-trigger="expand-content-v2-trigger">
+  <div class="expand-content-v2__title-trigger js--expand-content-v2-trigger">
     Expandable Content 1
     <div class="btn-dropdown-transform-to-x__container">
       <span class="btn-dropdown-transform-to-x__arrow"></span>
@@ -169,20 +169,20 @@ Example:
 </div>
 ```
 
-**Close other expanded item in a group when opening the next one.**
+**Close other expanded items on focus out**
 
-By default, when one expandable content is expanded and you click on the next one, the all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v2__container` in a `div` with `data-js-collapse="expand-content-v2-collapse-neighbours"`
+By default, when one expandable content is expanded and you click on the next one, all the sections stay expanded. If you want to **close other expanded section when the new one opens**, wrap all the `expand-content-v2__container` in a `div` with class `js--expand-content-v2-close-expanded-on-focus-out`.
 
-By default, JS function is looking for items with `data-js-trigger="expand-content-v2-trigger"`. If you want to **create another group of expandable elements on the same page**, that are not triggered with the same `data-js-collapse="expand-content-v2-collapse-neighbours"`, just replace `data-js-trigger` to your custom value, e.g. `data-js-trigger="my-expandable-content"`. Call a function passing `my-expandable-content` as a parameter: 
-
-```
-expandContentV2('my-expandable-content');
-```
-
-To prevent `data-js-collapse="expand-content-v2-collapse-neighbours"` from influencing another groups, just add another name (or false) as a function second parameter: 
+By default, JS function is looking for items with class `js--expand-content-v2-trigger`. If you want to **create another group of expandable elements on the same page**, just replace `js--expand-content-v2-trigger` with custom value, e.g. `js--my-expandable-content`. Call a function passing `my-expandable-content` as a parameter: 
 
 ```
-expandContentV2('my-expandable-content', false);
+expandContentV2('js--my-expandable-content');
+```
+
+To prevent `js--expand-content-v2-close-expanded-on-focus-out` from influencing another groups and to create an independent group of expandable elements, just add another name (or false) as a function second parameter and then add this class to a div that is wrapping your group of expandable items: 
+
+```
+expandContentV2('js--my-expandable-content', false);
 ```
 
 **Option - Add border to extendable content and push arrow button down:**

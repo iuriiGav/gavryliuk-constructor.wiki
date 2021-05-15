@@ -33,22 +33,22 @@ Arguments:
 
 1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
 
-2. String - data-js-trigger value. Default set to `'btn-dropdown-transform-x-to-up'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+2. String - btnTriggerClass. Default set to `'js--btn-dropdown-trigger-transform-x-to-up'`, if you want to create a different group, set this value to your custom choice and change that value in your html code btn-dropdown container. Example: `div class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger--custom">....</div>` .
 
 3. String - activation class. Default set to `btn-dropdown-transform-x-to-up__arrow--active`
 
 Example: 
 
 ```
-btnDropdownTransformXToUp(true, 'my-custom-trigger');
+btnDropdownTransformXToUp(true, 'js--btn-dropdown-trigger--custom');
 ```
 
 
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-transform-x-to-up__container" data-js-trigger="btn-dropdown-transform-x-to-up">
-  <span class="btn-dropdown-transform-x-to-up__arrow"></span>
+<div class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger-transform-x-to-up">
+    <span class="btn-dropdown-transform-x-to-up__arrow"></span>
 </div>
 ```
 
@@ -57,7 +57,7 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 
 ```
 <div class="btn-dropdown-transform-x-to-up__hover-circle">
-    <div class="btn-dropdown-transform-x-to-up__container" data-js-trigger="btn-dropdown-transform-x-to-up">
+    <div class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger-transform-x-to-up">
         <span class="btn-dropdown-transform-x-to-up__arrow"></span>
     </div>
 </div>
@@ -112,22 +112,23 @@ Arguments:
 
 1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
 
-2. String - data-js-trigger value. Default set to `'btn-dropdown-transform-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+2. String - btnTriggerClass. Default set to `'js--btn-dropdown-trigger-transform-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code btn-dropdown container. Example: `div class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-custom">....</div>` .
+
 
 3. String - activation class. Default set to `btn-dropdown-transform-to-x__arrow--active`
 
 Example: 
 
 ```
-btnDropdownTransformToX(true);
+btnDropdownTransformToX(true, 'js--btn-dropdown-trigger-custom');
 ```
 
 
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-transform-to-x__container" data-js-trigger="btn-dropdown-transform-to-x">
-   <span class="btn-dropdown-transform-to-x__arrow"></span>
+<div class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-transform-to-x">
+    <span class="btn-dropdown-transform-to-x__arrow"></span>
 </div>
 ```
 
@@ -136,7 +137,7 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 
 ```
 <div class="btn-dropdown-transform-to-x__hover-circle">
-    <div class="btn-dropdown-transform-to-x__container" data-js-trigger="btn-dropdown-transform-to-x">
+    <div class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-transform-to-x">
         <span class="btn-dropdown-transform-to-x__arrow"></span>
     </div>
 </div>
@@ -185,21 +186,21 @@ Arguments:
 
 1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
 
-2. String - data-js-trigger value. Default set to `'btn-dropdown-swap-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+2. String - btnTriggerClass. Default set to `'js--btn-dropdown-trigger-swap-to-x'`, if you want to create a different group, set this value to your custom choice and change that value in your html code btn-dropdown container. Example: `div class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-custom">....</div>` .
 
 3. String - activation class. Default set to `btn-dropdown-swap-to-x--active`
 
 Example: 
 
 ```
-btnDropdownSwapToX(true);
+btnDropdownSwapToX(true, 'js--btn-dropdown-trigger-custom');
 ```
 
 
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-swap-to-x__container" data-js-trigger="btn-dropdown-swap-to-x">
+<div class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
     <span class="btn-dropdown-swap-to-x__arrow"></span>
 </div>
 ```
@@ -209,7 +210,7 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 
 ```
 <div class="btn-dropdown-swap-to-x__hover-circle">
-    <div class="btn-dropdown-swap-to-x__container" data-js-trigger="btn-dropdown-swap-to-x">
+    <div class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
         <span class="btn-dropdown-swap-to-x__arrow"></span>
     </div>
 </div>
@@ -262,20 +263,20 @@ Arguments:
 
 1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
 
-2. String - data-js-trigger value. Default set to `'btn-dropdown-active-reverse'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+2. String - btnTriggerClass. Default set to `'js--btn-dropdown-trigger-active-reverse'`, if you want to create a different group, set this value to your custom choice and change that value in your html code btn-dropdown container. Example: `div class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger--custom">....</div>` .
 
 3. String - activation class. Default set to `btn-dropdown-active-reverse--active`
 
 Example: 
 
 ```
-btnDropdownActiveReverse(true);
+btnDropdownActiveReverse(true, 'js--btn-dropdown-trigger--custom');
 ```
 
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-active-reverse__container" data-js-trigger="btn-dropdown-active-reverse">
+<div class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger-active-reverse">
     <span class="btn-dropdown-active-reverse__arrow"></span>
 </div>
 ```
@@ -285,7 +286,7 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-ac
 
 ```
 <div class="btn-dropdown-active-reverse__hover-circle">
-    <div class="btn-dropdown-active-reverse__container" data-js-trigger="btn-dropdown-active-reverse">
+    <div class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger-active-reverse">
         <span class="btn-dropdown-active-reverse__arrow"></span>
     </div>
 </div>

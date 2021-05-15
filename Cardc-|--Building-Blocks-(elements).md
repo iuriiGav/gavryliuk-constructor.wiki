@@ -351,7 +351,9 @@ You can call this function without passing any arguments. But you have options:
 
 1. Boolean - default false. If set to true, all the expandable content elements that share the same toggler class, e.g. default `js--cardc-has-expand-toggler`, will be closed when the next one is open. 
 
-2. String- default `'js--cardc-has-expand-toggler'` - toggler class name. You can add custom class to HTML in order to make a group of dropdown elements, that can be controlled with the first argument. For example add `js--my-custom-toggler` class to your btn-dropdown and then call a function `cardcToggleExpand(true, 'js--my-custom-toggler')`;
+2. String - default false. If first argument set to true, here add a class which is responsible for dropdown toggler change when pressed, e.g. `btn-dropdown-in-circle-rotating--active`.
+
+3.. String- default `'js--cardc-has-expand-toggler'` - toggler class name. You can add custom class to HTML in order to make a group of dropdown elements, that can be controlled with the first argument. For example add `js--my-custom-toggler` class to your btn-dropdown and then call a function `cardcToggleExpand(true, 'js--my-custom-toggler')`;
 
 
 **Adjust CSS of expandable content:**

@@ -336,9 +336,9 @@ Arguments:
 
 1. Boolean - if set to `true`, will close other open buttons of the same group, when you press on one. Default is `false`  
 
-2. String - data-js-trigger value. Default set to `'btn-dropdown-in-circle-rotating'`, if you want to create a different group, set this value to your custom choice and change that value in your html code attribute `data-js-trigger`.
+2. String - btnTriggerClass. Default set to `'js--btn-dropdown-trigger-in-circle-rotating'`, if you want to create a different group, set this value to your custom choice and change that value in your html code btn-dropdown container. Example: `div class="btn-dropdown-in-circle-rotating__container js--cardc-has-expand-toggler js--btn-dropdown-trigger--custom">....</div>` .
 
-3. String - activation class. Default set to `btn-dropdown-in-circle-rotating--active`
+3. String - activation class. Default set to `btn-dropdown-in-circle-rotating--active`.
 
 Example: 
 
@@ -349,7 +349,7 @@ btnDropdownInCircleRotating(true);
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-in-circle-rotating__container" data-js-trigger="btn-dropdown-in-circle-rotating">
+<div class="btn-dropdown-in-circle-rotating__container js--btn-dropdown-trigger-in-circle-rotating">
     <span class="btn-dropdown-in-circle-rotating__arrow"></span>
 </div>
 ```

@@ -247,10 +247,13 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 .btn-dropdown-active-reverse__arrow {
   --btn-dropdown-active-reverse-arrow-color: #fff;
   --btn-dropdown-active-reverse-arrow-width: 3px;
+  --btn-dropdown-active-reverse-transition: all 0.5s cubic-bezier(0.25, 1.7, 0.35, 0.8);
 }
 ```
 
 _Note, arrow width range is between 2px and 4px._
+
+To animate arrow in a low motion style use this: `--btn-dropdown-active-reverse-transition: transform 0.5s cubic-bezier(0.8, 0.2, 0.5, 0.1)`
 
 
 **Import JS:**

@@ -43,7 +43,6 @@ You can use any button or icon to indicate a dropdown menu but it must be wrappe
 
 `import { dropdownMenuSlideFromTrigger } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-slide-from-trigger-element";`
 
-
-
+By default the menu will push the rest of the content down when active, to change that behavior just add `position: absolute` to the class `dropdown-menu-slide-from-trigger__content-container`. Adjust the position with `left:...; right:...;`
 
 </details>

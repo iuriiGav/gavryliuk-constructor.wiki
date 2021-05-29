@@ -46,3 +46,65 @@ You can use any button or icon to indicate a dropdown menu but it must be wrappe
 By default the menu will push the rest of the content down when active, to change that behavior just add `position: absolute` to the class `dropdown-menu-slide-from-trigger__content-container`. Adjust the position with `left:...; right:...;`
 
 </details>
+
+
+<details>
+
+  <summary>dropdown-menu-simple-appear__container</summary><br>
+
+**HTML Code**
+
+```
+<div class="dropdown-menu-simple-appear__container js--btn-dropdown-trigger-active-reverse" tabindex="0" >
+    <span class="dropdown-menu-simple-appear__label">Menu</span>
+
+// the dropdown indicator can be chosen optionally from any number of available options
+// or custom dropdown icon
+
+    <div class="btn-dropdown-active-reverse__container" >
+        <span class="btn-dropdown-active-reverse__arrow"></span>
+    </div>
+        <ul class="dropdown-menu-simple-appear__options-container">
+            <li class="dropdown-menu-simple-appear__list-item">
+                Menu Item
+            </li>
+            <li class="dropdown-menu-simple-appear__list-item">
+                Menu Item
+            </li>
+        </ul>
+</div>
+```
+
+To activate the button, instead of adding class `js--btn-dropdown-trigger-active-reverse` to the button add it to `dropdown-menu-simple-appear__container`. 
+
+**Import JS:**
+
+`import { btnDropdownsRegisterActivization } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/shared-functions/btn-dropdowns-register-activization";`
+
+There isn't a dedicated function for the menu, just call the `btnDropdownsRegisterActivization` function with arguments: `btnDropdownsRegisterActivization('js--btn-dropdown-trigger-active-reverse', 'dropdown-menu-simple-appear--active', false);`
+
+**Import SCSS file:**
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/dropdowns/menus/dropdowns-menu-simple-appear";`
+
+Adjust SCSS:
+
+```
+.dropdown-menu-simple-appear__container {
+  --dropdown-menu-simple-appear-bg-color-rgb: 0, 0, 0;
+  --dropdown-menu-simple-appear-bg-color-opacity: 0.2;
+  --dropdown-menu-simple-appear-min-width: 280px;
+  --dropdown-menu-simple-appear-padding: 1rem;
+  --dropdown-menu-simple-appear-label-color: black;
+  --dropdown-menu-simple-appear-label-hover-color-rgb: 255, 255, 255;
+  --dropdown-menu-simple-appear-label-hover-color-opacity: 0.8;
+  --dropdown-menu-simple-appear-list-item-padding: 2rem;
+  --dropdown-menu-simple-appear-list-item-bg-color-rgb: 255, 255, 255;
+  --dropdown-menu-simple-appear-list-item-bg-color-opacity: 0.2;
+  --dropdown-menu-simple-appear-hover-list-item-bg-color-rgb: 255, 255, 255;
+  --dropdown-menu-simple-appear-hover-list-item-bg-color-opacity: 0.5;
+}
+```
+
+
+</details>

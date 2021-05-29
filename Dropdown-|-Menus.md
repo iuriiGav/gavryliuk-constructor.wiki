@@ -50,7 +50,7 @@ By default the menu will push the rest of the content down when active, to chang
 
 <details>
 
-  <summary>dropdown-menu-simple-appear__container</summary><br>
+  <summary>dropdown-menu-simple-appear</summary><br>
 
 **HTML Code**
 

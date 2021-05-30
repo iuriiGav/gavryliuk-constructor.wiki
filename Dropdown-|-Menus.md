@@ -108,3 +108,293 @@ Adjust SCSS:
 
 
 </details>
+
+
+
+
+<details>
+
+  <summary>dropdown-menu-animated - COLLECTION</summary><br>
+
+Import SCSS file:
+
+`@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/dropdowns/menus/dropdowns-menu-animated";`
+
+_This SCSS file serves all the menus in this collection_
+
+**Import JS file** ONLY IF YOU NEED: 
+
+1. Animate each menu item separately
+
+`import { dmaAnimateEachItem } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
+
+2. You don't want hidden menu to appear on hover, but you want it to appear on click.
+
+`import { dmaJsHoverOffOpenDropdown } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
+
+
+
+<details>
+
+  <summary>Animate whole menu</summary><br>
+
+### dma-animation__scale-down
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            Scale Down
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### dma-animation__rotate-x
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            RotateX
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-x">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+### dma-animation__translate-z
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            TranslateZ
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### dma-animation__scale-up
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            Scale
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-up">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### dma-animation__rotate-y
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            Rotate Y
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-y">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+
+</details>
+
+
+<details>
+
+  <summary>Animate each list item separately</summary><br>
+
+_To animate each `li` in dropdown separately, import js file and call the function `dmaAnimateEachItem`_
+
+Separate animation is triggered by JS function, as a backup, the class `dma__hiddent-content--animated` will open dropdown without animation for users who turned of JS support.
+
+### js--dma-animation-translate-y
+
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            TranslateY
+            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-y">
+                <li class="dma__hiddent-content-item">Item 1</li>
+                <li class="dma__hiddent-content-item">Item 2</li>
+                <li class="dma__hiddent-content-item">Item 3</li>
+                <li class="dma__hiddent-content-item">Item 4</li>
+                <li class="dma__hiddent-content-item">Item 5</li>
+
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### js--dma-animation-rotate-x
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+            <li class="dma__label">
+            RotateX
+            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-rotate-x">
+                <li class="dma__hiddent-content-item">Item 1</li>
+                <li class="dma__hiddent-content-item">Item 2</li>
+                <li class="dma__hiddent-content-item">Item 3</li>
+                <li class="dma__hiddent-content-item">Item 4</li>
+                <li class="dma__hiddent-content-item">Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### js--dma-animation-translate-z
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            TranslateZ
+            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-z">
+                <li class="dma__hiddent-content-item">Item 1</li>
+                <li class="dma__hiddent-content-item">Item 2</li>
+                <li class="dma__hiddent-content-item">Item 3</li>
+                <li class="dma__hiddent-content-item">Item 4</li>
+                <li class="dma__hiddent-content-item">Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### js--dma-animation-scale-z
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            Scale
+            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-scale-z">
+                <li class="dma__hiddent-content-item">Item 1</li>
+                <li class="dma__hiddent-content-item">Item 2</li>
+                <li class="dma__hiddent-content-item">Item 3</li>
+                <li class="dma__hiddent-content-item">Item 4</li>
+                <li class="dma__hiddent-content-item">Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+### js--dma-animation-translate-x
+
+**HTML Code:**
+
+```
+<nav>
+    <ul class="dma__container">
+        <li class="dma__label">
+            TranslateX
+            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-translate-x">
+                <li class="dma__hiddent-content-item">Item 1</li>
+                <li class="dma__hiddent-content-item">Item 2</li>
+                <li class="dma__hiddent-content-item">Item 3</li>
+                <li class="dma__hiddent-content-item">Item 4</li>
+                <li class="dma__hiddent-content-item">Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+</details>
+
+<details>
+
+  <summary>Open Dropdown on Click only</summary><br>
+
+By default, the hidden menu appears when you are hovering over the label. To prevent this behavior and reveal the hidden content on click only:
+
+1. Import and call the function `dmaJsHoverOffOpenDropdown`.
+
+2. Add classes `dma--hover-off js--dma-hover-off` to `dma__container`. 
+
+3. Add class `js--dma-dropdown-trigger` to `dma__label`.
+
+HTML Code Example:
+
+```
+<nav>
+    <ul class="dma__container dma--hover-off js--dma-hover-off">
+        <li class="dma__label js--dma-dropdown-trigger">
+            Scale Down
+            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>
+                <li>Item 5</li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+
+</details>
+
+</details>

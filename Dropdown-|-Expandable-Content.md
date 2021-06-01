@@ -36,10 +36,10 @@ _Note, this is for group of content that is similar size. When the content is ex
 
 ```
 <div class="expand-content-v1__container">
-    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger">
+    <button class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger" aria-expanded="false" aria-controls="sect1" id="expand-content-1">
         Expandable content 1
-    </div>
-    <div class="expand-content-v1__inner-content">
+    </button>
+    <div class="expand-content-v1__inner-content" id="sect1" role="region" aria-labelledby="expand-content-1">
         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident, aut?</p>
     </div>
 </div>
@@ -59,16 +59,16 @@ Example:
 
 ```
 <div class="expand-content-v1__container">
-    <div class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger">
+    <button aria-expanded="false" aria-controls="sect1" id="expand-content-1" class="expand-content-v1__title-trigger expand-content-v1__has-indicator js--expand-content-v1-trigger">
         Expandable content 1
         <div class="expand-content-v1__expandable-indicator">
             <div class="btn-dropdown-swap-to-x__container ig-p-0">
                 <span class="btn-dropdown-swap-to-x__arrow"></span>
             </div>
         </div>
-    </div>
-    <div class="expand-content-v1__inner-content">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </button>
+    <div id="sect1" role="region" aria-labelledby="expand-content-1" class="expand-content-v1__inner-content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit..</p>
     </div>
 </div>
 ```
@@ -135,10 +135,10 @@ _Note, this is for group of content that is similar size. When the content is ex
 
 ```
 <div class="expand-content-v2__container" >
-  <div class="expand-content-v2__title-trigger js--expand-content-v2-trigger">
+  <button class="expand-content-v2__title-trigger js--expand-content-v2-trigger" aria-expanded="false" aria-controls="sect-v2-1" id="expand-content-v2-1">
     Expandable Content 1
-  </div>
-  <p class="expand-content-v2__inner-content">
+  </button>
+  <p class="expand-content-v2__inner-content" id="sect-v2-1" role="region" aria-labelledby="expand-content-v2-1">
     Lorem, ipsum dolor sit amet
   </p>
 </div>
@@ -157,14 +157,14 @@ Example:
 
 ```
 <div class="expand-content-v2__container" >
-  <div class="expand-content-v2__title-trigger js--expand-content-v2-trigger">
+  <button aria-expanded="false" aria-controls="sect-v2-1" id="expand-content-v2-1" class="expand-content-v2__title-trigger js--expand-content-v2-trigger">
     Expandable Content 1
     <div class="btn-dropdown-transform-to-x__container">
       <span class="btn-dropdown-transform-to-x__arrow"></span>
     </div>
-  </div>
-  <p class="expand-content-v2__inner-content">
-    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+  </button>
+  <p class="expand-content-v2__inner-content" id="sect-v2-1" role="region" aria-labelledby="expand-content-v2-1">
+    Lorem, ipsum dolor sit amet.
   </p>
 </div>
 ```

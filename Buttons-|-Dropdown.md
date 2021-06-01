@@ -14,6 +14,10 @@
 **Adjust:**
 
 ```
+.btn-dropdown-transform-x-to-up__container {
+--btn-dropdown-transform-x-to-up-padding: 1rem;
+}
+
 .btn-dropdown-transform-x-to-up__arrow {
 --btn-dropdown-transform-x-to-up-arrow-color: #fff;
 --btn-dropdown-transform-x-to-up-arrow-height: 3px;

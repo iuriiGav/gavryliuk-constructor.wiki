@@ -79,9 +79,9 @@ To activate the button, instead of adding class `js--btn-dropdown-trigger-active
 
 **Import JS:**
 
-`import { btnDropdownsRegisterActivization } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/buttons/btn-dropdown/shared-functions/btn-dropdowns-register-activization";`
+`import {  dropdownMenuSimpleAppearTrigger } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-simple-appear";`
 
-There isn't a dedicated function for the menu, just call the `btnDropdownsRegisterActivization` function with arguments: `btnDropdownsRegisterActivization('js--btn-dropdown-trigger-active-reverse', 'dropdown-menu-simple-appear--active', false);`
+By default, if there are more than one dropdown with the same trigger, they will open on click and wouldn't collapse each other. If you want one menu to collapse when you click on the other, call the action passing argument `true`, e.g. `dropdownMenuSimpleAppearTrigger(true);`
 
 **Import SCSS file:**
 

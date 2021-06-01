@@ -90,11 +90,15 @@ There isn't a dedicated function for the menu, just call the `btnDropdownsRegist
 Adjust SCSS:
 
 ```
-.dropdown-menu-simple-appear__container {
+
+.btn-dropdown-menu-simple-appear {
   --dropdown-menu-simple-appear-bg-color-rgb: 0, 0, 0;
   --dropdown-menu-simple-appear-bg-color-opacity: 0.2;
-  --dropdown-menu-simple-appear-min-width: 280px;
   --dropdown-menu-simple-appear-padding: 1rem;
+
+}
+.dropdown-menu-simple-appear__container {
+  --dropdown-menu-simple-appear-min-width: 280px;
   --dropdown-menu-simple-appear-label-color: black;
   --dropdown-menu-simple-appear-label-hover-color-rgb: 255, 255, 255;
   --dropdown-menu-simple-appear-label-hover-color-opacity: 0.8;

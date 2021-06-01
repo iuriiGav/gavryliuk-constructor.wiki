@@ -51,9 +51,11 @@ btnDropdownTransformXToUp(true, 'js--btn-dropdown-trigger--custom');
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger-transform-x-to-up">
+<button aria-expanded="false" id="btn-dropdown-transform-x-to-up" class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger-transform-x-to-up">
     <span class="btn-dropdown-transform-x-to-up__arrow"></span>
-</div>
+</button>
+
+<div aria-labelledby="btn-dropdown-transform-x-to-up">...content....</div>
 ```
 
 
@@ -61,9 +63,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 
 ```
 <div class="btn-dropdown-transform-x-to-up__hover-circle">
-    <div class="btn-dropdown-transform-x-to-up__container js--btn-dropdown-trigger-transform-x-to-up">
-        <span class="btn-dropdown-transform-x-to-up__arrow"></span>
-    </div>
+     <button aria-expanded="false" id="btn-dropdown-transform-x-to-up" class="btn-dropdown-transform-x-to-up__container js--btn-dropdown- 
+     trigger-transform-x-to-up">
+         <span class="btn-dropdown-transform-x-to-up__arrow"></span>
+     </button>
 </div>
 ```
 
@@ -97,6 +100,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 **Adjust:**
 
 ```
+.btn-dropdown-transform-to-x__container {
+  --btn-dropdown-transform-to-x-padding: .6rem .6rem .8rem 1rem;
+}
+
 .btn-dropdown-transform-to-x__arrow {
   --btn-dropdown-transform-to-x-arrow-color: #fff;
   --btn-dropdown-transform-to-x-arrow-height: 3px;
@@ -131,9 +138,11 @@ btnDropdownTransformToX(true, 'js--btn-dropdown-trigger-custom');
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-transform-to-x">
+<button aria-expanded="false" id="btn-dropdown-transform-to-x" class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-transform-to-x">
     <span class="btn-dropdown-transform-to-x__arrow"></span>
-</div>
+</button>
+
+<div aria-labelledby="btn-dropdown-transform-to-x">...content...</div>
 ```
 
 You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-transform-to-x__container` in a `div` with a class `btn-dropdown-transform-to-x__hover-circle`:
@@ -141,9 +150,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 
 ```
 <div class="btn-dropdown-transform-to-x__hover-circle">
-    <div class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger-transform-to-x">
-        <span class="btn-dropdown-transform-to-x__arrow"></span>
-    </div>
+     <button aria-expanded="false" id="btn-dropdown-transform-to-x" class="btn-dropdown-transform-to-x__container js--btn-dropdown-trigger- 
+     transform-to-x">
+         <span class="btn-dropdown-transform-to-x__arrow"></span>
+     </button>
 </div>
 ```
 
@@ -171,6 +181,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-tr
 **Adjust:**
 
 ```
+.btn-dropdown-swap-to-x__container {
+--btn-dropdown-swap-to-x-padding: .6rem .7rem .8rem 1rem;
+}
+
 .btn-dropdown-swap-to-x__arrow {
     --btn-dropdown-swap-to-x-arrow-color: #fff;
     --btn-dropdown-swap-to-x-arrow-height: 2px; 
@@ -204,9 +218,11 @@ btnDropdownSwapToX(true, 'js--btn-dropdown-trigger-custom');
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
+<button aria-expanded="false" id="btn-dropdown-swap-to-x" class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
     <span class="btn-dropdown-swap-to-x__arrow"></span>
-</div>
+</button>
+
+<div aria-labelledby="btn-dropdown-swap-to-x"></div>
 ```
 
 You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-swap-to-x__container` in a `div` with a class `btn-dropdown-swap-to-x__hover-circle`:
@@ -214,9 +230,9 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 
 ```
 <div class="btn-dropdown-swap-to-x__hover-circle">
-    <div class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
+    <button aria-expanded="false" id="btn-dropdown-swap-to-x" class="btn-dropdown-swap-to-x__container js--btn-dropdown-trigger-swap-to-x">
         <span class="btn-dropdown-swap-to-x__arrow"></span>
-    </div>
+    </button>
 </div>
 ```
 
@@ -248,6 +264,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 **Adjust:**
 
 ```
+.btn-dropdown-active-reverse__container {
+  --btn-dropdown-active-reverse-padding: 0.4rem 1.6rem 1.2rem 1rem;
+}
+
 .btn-dropdown-active-reverse__arrow {
   --btn-dropdown-active-reverse-arrow-color: #fff;
   --btn-dropdown-active-reverse-arrow-width: 3px;
@@ -283,9 +303,11 @@ btnDropdownActiveReverse(true, 'js--btn-dropdown-trigger--custom');
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger-active-reverse">
+<button aria-expanded="false" id="btn-dropdown-active-reverse" class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger-active-reverse">
     <span class="btn-dropdown-active-reverse__arrow"></span>
-</div>
+</button>
+
+<div aria-labelledby="btn-dropdown-active-reverse"></div>
 ```
 
 You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-active-reverse__container` in a `div` with a class `btn-dropdown-active-reverse__hover-circle`:
@@ -293,9 +315,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-ac
 
 ```
 <div class="btn-dropdown-active-reverse__hover-circle">
-    <div class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger-active-reverse">
+    <button aria-expanded="false" id="btn-dropdown-active-reverse" class="btn-dropdown-active-reverse__container js--btn-dropdown-trigger- 
+     active-reverse">
         <span class="btn-dropdown-active-reverse__arrow"></span>
-    </div>
+    </button>
 </div>
 ```
 
@@ -357,9 +380,11 @@ btnDropdownInCircleRotating(true);
 **HTML Code:**
 
 ```
-<div class="btn-dropdown-in-circle-rotating__container js--btn-dropdown-trigger-in-circle-rotating">
+<button aria-expanded="false" id="btn-dropdown-in-circle-rotating" class="btn-dropdown-in-circle-rotating__container js--btn-dropdown-trigger-in-circle-rotating">
     <span class="btn-dropdown-in-circle-rotating__arrow"></span>
-</div>
+</button>
+
+<div aria-labelledby="btn-dropdown-in-circle-rotating"></div>
 ```
 
 
@@ -391,8 +416,32 @@ btnDropdownInCircleRotating(true);
 .btn-dropdown-addition-circle-shadow-wrapper {
   --btn-dropdown-addition-circle-shadow-wrapper-rgb-color: 0, 0, 0;
   --btn-dropdown-addition-circle-shadow-wrapper-bg-color: transparent;
-  --btn-dropdown-addition-circle-shadow-wrapper-inner-div-margins: 0 0 0 0.3em;
-}
+```
+
+**Example:**
+
+1. Simple circle with no hover state:
+
+```
+<button aria-expanded="false" class="btn-dropdown-addition-circle-shadow-wrapper js--btn-dropdown-trigger-active-reverse">
+
+    <div class="btn-dropdown-active-reverse__container">
+        <span class="btn-dropdown-active-reverse__arrow"></span>
+    </div>
+
+</button>
+```
+
+2. Circle with hover state:
+
+```
+<button aria-expanded="false"  class="btn-dropdown-addition-circle-shadow-wrapper btn-dropdown-addition-circle-shadow-wrapper__hover  js--btn-dropdown-trigger-active-reverse">
+
+    <div class="btn-dropdown-active-reverse__container">
+        <span class="btn-dropdown-active-reverse__arrow"></span>
+    </div>
+
+</button>
 ```
 
 </details>

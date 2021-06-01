@@ -1,21 +1,21 @@
 <details>
 
-  <summary>dropdown-menu-slide-from-trigger-trigger</summary><br>
+  <summary>dropdown-menu-slide-from-trigger</summary><br>
 
 **HTML Code:**
 
 ```
-  <div class='js--dropdown-menu-slide-from-trigger-trigger'>
-    <div class="btn-dropdown-swap-to-x__container ig-p-0 js--btn-dropdown-trigger-swap-to-x">
+  <button aria-expanded="false" aria-controls="dropdown-menu-slide-from-trigger-content" id="dropdown-menu-slide-from-trigger" class='btn-dropdown-menu-slide-from-trigger js--dropdown-menu-slide-from-trigger-trigger js--btn-dropdown-trigger-swap-to-x'>
+    <div class="btn-dropdown-swap-to-x__container ig-p-0">
       <span class="btn-dropdown-swap-to-x__arrow"></span>
     </div>
-  </div>
-  <div class='dropdown-menu-slide-from-trigger__content-container'>
+  </button>
+  <div id="dropdown-menu-slide-from-trigger-content" role="region" aria-labelledby="dropdown-menu-slide-from-trigger" class='dropdown-menu-slide-from-trigger__content-container'>
     <ul>
-      <li class='dropdown-menu-slide-from-trigger__menu-item'>Profile</li>
-      <li class='dropdown-menu-slide-from-trigger__menu-item'>Profile settings</li>
-      <li class='dropdown-menu-slide-from-trigger__menu-item'>Help</li>
-      <li class='dropdown-menu-slide-from-trigger__menu-item'>Sign out</li>
+      <li class='dropdown-menu-slide-from-trigger__menu-item'><a href="#">Profile</a></li>
+      <li class='dropdown-menu-slide-from-trigger__menu-item'><a href="#">Profile settings</a></li>
+      <li class='dropdown-menu-slide-from-trigger__menu-item'><a href="#">Help</a></li>
+      <li class='dropdown-menu-slide-from-trigger__menu-item'><a href="#">Sign out</a></li>
     </ul>
   </div>
 ```

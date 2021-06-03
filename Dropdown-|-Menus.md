@@ -126,6 +126,23 @@ Import SCSS file:
 
 _This SCSS file serves all the menus in this collection_
 
+**Adjust SCSS:**
+
+```
+.dma__container {
+  --dma-label-padding: 20px 40px;
+  --dma-label-text-color: #fff;
+  --dma-label-bg-color: #34495e;
+  --dma-label-font-size: 18px;
+  --dma-label-hover-bg-color: #2980b9;
+  --dma-hidden-content-item-text-color: #fff;
+  --dma-hidden-content-item-bg-color: #34495e;
+  --dma-hidden-content-item-padding: 10px 20px;
+  --dma-hidden-content-item-font-size: 16px;
+  --dma-hidden-content-item-hover-bg-color: #2980b9;
+}
+```
+
 **Import JS file** ONLY IF YOU OPEN DROPDOWN MENU ON HOVER:
 
 `import { dmaCloseOtherMenusOnKeyupOutside } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
@@ -481,6 +498,14 @@ Call the function passing accessible trigger as an argument: `dmaCloseOtherMenus
 
 
 
+
+</details>
+
+<details>
+
+  <summary>Additional options</summary><br>
+
+Add a triangle shape to your dropdown menu by adding class `dma__shaped-dropdown` to `dma__container`
 
 </details>
 

@@ -137,7 +137,9 @@ Call the function passing accessible trigger as an argument: `dmaCloseOtherMenus
 
 1. Animate each menu item separately
 
-`import { dmaAnimateEachItem } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
+`import { dropdownMenuAnimateItemsOneByOne } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/global-funtions/dropdown-menu-animate-items-one-by-one";`
+
+Call the function with 3 arguments: trigger, startingAnimationTimingDuration, dropdownMenuPreffix. E.g. `dropdownMenuAnimateItemsOneByOne('js--dma-animate-each-item', 60,  'dma')`
 
 2. You don't want hidden menu to appear on hover, but you want it to appear on click.
 

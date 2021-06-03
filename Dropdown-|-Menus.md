@@ -455,7 +455,7 @@ By default, the hidden menu appears when you are hovering over the label. In ord
 
 Call the function passing accessible trigger as an argument: `dmaCloseOtherMenusOnKeyupOutside("js--dma-dropdown-accessible-hover-trigger");` 
 
-2. Add accessible hover trigger class to your html:
+2. Add accessible hover trigger class `js--dma-dropdown-accessible-hover-trigger` to your html:
 
 ```
 <nav>

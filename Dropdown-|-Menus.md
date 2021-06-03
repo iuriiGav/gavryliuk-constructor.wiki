@@ -126,6 +126,13 @@ Import SCSS file:
 
 _This SCSS file serves all the menus in this collection_
 
+**Import JS file** ONLY IF YOU OPEN DROPDOWN MENU ON HOVER:
+
+`import { dmaCloseOtherMenusOnKeyupOutside } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
+
+Call the function passing accessible trigger as an argument: `dmaCloseOtherMenusOnKeyupOutside("js--dma-dropdown-accessible-hover-trigger");` 
+
+
 **Import JS file** ONLY IF YOU NEED: 
 
 1. Animate each menu item separately

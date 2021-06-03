@@ -136,6 +136,13 @@ _This SCSS file serves all the menus in this collection_
 
 `import { dmaJsHoverOffOpenDropdown } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
 
+**Import JS file** ONLY IF YOU KEEP DROPDOWN SHOW ON HOVER:
+
+1. Open dropdown on SPACE or ENTER click
+`import { activateElementOnSpaceOrEnterKeyClick } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/global-funtions/activate-element-on-space-or-enter-key-click";`
+
+Call the function with 2 arguments: element's trigger, activation class. E.g. `activateElementOnSpaceOrEnterKeyClick("js--dma-dropdown-accessible-hover-trigger", "dma-item-active");`
+
 
 
 <details>

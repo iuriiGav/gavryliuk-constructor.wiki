@@ -141,7 +141,7 @@ _This SCSS file serves all the menus in this collection_
 1. Open dropdown on SPACE or ENTER click
 `import { activateElementOnSpaceOrEnterKeyClick } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/global-funtions/activate-element-on-space-or-enter-key-click";`
 
-Call the function with 2 arguments: element's trigger, activation class. E.g. `activateElementOnSpaceOrEnterKeyClick("js--dma-dropdown-accessible-hover-trigger", "dma-item-active");`
+Call the function with 3 arguments: element's trigger, activation class, activation class target (by default it is set to `'parent'`. In this case activation class is set to the parent element of the button. If you specify `'this'` as an argument, the activation class will be set to the element's trigger). E.g. `activateElementOnSpaceOrEnterKeyClick("js--dma-dropdown-accessible-hover-trigger", "dma-item-active", "this");`
 
 
 

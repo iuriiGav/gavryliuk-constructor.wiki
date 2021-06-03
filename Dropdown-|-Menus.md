@@ -163,16 +163,18 @@ Call the function with 3 arguments: element's trigger, activation class, activat
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            Scale Down
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-1" id="dropdown-menu-3-1-btn">
+                        Scale Down
+                    </button>
+                    <ul id="dropdown-menu-3-1" aria-labelledby="dropdown-menu-3-1-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -184,16 +186,19 @@ Call the function with 3 arguments: element's trigger, activation class, activat
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            RotateX
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-x">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-2" id="dropdown-menu-3-2-btn">
+
+                        RotateX
+                    </button>
+                    <ul id="dropdown-menu-3-2" aria-labelledby="dropdown-menu-3-2-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-x">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -204,16 +209,21 @@ Call the function with 3 arguments: element's trigger, activation class, activat
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            TranslateZ
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-3" id="dropdown-menu-3-3-btn">
+
+                        TranslateZ
+                    </button>
+
+
+                    <ul id="dropdown-menu-3-3" aria-labelledby="dropdown-menu-3-3-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -225,16 +235,19 @@ Call the function with 3 arguments: element's trigger, activation class, activat
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            Scale
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-up">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-4" id="dropdown-menu-3-4-btn">
+
+                        Scale
+                    </button>
+                    <ul id="dropdown-menu-3-4" aria-labelledby="dropdown-menu-3-4-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-up">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -246,16 +259,19 @@ Call the function with 3 arguments: element's trigger, activation class, activat
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            Rotate Y
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-y">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-5" id="dropdown-menu-3-5-btn">
+
+                        Rotate Y
+                    </button>
+                    <ul id="dropdown-menu-3-5" aria-labelledby="dropdown-menu-3-5-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__rotate-y">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -280,17 +296,19 @@ Separate animation is triggered by JS function, as a backup, the class `dma__hid
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            TranslateY
-            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-y">
-                <li class="dma__hiddent-content-item">Item 1</li>
-                <li class="dma__hiddent-content-item">Item 2</li>
-                <li class="dma__hiddent-content-item">Item 3</li>
-                <li class="dma__hiddent-content-item">Item 4</li>
-                <li class="dma__hiddent-content-item">Item 5</li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-1" id="dropdown-menu-4-1-btn">
+                        TranslateY
+                    </button>
+                    <ul id="dropdown-menu-4-1" aria-labelledby="dropdown-menu-4-1-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-y">
+                        <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 2</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 4</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 5</a></li>
 
-            </ul>
-        </li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -302,16 +320,18 @@ Separate animation is triggered by JS function, as a backup, the class `dma__hid
 ```
 <nav>
     <ul class="dma__container">
-            <li class="dma__label">
-            RotateX
-            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-rotate-x">
-                <li class="dma__hiddent-content-item">Item 1</li>
-                <li class="dma__hiddent-content-item">Item 2</li>
-                <li class="dma__hiddent-content-item">Item 3</li>
-                <li class="dma__hiddent-content-item">Item 4</li>
-                <li class="dma__hiddent-content-item">Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-2" id="dropdown-menu-4-2-btn">
+                        RotateX
+                    </button>
+                    <ul id="dropdown-menu-4-2" aria-labelledby="dropdown-menu-4-2-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-rotate-x">
+                        <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 2</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 4</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -323,16 +343,18 @@ Separate animation is triggered by JS function, as a backup, the class `dma__hid
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            TranslateZ
-            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-z">
-                <li class="dma__hiddent-content-item">Item 1</li>
-                <li class="dma__hiddent-content-item">Item 2</li>
-                <li class="dma__hiddent-content-item">Item 3</li>
-                <li class="dma__hiddent-content-item">Item 4</li>
-                <li class="dma__hiddent-content-item">Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-3" id="dropdown-menu-4-3-btn">
+                        TranslateZ
+                    </button>
+                    <ul id="dropdown-menu-4-3" aria-labelledby="dropdown-menu-4-3-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-z">
+                        <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 2</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 4</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -344,16 +366,18 @@ Separate animation is triggered by JS function, as a backup, the class `dma__hid
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            Scale
-            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-scale-z">
-                <li class="dma__hiddent-content-item">Item 1</li>
-                <li class="dma__hiddent-content-item">Item 2</li>
-                <li class="dma__hiddent-content-item">Item 3</li>
-                <li class="dma__hiddent-content-item">Item 4</li>
-                <li class="dma__hiddent-content-item">Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-4" id="dropdown-menu-4-4-btn">
+                        Scale
+                    </button>
+                    <ul id="dropdown-menu-4-4" aria-labelledby="dropdown-menu-4-4-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-scale-z">
+                        <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 2</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 4</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -365,16 +389,18 @@ Separate animation is triggered by JS function, as a backup, the class `dma__hid
 ```
 <nav>
     <ul class="dma__container">
-        <li class="dma__label">
-            TranslateX
-            <ul class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-translate-x">
-                <li class="dma__hiddent-content-item">Item 1</li>
-                <li class="dma__hiddent-content-item">Item 2</li>
-                <li class="dma__hiddent-content-item">Item 3</li>
-                <li class="dma__hiddent-content-item">Item 4</li>
-                <li class="dma__hiddent-content-item">Item 5</li>
-            </ul>
-        </li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-5" id="dropdown-menu-4-5-btn">
+                        TranslateX
+                    </button>
+                    <ul id="dropdown-menu-4-5" aria-labelledby="dropdown-menu-4-5-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item  js--dma-animation-translate-x">
+                        <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 2</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 4</a></li>
+                        <li class="dma__hiddent-content-item"><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
     </ul>
 </nav>
 ```
@@ -398,19 +424,60 @@ HTML Code Example:
 ```
 <nav>
     <ul class="dma__container dma--hover-off js--dma-hover-off">
-        <li class="dma__label js--dma-dropdown-trigger">
-            Scale Down
-            <ul class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
-                <li>Item 4</li>
-                <li>Item 5</li>
+                <li class="dma__list-item">
+                    <button class="dma__label js--dma-dropdown-trigger" aria-expanded="false" aria-controls="dropdown-menu-1" id="dropdown-menu-1-btn">
+                        Scale Down
+                    </button>
+                    <ul id="dropdown-menu-1" aria-labelledby="dropdown-menu-1-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
+                        <li><a href="#">Item 1</a></li>
+                        <li><a href="#">Item 2</a></li>
+                        <li><a href="#">Item 3</a></li>
+                        <li><a href="#">Item 4</a></li>
+                        <li><a href="#">Item 5</a></li>
+                    </ul>
+                </li>
+    </ul>
+</nav>
+```
+
+
+</details>
+
+<details>
+
+  <summary>Open Dropdown on Hover - Accessibility</summary><br>
+
+By default, the hidden menu appears when you are hovering over the label. In order to make it accessible for people who are using keyboard:
+
+1. Import JS file:
+
+`import { dmaCloseOtherMenusOnKeyupOutside } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
+
+Call the function passing accessible trigger as an argument: `dmaCloseOtherMenusOnKeyupOutside("js--dma-dropdown-accessible-hover-trigger");` 
+
+2. Add accessible hover trigger class to your html:
+
+```
+<nav>
+    <ul class="dma__container">
+
+        <li class="dma__list-item">
+            <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-3-1" id="dropdown-menu-3-1-btn">
+                Scale Down
+            </button>
+            <ul id="dropdown-menu-3-1" aria-labelledby="dropdown-menu-3-1-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__scale-down">
+                <li><a href="#">Item 1</a></li>
+                <li><a href="#">Item 2</a></li>
+                <li><a href="#">Item 3</a></li>
+                <li><a href="#">Item 4</a></li>
+                <li><a href="#">Item 5</a></li>
             </ul>
         </li>
     </ul>
 </nav>
 ```
+
+
 
 
 </details>

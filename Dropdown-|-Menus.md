@@ -26,6 +26,8 @@ Example HTML:
 </nav>
 ```
 
+All the elements that have dropdown content inside should be targeted by this function
+
 
 <details>
 

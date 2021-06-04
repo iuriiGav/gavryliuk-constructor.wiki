@@ -1,3 +1,32 @@
+## Important!!!
+
+To prevent sub menus of the dropdown menus from overflowing left and right off viewport, import JS function:
+
+`import { preventNavSubMenuFromGettingOffScreenLeftAndRight } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/shared-functions/prevent-nav-sub-menu-from-getting-off-screen-left-and-right";`
+
+Pass in the argument the class name of the list item element that has a dropdown content inside `preventNavSubMenuFromGettingOffScreenLeftAndRight("js--dma-list-item");`. 
+
+Example HTML:
+
+```
+<nav>
+    <ul class="dma__container dma--shaped-dropdown dma--centered-dropdown">
+        <li class="dma__list-item js--dma-list-item">
+            <button class="dma__label js--dma-dropdown-accessible-hover-trigger" aria-expanded="false" aria-controls="dropdown-menu-4-1" id="dropdown-menu-4-1-btn">
+
+                TranslateY
+            </button>
+            <ul id="dropdown-menu-4-1" aria-labelledby="dropdown-menu-4-1-btn" class="dma__hiddent-content dma__hiddent-content--animated js--dma-animate-each-item js--dma-animation-translate-y">
+                <li class="dma__hiddent-content-item"><a href="#">Item 1</a></li>
+                <li class="dma__hiddent-content-item"><a href="#">Item 2 - A very long label that is causing the overflow</a></li>
+                <li class="dma__hiddent-content-item"><a href="#">Item 3</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+```
+
+
 <details>
 
   <summary>dropdown-menu-slide-from-trigger</summary><br>
@@ -505,7 +534,9 @@ Call the function passing accessible trigger as an argument: `dmaCloseOtherMenus
 
   <summary>Additional options</summary><br>
 
-Add a triangle shape to your dropdown menu by adding class `dma__shaped-dropdown` to `dma__container`
+Add a triangle shape to your dropdown menu by adding class `dma--shaped-dropdown` to `dma__container`
+
+Center dropdown item in relationship to its label trigger by addding class `dma--centered-dropdown` to `dma__container`
 
 </details>
 

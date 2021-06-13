@@ -1,6 +1,6 @@
 <details>
 
-  <summary>Basic modal</summary>
+  <summary>Simple modal</summary>
 
 **HTML Code:**
 

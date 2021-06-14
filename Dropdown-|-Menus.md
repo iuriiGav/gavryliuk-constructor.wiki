@@ -151,6 +151,11 @@ Adjust SCSS:
 
   <summary>dropdown-menu-animated - COLLECTION</summary><br>
 
+**!!!IMPORTANT!!!**
+
+If using this menu as main nav, the content that follows the `<nav>` must have a class `js--main-content-container` and the `<nav>` must have a class `js--main-nav`
+
+
 Import SCSS file:
 
 `@import "../../../node_modules/wp-ig-components/wp-ig-components/scss/components/dropdowns/menus/dropdowns-menu-animated";`

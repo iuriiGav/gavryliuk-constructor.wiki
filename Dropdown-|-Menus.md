@@ -184,7 +184,6 @@ _This SCSS file serves all the menus in this collection_
 `import { registerDmaFunctions } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
 
 Call a function passing in the argument class of the `<a>` that is opening a dropdown, e.g. `js--dma-dropdown-accessible-hover-trigger`;
-Second argument - pass class that is styling hover effect of the `<a>` link. It will be removed for items that have dropdown. 
 
 
 

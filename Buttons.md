@@ -445,9 +445,16 @@ All the same options and SVG's as the button 'continue' just replate `right` wit
 
 Hide button on breakpoint:
 
-Add class: `btn-hamburger__general--on-breakpoint`
+Add this code into your custom CSS file:
 
-`class="btn-hamburger__general btn-hamburger__general--on-breakpoint"` 
+```
+.btn-hamburger__general {
+    @include hidden;
+    @media only screen and (max-width: $bp-lg) {
+      @include visible(1);
+    }
+}
+```
 
 **Import JS Starter Functions to animate the button:**
 

@@ -467,8 +467,13 @@ Add this code into your custom CSS file:
 
 ```
 .btn-hamburger__general {
-  --btn-hamburger-general: your-color;
-  --btn-hamburger-general-active: your-color-2;
+  --btn-hamburger-general-span-color: white;
+  --btn-hamburger-general-active: lightgray;
+  --btn-hamburger-general-padding: 0 20px;
+  --btn-hamburger-general-position-top: 5%;
+  --btn-hamburger-general-position-right: 2%;
+  --btn-hamburger-general-height: 36px;
+  --btn-hamburger-general-width: 22px;
 }
 ```
 

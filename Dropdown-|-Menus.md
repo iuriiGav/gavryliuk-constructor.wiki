@@ -166,16 +166,33 @@ _This SCSS file serves all the menus in this collection_
 
 ```
 .dma__container {
+  --dma-container-width: 60%;
+  --dma-container-justify-content: space-between;
   --dma-label-padding: 20px 40px;
   --dma-label-text-color: #fff;
+  --dma-bg-color: #34495e;
   --dma-label-bg-color: #34495e;
   --dma-label-font-size: 18px;
+  --dma-label-font-size-on-main-breakpoint: 2rem;
   --dma-label-hover-bg-color: #2980b9;
   --dma-hidden-content-item-text-color: #fff;
   --dma-hidden-content-item-bg-color: #34495e;
   --dma-hidden-content-item-padding: 10px 20px;
   --dma-hidden-content-item-font-size: 16px;
   --dma-hidden-content-item-hover-bg-color: #2980b9;
+}
+```
+
+If using this as a main navbar, adjust here: 
+
+```
+.dma-is-main-nav__wrapper {
+    --dma-bg-color: var(--color-nav);
+    --dma-wrapper-padding: 0.7em 1em;
+    --dma-logo-font-family: var(--font-secondary);
+    --dma-logo-font-weight: 600;
+    --dma-logo-font-size: 2.25rem;
+    --dma-logo-color: var(--color-text-lightest);
 }
 ```
 

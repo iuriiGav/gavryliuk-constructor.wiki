@@ -436,11 +436,13 @@ All the same options and SVG's as the button 'continue' just replate `right` wit
 
 **Add this HTML code**
 ```
-  <div class="btn-hamburger__general" tabindex="0" data-js-trigger="btn-hamburger-general">
-     <span></span>
-     <span></span>
-     <span></span>
-  </div>
+<div class="btn-hamburger__wrapper">
+    <button class="btn-hamburger__general js--btn-hamburger-general js--main-nav-trigger" aria-label=”Open-the-menu” aria-expanded="false">
+        <span class="js--sp-1"></span>
+        <span class="js--sp-2"></span>
+        <span class="js--sp-3"></span>
+    </button>
+</div>
 ```
 
 Hide button on breakpoint:

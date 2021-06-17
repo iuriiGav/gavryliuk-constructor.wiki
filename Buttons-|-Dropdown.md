@@ -266,6 +266,10 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
 ```
 .btn-dropdown-active-reverse__container {
   --btn-dropdown-active-reverse-padding: 0.4rem 1.6rem 1.2rem 1rem;
+  --btn-dropdown-active-reverse-height: 15px;
+  --btn-dropdown-active-reverse-width: 25px;
+  --btn-dropdown-active-reverse-border-bottom-size: 12px;
+  --btn-dropdown-active-reverse-right-el-left: 7px;
 }
 
 .btn-dropdown-active-reverse__arrow {
@@ -274,6 +278,8 @@ You can add a circle around the dropdown icon on hover wrapping `btn-dropdown-sw
   --btn-dropdown-active-reverse-transition: all 0.5s cubic-bezier(0.25, 1.7, 0.35, 0.8);
 }
 ```
+
+By adjusting `  --btn-dropdown-active-reverse-border-bottom-size: 7px; --btn-dropdown-active-reverse-right-el-left: 1px;` you can change the size of the dropdown icon.
 
 _Note, arrow width range is between 2px and 4px._
 

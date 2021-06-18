@@ -331,6 +331,8 @@ Exmple:
   );
 ```
 
+To add another group of dropdown menus, simply give a new group a unique wrapper passed in the first argument and call the function again passing a new group's container class.
+
 
 
 

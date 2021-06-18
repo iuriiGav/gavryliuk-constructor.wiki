@@ -1,6 +1,6 @@
 <details>
 
-  <summary>expand-content-v1</summary> <br>
+  <summary>expand-content-v1 (deprecated js)</summary> <br>
 
 _Note, this is for group of content that is similar size. When the content is expanded, it pushes the rest of the page's content down._
 
@@ -224,3 +224,49 @@ Push your chosen `btn-dropdown` down. Example:
 
 
 </details>
+
+
+
+
+<details>
+
+  <summary>Card with expandable content - JS and HTML structure</summary> <br>
+
+
+```
+<section class="js--front-page-composition-cards">
+    <div class="ig-card-comp js--card-collapse">
+        <div class="ig-card-comp__heading-section">
+            <div class="ig-card-comp__date-place">
+                <p class="ig-card-comp__date-place--date">
+                    2020
+                </p>
+                <p class="ig-card-comp__date-place--place">
+                    Latvia
+                </p>
+            </div>
+            <p class="ig-card-comp__title">“Incessant Jealousy” for mixed choir</p>
+
+            <div class="ig-card-comp__icon">
+                <button class="btn-dropdown-transform-to-x__container js--expand-comp-card-trigger" aria-expanded="false" aria- 
+                 controls="sect1" id="expand-content-1">
+                    <span class=" btn-dropdown-transform-to-x__arrow"></span>
+                </button>
+            </div>
+        </div>
+
+
+        <div class=" ig-card-comp__content-container ">
+            <p class="ig-card-comp__inner-content js--card-collapse-expand">Lorem10000 Lorem ipsum dolor sit amet consectetur adipisicing 
+            elit. Architecto numquam libero soluta eius ad, dignissimos quasi</p>
+        </div>
+
+
+    </div>
+```
+
+
+</details>
+
+
+

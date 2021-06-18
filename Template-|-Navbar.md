@@ -107,7 +107,11 @@ Clicking on `js--nav-item` that has class `js--nav-item-has-dropdown` toggles cl
 
 Arguments:
 
-`animateTriggerClass` - string. Optional. Add class name that is responsible for the animation of the navbar trigger button. This is added to the element with class `js--nav-trigger`. So the css must be styled accordingly. 
+1. `dropdownIconActiveClass` - string. Optional. **Default `''`**. If there is no dropdown menu indication icon, you can leave this as an empty sting. Otherwise add a class that changes the state of your dropdown indication icon on click. 
+
+2. `mainNavTriggerActiveClass` -  string. Optional. **Default `''`**. If you don't plan to change the look of your hamburger (or other) button on nav opening, you can leave as an empty string. Otherwise add class name that is responsible for the animation of the navbar trigger button. This is added to the element with class `js--nav-trigger`. So the css must be styled accordingly.  
+
+3. `incrementZIndex` - boolean. Optional. **Default `false`**. Some link hover effects are styled with :after and :before pseudo classes in css. To come through, they need z-index hierarchy. If there is a problem with css hover effects on `js--nav-link` try setting this to `true`.
 
 
 

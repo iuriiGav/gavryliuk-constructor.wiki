@@ -312,10 +312,24 @@ Function takes these arguments:
 
 3. expandingClass - string. **REQUIRED**. Name of the class that makes the hidden content show.
 
-4. onlyOneItemExpandedAtATime - boolean. OPTIONAL. **Default - false**. By default, when one expandable content is already open and you press the trigger to open another, multiple expanded contents are open. 
+4. onlyOneItemExpandedAtATime - boolean. OPTIONAL. **Default - `false`**. By default, when one expandable content is already open and you press the trigger to open another, multiple expanded contents are open. 
 
+5. dropdownIconContainer - boolean. OPTIONAL. **Default - `false`**. By default, the function assumes that there isn't any dropdown indication button. If you add a dropdown indication button inside the `<button>` that needs to change its appearance when the dropdown content is expanded, pass the argument `true` and add a class that is responsible for changing the icon into the active state in the next argument. 
 
-`expandDropdownContentOnClick()`
+6. dropdownIconActiveClass - string. OPTIONAL **Default - `''`** Pass the class that makes the dropdown icon to change its appearance when the dropdown menu is expanded. 
+
+Exmple:
+
+```
+  expandDropdownContentOnClick(
+    'js--front-page-composition-cards',
+    'js--expand-comp-card-trigger',
+    "ig-card-comp__inner-content--open",
+    false,
+    "js--expand-comp-card-trigger",
+    "btn-dropdown-transform-to-x__arrow--active"
+  );
+```
 
 
 

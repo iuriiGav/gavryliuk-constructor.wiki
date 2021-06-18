@@ -5,54 +5,51 @@
 
 ```
 <nav class="dma-is-main-nav__wrapper js--nav dma__hide-on-bp">
-    
+
     <a href="#" class="dma-is-main-nav__logo hov-l__bb-up">
         Kristaps Petersons
     </a>
 
-<div class="btn-hamburger__wrapper">
+    <div class="btn-hamburger__wrapper">
+        <button class="btn-hamburger__general js--btn-hamburger-general js--nav-trigger" aria-label=”Open-the-menu” aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
 
-    <button class="btn-hamburger__general js--btn-hamburger-general js--nav-trigger" aria-label=”Open-the-menu” aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-</div>
-
-    <ul class="dma__container js--dma-list">
-        <li class="dma__list-item js--dma-list-item">
-            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+    <ul class="dma__container js--nav-list js--css--nav-hover-off">
+        <li class="dma__list-item js--nav-item">
+            <a href="#" class="dma__label js--nav-link hov-l__bb-up">
                 Compositions
             </a>
         </li>
-        <li class="dma__list-item js--dma-list-item">
-            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+        <li class="dma__list-item js--nav-item">
+            <a href="#" class="dma__label js--nav-link hov-l__bb-up">
                 Audio & Video
             </a>
         </li>
-        <li class="dma__list-item js--dma-list-item">
-            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+        <li class="dma__list-item js--nav-item">
+            <a href="#" class="dma__label js--nav-link hov-l__bb-up">
                 Events & News
             </a>
         </li>
 
-        <li class="dma__list-item js--dma-list-item js--dma-has-dropdown">
-            <a href="#" class="dma__label js--dma-link js--dma-dropdown-accessible-hover-trigger hov-l__bb-up js--btn-dropdown-trigger-active-reverse" aria-expanded="false" aria-controls="dropdown-menu-3-3" id="dropdown-menu-3-3-btn">
+        <li class="dma__list-item js--nav-item js--nav-item-has-dropdown">
+            <a href="#" class="dma__label js--nav-link js--dma-dropdown-accessible-hover-trigger hov-l__bb-up js--btn-dropdown-trigger-active-reverse" aria-expanded="false" aria-controls="dropdown-menu-3-3" id="dropdown-menu-3-3-btn">
                 Media
                 <span class="btn-dropdown-active-reverse__container"> <span class="btn-dropdown-active-reverse__arrow"></span> </span>
             </a>
-
-
-            <ul aria-labelledby="dropdown-menu-3-3-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z js--dma-hidden-content">
-                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Recordings </a></li>
-                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
-                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
-                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+            <ul aria-labelledby="dropdown-menu-3-3-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z js--dropdown-list">
+                <li class="dma__list-item js--nav-item"><a href="#" class="hov-l__bb-up">Recordings </a></li>
+                <li class="dma__list-item js--nav-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+                <li class="dma__list-item js--nav-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+                <li class="dma__list-item js--nav-item"><a href="#" class="hov-l__bb-up">Press</a></li>
             </ul>
         </li>
 
-        <li class="dma__list-item js--dma-list-item">
-            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+        <li class="dma__list-item js--nav-item">
+            <a href="#" class="dma__label js--nav-link hov-l__bb-up">
                 Contact
             </a>
         </li>

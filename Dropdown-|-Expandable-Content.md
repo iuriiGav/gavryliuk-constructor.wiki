@@ -234,8 +234,8 @@ Push your chosen `btn-dropdown` down. Example:
 
 
 ```
-<section class="js--front-page-composition-cards">
-    <div class="ig-card-comp js--card-collapse">
+<section class="**js--front-page-composition-cards**">
+    <div class="**js--card-collapse**">
         <div class="ig-card-comp__heading-section">
             <div class="ig-card-comp__date-place">
                 <p class="ig-card-comp__date-place--date">
@@ -248,22 +248,76 @@ Push your chosen `btn-dropdown` down. Example:
             <p class="ig-card-comp__title">“Incessant Jealousy” for mixed choir</p>
 
             <div class="ig-card-comp__icon">
-                <button class="btn-dropdown-transform-to-x__container js--expand-comp-card-trigger" aria-expanded="false" aria- 
+                <button class="btn-dropdown-transform-to-x__container **js--expand-comp-card-trigger**" aria-expanded="false" aria- 
                  controls="sect1" id="expand-content-1">
-                    <span class=" btn-dropdown-transform-to-x__arrow"></span>
+                    <span class="btn-dropdown-transform-to-x__arrow"></span>
                 </button>
             </div>
         </div>
 
 
-        <div class=" ig-card-comp__content-container ">
+        <div class="ig-card-comp__content-container">
             <p class="ig-card-comp__inner-content js--card-collapse-expand">Lorem10000 Lorem ipsum dolor sit amet consectetur adipisicing 
             elit. Architecto numquam libero soluta eius ad, dignissimos quasi</p>
         </div>
 
 
     </div>
+</section>
 ```
+
+**HTML Structure Explained:**
+
+1. `<section class="js--front-page-composition-cards"></section>`
+
+This wrapper must be present, as it localizes the effect of the JS function. Pass this class (you can name it anything you want starting with `js--`) as the **first argument of the JS function**. 
+
+2. `<div class="js--card-collapse"></div>`
+
+This is the container of the whole card. This exact class `js--card-collapse` must be present for JS file to target correct expandable content elements.
+
+3. `<button class="js--expand-comp-card-trigger"></button>`
+
+Button, or any other element(icon, header, text etc) can become a trigger for opening the dropdown. **This is class (any name) is the second argument of the JS function.** For the best results, use a `<button>` tag as it comes included with accessible functionality and a response to the keyboard events which would need to be coded separately if button is not used. _If you would want to use a `<h1>` or `<span>` as a trigger, add the `<button class="js--expand-comp-card-trigger"></button>` and hide it from view with css. When you hear a click listener on the `<h1>` tag, trigger a click on the hidden button to trigger all of the pre-programmed functionality_
+
+4. `<p class="js--card-collapse-expand"></p>`
+
+This exact class `js--card-collapse-expand` must be present on the element which you want to hide and show on click (the parent of that element must have `overflow: hidden;` for it to work). 
+
+5. `<button class="js--card-collapse-close-btn">Close</button>`
+
+You can add class with this exact class `js--card-collapse-close-btn` inside your expandable content and it will trigger closing of the open dropdown element.
+
+**!!Important**
+
+If using an icon inside this button, make sure to add this snippet to this button's css class 
+
+```
+button.your-class > * {
+  pointer-events: none;
+}
+```
+
+This will make sure that `event.target` is always the button itself and not the icon, therefore the correct response will be triggered.
+
+
+
+**Import JS function:**
+
+Function takes these arguments:
+
+1. `functionLimitingContainer` - string. **REQUIRED**. Name of the class that contains all of the cards of the group to localize the effect of the function to this group only.
+
+2. expandContentTrigger - string. **REQUIRED**. Name of the class that is responsible for triggering dropdown show and hide functionality. For best results this class should be contained in a `<button>`. If you want to contain it in a different tag, read above HTML explanation for accessible trick. 
+
+3. expandingClass - string. **REQUIRED**. Name of the class that makes the hidden content show.
+
+4. onlyOneItemExpandedAtATime - boolean. OPTIONAL. **Default - false**. By default, when one expandable content is already open and you press the trigger to open another, multiple expanded contents are open. 
+
+
+`expandDropdownContentOnClick()`
+
+
 
 
 </details>

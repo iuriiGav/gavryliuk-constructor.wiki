@@ -1,0 +1,115 @@
+<details>
+
+  <summary>Main (heading) navbar. HTML Structure and JS code</summary> <br>
+
+
+```
+<nav class="dma-is-main-nav__wrapper js--nav dma__hide-on-bp">
+    
+    <a href="#" class="dma-is-main-nav__logo hov-l__bb-up">
+        Kristaps Petersons
+    </a>
+
+<div class="btn-hamburger__wrapper">
+
+    <button class="btn-hamburger__general js--btn-hamburger-general js--nav-trigger" aria-label=”Open-the-menu” aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</div>
+
+    <ul class="dma__container js--dma-list">
+        <li class="dma__list-item js--dma-list-item">
+            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+                Compositions
+            </a>
+        </li>
+        <li class="dma__list-item js--dma-list-item">
+            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+                Audio & Video
+            </a>
+        </li>
+        <li class="dma__list-item js--dma-list-item">
+            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+                Events & News
+            </a>
+        </li>
+
+        <li class="dma__list-item js--dma-list-item js--dma-has-dropdown">
+            <a href="#" class="dma__label js--dma-link js--dma-dropdown-accessible-hover-trigger hov-l__bb-up js--btn-dropdown-trigger-active-reverse" aria-expanded="false" aria-controls="dropdown-menu-3-3" id="dropdown-menu-3-3-btn">
+                Media
+                <span class="btn-dropdown-active-reverse__container"> <span class="btn-dropdown-active-reverse__arrow"></span> </span>
+            </a>
+
+
+            <ul aria-labelledby="dropdown-menu-3-3-btn" class="dma__hiddent-content dma__hiddent-content--animated dma-animation__translate-z js--dma-hidden-content">
+                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Recordings </a></li>
+                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+                <li class="dma__list-item js--dma-list-item"><a href="#" class="hov-l__bb-up">Press</a></li>
+            </ul>
+        </li>
+
+        <li class="dma__list-item js--dma-list-item">
+            <a href="#" class="dma__label js--dma-link hov-l__bb-up">
+                Contact
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+```
+
+**HTML Code breakdown:**
+
+1. `<nav class="js--nav">`
+
+A navigation menu `<nav></nav>` must have this exact class name `js--nav`.
+
+2. `<button class="js--nav-trigger" aria-label=”Open-the-menu” aria-expanded="false">`
+
+A button that opens a navbar when it is collapsed must have this exact class `js--nav-trigger`
+
+**!!Important!!** If the button contains children elements (spans, icons, before, after etc) add this snippet to the button container
+
+```
+.your-button-container-class > * {
+  pointer-events: none;
+}
+```
+
+This will prevent from event.target target the children element and would only target the trigger. 
+
+Clicking on the `js--nav-trigger` will add class `js--css--nav-is-open` to the `<nav class="js--nav">`. Use `js--css--nav-is-open` for styling the expandable element. 
+
+
+3. `<ul class="js--nav-list"></ul>`
+
+Must contain this exact class name `js--nav-list`
+
+4. `<li class="js--nav-item"></li>`
+
+Must contain this exact class name `js--nav-item`
+
+5. `<li class="js--nav-item js--nav-item-has-dropdown"></li>`
+
+If list item holds a `<ul>` or `<ol>`, it must have a class `js--nav-item-has-dropdown` to indicate to JS that there is a dropdown menu to be worked with,
+
+Clicking on `js--nav-item` that has class `js--nav-item-has-dropdown` toggles class `js--css--dropdown-is-open` whick is responsible for showing and hiding the dropdown content. Style your css according to this class.
+
+  
+
+
+
+
+
+Arguments:
+
+`animateTriggerClass` - string. Optional. Add class name that is responsible for the animation of the navbar trigger button. This is added to the element with class `js--nav-trigger`. So the css must be styled accordingly. 
+
+
+
+
+</details>

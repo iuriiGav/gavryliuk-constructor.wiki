@@ -196,7 +196,7 @@ If using this as a main navbar, adjust here:
 }
 ```
 
-**Import JS file**:
+**Import JS file ---------- DEPRECATED!!! USE Main (heading) navbar. HTML Structure and JS code IN TEMPLATE | NAV**:
 
 `import { registerDmaFunctions } from "../../../node_modules/wp-ig-components/wp-ig-components/js/global/dropdowns/menus/dropdowns-menu-animated";`
 

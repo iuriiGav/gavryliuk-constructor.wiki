@@ -119,7 +119,9 @@ Arguments:
 
 3. `mainNavTriggerActiveClass` -  string. Optional. **Default `''`**. If you don't plan to change the look of your hamburger (or other) button on nav opening, you can leave as an empty string. Otherwise add class name that is responsible for the animation of the navbar trigger button. This is added to the element with class `js--nav-trigger`. So the css must be styled accordingly.  
 
-4. `incrementZIndex` - boolean. Optional. **Default `false`**. Some link hover effects are styled with :after and :before pseudo classes in css. To come through, they need z-index hierarchy. If there is a problem with css hover effects on `js--nav-link` try setting this to `true`.
+4. `startFocusTrappingOnBreakpoint` - integer. Optional, **Default `false`** If your nav menu is collapsed on the biggest screen, meaning it requires a button press to display a full nav, leave this as false. Otherwise, provide here a breakpoint at which the navbar is collapsing into the button so the focus will start being trapped when the navbar is expanded on the button click. Otherwise, the focus will be only trapped in the navbar and it would be impossible to explore the page with keyboard only.
+
+5. `incrementZIndex` - boolean. Optional. **Default `false`**. Some link hover effects are styled with :after and :before pseudo classes in css. To come through, they need z-index hierarchy. If there is a problem with css hover effects on `js--nav-link` try setting this to `true`.
 
 
 
